@@ -4,7 +4,7 @@ Last updated: 2026-10-25
 
 ## State
 
-139 excerpts, one file per finding. Every excerpt has been read against its source, carries a
+145 excerpts, one file per finding. Every excerpt has been read against its source, carries a
 stated system boundary, and records funding and affiliation.
 
 ## Complete
@@ -43,6 +43,33 @@ report on India; Environmental Law Institute analysis; Thames Water document beh
 Plan range; arXiv 2603.02705 ("Small Bottle, Big Pipe"; check against water/033); AWWA "Cooling the
 Cloud"; the University of Michigan estimate of 14 billion gallons off-site cited by Bloomberg; Meta's
 calendar-2025 data when published.
+
+## 2026-10-25 independent-source pass
+
+Six excerpts added from independent sources (water 044-045; datacenters 026-029), after the user
+questioned whether the water findings leaned on industry framing. Corrections to datacenters/025,
+community/022 and water/035.
+
+Pointers and leads not yet written:
+
+- [ ] VCU study of Northern Virginia data-centre generator emissions (news.vcu.edu, Feb 2026): actual
+      emissions 4-7% of permitted, generator emissions up 111-196% (2015-23). The paper is behind a bot
+      wall; paste it to write the excerpt
+- [ ] PEC / EmPower Analytics COBRA study (Vantage VA2, Sterling): modelled, permit-based, commissioned
+      by an advocacy group
+- [ ] Reuters 2026-07-14 on xAI pollution and Black communities: own modelling of 32 of 59 turbines
+      (about 2,500 t NOx, 4,000 CO, 22 formaldehyde at 80% load); read only via a syndicated copy
+- [ ] SELC / EmPower health-damage study of the 41 permanent turbines ($30-44M a year): behind a
+      registration gate; paste it
+- [ ] EPA's 2026 turbine rule (temporary-turbine category, reduced monitoring) cited by the
+      Environmental Protection Network; chase the Federal Register notice
+- [ ] EDF analysis of presidential air-pollution exemption requests (Grist, 2026-02-24)
+- [ ] Pecos County, Texas (Pacifico, Amazon-tied) TCEQ turbine permit of 2026-01-21 and the Hilliard,
+      Ohio Bloom fuel-cell permit: read only via secondary pages
+- [ ] Texas rows for community/024 (Environmental Integrity Project: 32 plants, 287 Mt GHG, 20,000 t NOx)
+- [ ] Siddik et al. 2024 (*Water Resources Research*) and Meta's primary indirect-water figure
+- [ ] Privette, Barros & Cai (*AGU Advances* 2026), the one peer-reviewed water-boundary critique still
+      blocked by Wiley
 
 ## Next
 

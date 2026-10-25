@@ -21,7 +21,7 @@ xAI installed and operated gas turbines to power its Colossus 2 data centre in S
 | PM2.5 | 236 tons/year | Potential to emit (Apr 2026: 180 tons for 27) |
 | Carbon monoxide | 837 tons/year | Potential to emit (Apr 2026: 500 tons for 27) |
 | Formaldehyde | 25 tons/year | Potential to emit (Apr 2026: 19 tons for 27); classified as a carcinogen |
-| Permit status | MDEQ granted an air permit for 27 turbines in March 2026; plaintiffs allege construction and operation preceded it, violating the CAA | |
+| Permit status | MDEQ issued a PSD permit on 2026-03-11 for 41 permanent stationary turbines; the temporary turbines operating beforehand (69 by July 2026) are treated by MDEQ as mobile sources; plaintiffs allege they are unpermitted stationary sources | Mississippi Agreed Order 7739-26 (see `research/datacenters/027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`) |
 | Airshed context | Greater Memphis in ozone non-attainment; Memphis named an "asthma capital"; Shelby Co. (TN) and DeSoto Co. (MS) both graded F for ozone by the American Lung Association | |
 | Demographics | Filing states a much larger share of the affected population is Black than the national share | |
 

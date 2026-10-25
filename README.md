@@ -10,7 +10,7 @@
 A sourced corpus on the environmental footprint of AI systems: energy, emissions, water, grid
 effects, and the distance between corporate environmental claims and the data underlying them.
 
-139 excerpts, one file per finding, each checked against its source by an AI verification pass
+145 excerpts, one file per finding, each checked against its source by an AI verification pass
 (see AI use below). Each records one source, its numbers, the system boundary those numbers were
 computed on, and what the source omits.
 
@@ -46,8 +46,8 @@ in its excerpt. Details are in [NOTICE.md](NOTICE.md).
 | Topic | Focus | Excerpts |
 |-------|-------|---------:|
 | [GHG emissions](research/ghg/) | Training, inference, embodied, and aggregate figures | 21 |
-| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 24 |
-| [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 17 |
+| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 26 |
+| [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 21 |
 | [Greenwashing](research/washing/) | Claims against underlying disclosure, by named company | 11 |
 | [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments | 19 |
 | [Frugal AI](research/frugal/) | Energy measurements of efficiency techniques | 18 |
@@ -121,6 +121,11 @@ global AI water by 2027 is withdrawal; projected consumption is 0.38 to 0.60 bil
 
 Google's 2026 report derives its water figure by applying a 2024 fleetwide WUE to a May 2025
 energy measurement, and publishes no WUE anywhere in the document.
+
+Independent studies put 60% or more of data-centre water in electricity generation by volume, a
+share that depends on hydropower accounting. Weighted by local scarcity, direct use is over 40% of
+the 2018 US footprint ([Siddik et al. 2021](research/water/044-siddik-2021-environmental-footprint-us-data-centers.md),
+[UT Austin 2025](research/water/045-beg-2025-texas-data-centre-water-white-paper.md)).
 
 Estimates diverge because inputs do: highest and lowest published assumptions for one US 2030
 scenario give a 24-fold span, and 85% of the 31 studies rated do not state their hydropower

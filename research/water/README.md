@@ -1,6 +1,6 @@
 # Water
 
-24 excerpts, every one verified against its source. Excerpts 042 and 043 were read from copies the user supplied.
+26 excerpts, every one verified against its source. Excerpts 042 and 043 were read from copies the user supplied.
 
 [Full index](_index.md)
 
@@ -59,6 +59,8 @@ Scope 2 water against scope 1:
 |---|---|---|
 | [LBNL 2024](029-shehabi-2024-lbnl-direct-vs-indirect-water.md) | 12:1 | 66 GL direct, ~800 GL indirect |
 | [Guidi & Dominici 2026](032-guidi-dominici-2026-scope1-scope2-water-geography.md) | 3:1 | 472 facilities; 1.7:1 without hydro allocation |
+| [Siddik et al. 2021](044-siddik-2021-environmental-footprint-us-data-centers.md) | About 3:1 | US 2018; direct assumed at 1.8 m³/MWh; indirect 3.83 × 10⁸ m³ against 1.30 × 10⁸ m³ |
+| [UT Austin BEG 2025](045-beg-2025-texas-data-centre-water-white-paper.md) | About 1.5:1 | Texas scenarios; indirect 60% to 61% of total |
 | [CRS / IEA 2026](034-crs-2026-data-centers-water-faq.md) | 1.5:1 | 40:60 direct to indirect |
 | [IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | About 2.7:1 | About two-thirds electricity and primary energy, one-quarter direct cooling, remainder chip manufacturing; no method stated |
 
@@ -67,6 +69,15 @@ sources converge on 1.78 to 1.80 L/kWh for thermoelectric generation excluding h
 can reverse regional rankings 94-fold. Of 31 published estimation studies rated by Masanet, 85%
 of those with indirect estimates do not state their hydropower accounting
 ([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)).
+
+Independent academic and agency estimates, none with company authors and with funding from DOE, NSF,
+NIH or a university grant where one is stated, all put the electricity share at 60% or more by volume. Hydropower allocation moves the multiple but not the
+direction: with hydro at zero Guidi still gives 1.7:1 and the Michigan model 41% to 96.6%. Weighted
+by local scarcity the picture shifts, because on-site water sits in more stressed subbasins:
+direct use is over 40% of the scarcity-weighted national footprint in 2018 even though it is a
+quarter of the volume ([044](044-siddik-2021-environmental-footprint-us-data-centers.md)).
+Google reports only direct water; ITIF, which argues indirect water is overstated, is funded by
+Alphabet, Amazon, Meta, Microsoft and others ([035](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md)).
 
 ## Why totals diverge
 

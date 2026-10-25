@@ -1,6 +1,6 @@
 # Data Centres Index
 
-17 excerpts, every one verified against its source. Summary in [README.md](README.md).
+21 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -21,3 +21,7 @@
 | 023 | [Verrus, 2026](023-verrus-2026-pue-critique-pux.md) | PUE's originator endorses replacing it: a vendor framework shows conventional designs convert 49% of utility energy into productive IT load while reporting good PUE |
 | 024 | [CBRE, 2026](024-cbre-2026-vacancy-1-4-percent-preleasing.md) | North American data-centre vacancy is 1.4% and 80% of capacity under construction is already leased — the market data contradicts the overbuild thesis, for now |
 | 025 | [SELC / Earthjustice, 2026](025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md) | xAI built roughly 1.2 GW of on-site gas generation for its Memphis AI campus and ran dozens of turbines without air permits; DOJ intervened on national-security grounds in June 2026 |
+| 026 | [Gauld et al., 2026](026-gauld-2026-satellite-nox-colossus-2-southaven.md) | A Satellite Study Finds the Southaven Gas Plant Emitting NOx at 870 kg/h, About 19 Times the Rate Its Permit Implies |
+| 027 | [MDEQ and SpaceX S-1, 2026](027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md) | Mississippi's Agreed Order Records 69 Temporary Turbines at Southaven, 1,775.7 MW Nameplate, Only 14 With Catalytic NOx Controls; SpaceX's S-1 Says It Relies "Significantly" on Gas Turbines |
+| 028 | [Bloomberg / NMED, 2026](028-bloomberg-2026-oracle-trucked-gas-project-jupiter.md) | Oracle Is Reported Trucking Compressed Natural Gas to Data Centres in Utah and Texas, and Project Jupiter's Permit Trail Shows the Gas Plan Changing From Turbines to Fuel Cells |
+| 029 | [Utah Clean Energy, 2026](029-uce-2026-stratos-onsite-gas-emissions-water-estimate.md) | An Advocacy Group's Scaling Estimate for Utah's Stratos Campus: 9 GW of On-Site Gas Would Use 16.6 or 2 Billion Gallons of Water a Year, Depending on the Plant Type, and Emit 1,857 or 12,000 Tons of NOx |

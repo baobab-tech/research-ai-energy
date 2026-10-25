@@ -1,6 +1,6 @@
 # Water Index
 
-24 excerpts, every one verified against its source. Summary in [README.md](README.md).
+26 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -28,3 +28,5 @@
 | 041 | [Texas Governor, AG and Tribune, 2026](041-twdb-2026-texas-data-centre-water-survey-compliance.md) | Texas Surveys Data Centres' Water Use Annually: 233 of 334 Facilities Identified for 2020-2025 Never Returned a Survey, and the Penalty Is a $500 Misdemeanour |
 | 042 | [Alobid & Szűcs, 2026](042-alobid-2026-ai-water-energy-footprint-review.md) | A Review of 103 Sources Finds the Evidence for Direct Liquid Cooling's Water Advantage Rests on Simulation and Vendor Data, and Per-Query Estimates Differ 2.4-Fold on Measurement Boundary Alone |
 | 043 | [UNECE, 2026](043-unece-2026-sustainable-data-centres-central-asia.md) | UNECE Is Preparing Water-Footprint Analysis for Data Centres in Central Asia, Where No Mandatory Water Reporting Exists; Its Page States Figures Without Sources |
+| 044 | [Siddik et al., 2021](044-siddik-2021-environmental-footprint-us-data-centers.md) | About Three-Fourths of US Data Centres' 2018 Operational Water Footprint Was Indirect, but Direct Water Is Over 40% of the Scarcity-Weighted Footprint |
+| 045 | [UT Austin BEG, 2025](045-beg-2025-texas-data-centre-water-white-paper.md) | A UT Austin Scenario Study Puts Texas Data Centres' Water at 33, 225 and 348 Billion Gallons for 2025, 2030 and 2040, About 60% of It Indirect |

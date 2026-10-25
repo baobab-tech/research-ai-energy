@@ -52,6 +52,8 @@ A policy synthesis. No new measurement. Numbers are drawn from LBNL 2024, USGS n
 
 ## Limitations and conflicts
 
+ITIF's published supporter list (itif.org/our-supporters, retrieved 2026-10-25) names Alphabet, Amazon, Anthropic, Meta, Microsoft, NVIDIA and SpaceX among donors above $10,000 in the past fiscal year. The report argues that data-centre water is a solvable problem and that LBNL's indirect figure is inflated by hydropower; both points favour the operators who fund the institute. LBNL's text confirms the report's two factual criticisms (it includes reservoir evaporation allocated by the dam's primary purpose, and it excludes power purchase agreements and behind-the-meter generation). The 1.78 L/kWh thermoelectric figure is one convention; independent studies that remove hydropower still find indirect water at a majority share (see `research/water/044-siddik-2021-environmental-footprint-us-data-centers.md` and `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md`).
+
 ITIF is a technology-industry-aligned think tank; its historical funders include major technology companies. This report is unfunded-disclosure — neither the report page nor the author note states who paid for it. The author is ITIF's own research director and has published a prior ITIF report arguing data-centre energy demand "is not necessarily a problem." Read the conclusions as an advocacy position with its evidence checkable, not as neutral assessment.
 
 Specific issues:

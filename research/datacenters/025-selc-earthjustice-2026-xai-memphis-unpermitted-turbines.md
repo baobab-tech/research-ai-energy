@@ -9,7 +9,7 @@
 
 ## Finding
 
-xAI's Memphis-area AI campuses are powered substantially by on-site methane gas turbines installed ahead of, and in place of, grid interconnection. The litigation record describes 35 turbines at Colossus 1 — 33 observed operating by thermal imaging — installed and run without Clean Air Act permits, later replaced by 15 permanent turbines for which permits were obtained after a notice of intent to sue; and 27 turbines at Colossus 2 in Mississippi, up to 495 MW, also operating unpermitted. Combined on-site generation at the Southaven site is described as approximately 1.2 GW. Potential annual emissions from the unpermitted Colossus 2 turbines are stated as more than 1,700 tons of NOx, up to 180 tons of fine particulate matter, 500 tons of carbon monoxide, and 19 tons of formaldehyde.
+xAI's Memphis-area AI campuses are powered substantially by on-site methane gas turbines installed ahead of, and in place of, grid interconnection. The litigation record describes 35 turbines at Colossus 1 — 33 observed operating by thermal imaging — installed and run without Clean Air Act permits, later replaced by 15 permanent turbines for which permits were obtained after a notice of intent to sue; and 27 turbines at the Southaven, Mississippi, power plant that serves Colossus 2 (the data centre itself is in Whitehaven, Tennessee), at least 495 MW as of February 2026, operating without permits. By July 2026 the Mississippi regulator's order counted 69 temporary turbines at 1,775.7 MW nameplate and treated them as mobile sources (`027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`). Planned permanent generation at Southaven is 41 turbines, about 1.2 GW. Potential annual emissions from the unpermitted Colossus 2 turbines are stated as more than 1,700 tons of NOx, up to 180 tons of fine particulate matter, 500 tons of carbon monoxide, and 19 tons of formaldehyde.
 
 The regulatory sequence is the substantive finding. In August 2024 the Shelby County Health Department declined jurisdiction over the operating turbines and referred the matter to EPA. EPA subsequently ruled that such turbines require permits before they may run. In June 2026 the US Department of Justice filed a brief supporting xAI's continued operation, citing national security. Permitting exposure was resolved by exemption and intervention, not by the plant stopping.
 
@@ -23,7 +23,8 @@ The regulatory sequence is the substantive finding. In August 2024 the Shelby Co
 | Colossus 2 turbine capacity | up to 495 MW | |
 | Southaven site on-site generation | ~1.2 GW, incl. refurbished jet engines | |
 | Colossus 1 planned grid connection | 300 MW | |
-| Colossus 2 (Memphis) | 1,200 MW | |
+| Planned permanent Southaven plant | 41 stationary turbines, about 1.2 GW | PSD permit issued 2026-03-11 (per the Mississippi Agreed Order) |
+| Temporary Southaven fleet, July 2026 | 69 turbines, 1,775.7 MW nameplate; 14 with SCR | Mississippi Agreed Order 7739-26 (see 027) |
 | NOx, potential annual | >1,700 tons | Colossus 2 turbines |
 | Fine particulate matter | up to 180 tons/yr | |
 | Carbon monoxide | 500 tons/yr | |
@@ -49,7 +50,7 @@ On-site generating capacity at the Memphis campus is about 1.2 GW. The sequence 
 connection covers 300 MW against 1,200 MW of on-site generation. The DOJ intervened on xAI's side
 in June 2026 on national-security grounds.
 
-Emissions and air-quality figures for this dispute are in
+A satellite measurement of the Southaven plant's NOx is in `026-gauld-2026-satellite-nox-colossus-2-southaven.md`. Emissions and air-quality figures for this dispute are in
 `../community/022-naacp-xai-2026-memphis-turbines-clean-air-act.md`, which draws on the complaint
 (N.D. Miss. 3:26-cv-00074-MPM-JMV) and the preliminary-injunction brief.
 

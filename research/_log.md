@@ -1866,3 +1866,42 @@ Read and not written: ESMC report 26-03 (Southeast Minnesota Community Needs Ass
 2025), which holds no data-centre content and is not the Minnesota data-centre report sought.
 Resolved: the Politico 20.7 TWh and >8 million m³ figures are the dashboard totals for 773 facilities
 in 11 countries; Politico's +26% and +52% do not reproduce from the first-period totals (+47%, +41%).
+
+---
+
+## 2026-10-25 — Independent-source pass (water indirect share, on-site and trucked gas, xAI)
+
+Prompted by the question whether findings were shaped by industry framing. Three forks read
+sources; the parent re-verified every figure that was written.
+
+### Duplicate checks
+`grep -ril` for xAI, Colossus, turbine, behind-the-meter, trucked/LNG/CNG, Memphis, SELC: xAI
+litigation held at datacenters/025 and community/022; nothing on trucked gas, Oracle, Jupiter,
+Stratos or any satellite measurement.
+
+### Written
+datacenters/026 Gauld et al. (satellite NOx); 027 Mississippi Agreed Order 7739-26 plus SpaceX S-1;
+028 Oracle trucked gas and Project Jupiter permits; 029 Utah Clean Energy Stratos estimate; water/044
+Siddik et al. 2021; water/045 UT Austin BEG white paper.
+
+### Findings of the audit
+- The held water corpus rests on 2 corporate disclosures of 26 excerpts; only Elsworth (water/017) has
+  company authors. Independent estimates of the indirect share all exceed 60% by volume.
+- ITIF's supporter page lists Alphabet, Amazon, Anthropic, Meta, Microsoft, NVIDIA and SpaceX; water/035
+  now says so. Anthropic, which makes the assistant maintaining this repository, is also a named compute
+  customer of SpaceXAI's Colossus in the S-1 (datacenters/027 discloses it).
+- Trucked gas: the documented case is Oracle (Bloomberg, anonymous sources). No document shows it at AWS.
+- Corrections: datacenters/025 (Colossus 2 data centre is in Whitehaven, TN; the plant is in Southaven,
+  MS; fleet is 69 turbines), community/022 (the March 2026 permit is for 41 permanent turbines, not 27).
+
+### Arithmetic done here, not in the sources
+- Agreed Order Appendix A summed: 69 turbines, 1,775.72 MW nameplate, 1,702 MW output, 14 SCR units
+  (230.7 MW), 55 water-injection units (1,545 MW), 43 added in 2026.
+- S-1 turbine commitments: $805M + about $2,000M = $2,805M, matching Wired's "$2.8 billion".
+- BEG indirect shares from Table 7: (33-13)/33, (225-90)/225, (348-139)/348 = 61%, 60%, 60%.
+- Stratos water per kWh: 16.6 bn gal and 2 bn gal over 78.8 TWh = about 0.8 and 0.1 L/kWh.
+- Satellite NOx annualised: 870 kg/h × 8,760 h = about 7,600 t.
+
+### Blocked
+SELC's health-damage study (registration gate), Reuters (read via syndicated copy only), VCU paper,
+Senate EPW letter, NGI, Wired (paywall), Bloomberg original (paywall), NYT on Pecos County.

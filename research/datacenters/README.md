@@ -1,6 +1,6 @@
 # Data Centres
 
-17 excerpts, every one verified against its source, on infrastructure: buildout and interconnection, power sourcing, cooling, and
+21 excerpts, every one verified against its source, on infrastructure: buildout and interconnection, power sourcing, cooling, and
 efficiency metrics.
 
 [Full index](_index.md)
@@ -76,6 +76,25 @@ average for 35 years. The largest off-grid AI campus actually built chose about 
 unabated gas, and its binding constraint was air permitting
 ([025](025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md)).
 
+## On-site gas: what is measured and what is permitted
+
+Most figures here are potential to emit: permit estimates and litigants' calculations, which are
+upper bounds at design capacity. One measurement exists. A satellite study estimates NOx from the
+Southaven plant serving SpaceXAI's Colossus 2 at 870 ± 165 kg/h after February 2026, about 19
+times the rate implied by its 41-turbine permit
+([026](026-gauld-2026-satellite-nox-colossus-2-southaven.md)). Mississippi's July 2026 order lists
+69 temporary turbines, 1,775.7 MW nameplate, 14 with catalytic NOx controls, treated as mobile
+sources; SpaceX's S-1 says the company "currently rel[ies] significantly" on gas turbines
+([027](027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md)).
+
+Bloomberg reports Oracle trucking compressed natural gas to data centres in Utah and Texas at
+about four times pipeline gas cost, supplied by Certarus and VoltaGrid. No filing documents the
+trucks, and none documents trucked gas at an AWS site
+([028](028-bloomberg-2026-oracle-trucked-gas-project-jupiter.md)). An advocacy estimate for a
+proposed 9 GW Utah campus gives generating-plant water of 16.6 billion gallons a year for
+combined-cycle turbines and 2 billion for reciprocating engines, with NOx of 1,857 and about
+12,000 tons ([029](029-uce-2026-stratos-onsite-gas-emissions-water-estimate.md)).
+
 ## Counter-evidence on overbuild
 
 CBRE reports 1.4% vacancy and 80.4% of 7,481 MW under construction preleased, with Northern
@@ -87,6 +106,7 @@ are separate phenomena.
 ## Gaps
 
 - **GW actually energised per year is published by no source.** The largest hole in this folder.
+- Measured emissions from on-site gas at any campus other than Southaven. No source gives trucks per day, gas volumes or emissions for trucked supply.
 - Accelerator depreciation schedules from primary filings. Commentary only.
 - 24/7 carbon-free energy progress reporting for 2026.
 - Whether any hyperscaler has signed a mandatory-curtailment tariff.
