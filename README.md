@@ -10,14 +10,14 @@
 A sourced corpus on the environmental footprint of AI systems: energy, emissions, water, grid
 effects, and the distance between corporate environmental claims and the data underlying them.
 
-126 excerpts, one file per finding, each checked against its source by an AI verification pass
+135 excerpts, one file per finding, each checked against its source by an AI verification pass
 (see AI use below). Each records one source, its numbers, the system boundary those numbers were
 computed on, and what the source omits.
 
 A hyper-focused agent runs every two to three weeks to keep this current, drawing on work
 already published by others so the corpus stays frugal to maintain.
 
-Last refresh: 2026-09-19.
+Last refresh: 2026-09-19. Water and policy folders updated 2026-10-25.
 
 ## AI use
 
@@ -46,10 +46,10 @@ in its excerpt. Details are in [NOTICE.md](NOTICE.md).
 | Topic | Focus | Excerpts |
 |-------|-------|---------:|
 | [GHG emissions](research/ghg/) | Training, inference, embodied, and aggregate figures | 21 |
-| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 16 |
+| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 22 |
 | [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 17 |
 | [Greenwashing](research/washing/) | Claims against underlying disclosure, by named company | 11 |
-| [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments | 14 |
+| [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments | 17 |
 | [Frugal AI](research/frugal/) | Energy measurements of efficiency techniques | 18 |
 | [Grid and community](research/community/) | Prices, cost allocation, siting, environmental justice | 12 |
 | [AI-for-climate narrative](research/narrative/) | Avoided-emissions claims and their counterfactuals | 17 |
@@ -122,8 +122,16 @@ global AI water by 2027 is withdrawal; projected consumption is 0.38 to 0.60 bil
 Google's 2026 report derives its water figure by applying a 2024 fleetwide WUE to a May 2025
 energy measurement, and publishes no WUE anywhere in the document.
 
+Estimates diverge because inputs do: highest and lowest published assumptions for one US 2030
+scenario give a 24-fold span, and 85% of the 31 studies rated do not state their hydropower
+accounting ([Masanet 2026](research/water/037-masanet-2026-estimating-data-center-water-use-best-practices.md)).
+Published WUE also has no common numerator: Google reports consumption, Microsoft, AWS and Meta
+report withdrawal ([IEA 2026](research/water/039-iea-2026-powering-ai-wue-measures-water-stress.md)).
+
 Direct data-centre water is about 2% of US consumptive use
-([CRS 2026](research/water/034-crs-2026-data-centers-water-faq.md)). At individual sites the
+([CRS 2026](research/water/034-crs-2026-data-centers-water-faq.md)). Of 9,347 mapped facilities
+worldwide, 25% sit where water demand exceeded supply for at least one month a year, 33% at +3 °C
+([Rosa et al. 2026](research/water/036-rosa-2026-global-data-centres-water-gap-exposure.md)). At individual sites the
 constraint is tighter: peak-day demand at Meta's Lebanon, Indiana facility reaches 1.34x the host
 utility's entire delivery capacity
 ([Akinade et al. 2026](research/water/033-akinade-2026-water-consumption-impact-utility-burden.md)).
@@ -214,10 +222,13 @@ with six member states reporting nothing. It yielded weighted PUE 1.36 and WUE 0
 a renewable factor of 0.87 inflated by Guarantees of Origin carrying no additionality test
 ([DG ENER 2025](research/policy/020-dg-ener-2025-first-eu-data-centre-reporting-round.md)).
 
-US instruments in 2025 and 2026 mostly govern curtailment and cost allocation. Texas SB 6,
-FERC's large-load show-cause orders and Virginia's enacted package contain no energy, water or
-emissions term, and every state energy- and water-disclosure bill failed to pass
-([state legislative tracking 2026](research/policy/024-us-states-2026-data-centre-legislation.md)).
+US instruments in 2025 and 2026 mostly govern curtailment and cost allocation. Texas SB 6 and
+FERC's large-load show-cause orders contain no energy, water or emissions term. Water reporting
+did pass in Virginia (HB 496, SB 553) and California (AB 2619, AB 2469, signed 21 September 2026)
+([state legislative tracking 2026](research/policy/024-us-states-2026-data-centre-legislation.md),
+[NCSL and California](research/policy/027-ncsl-california-2026-state-data-centre-water-laws.md)).
+Texas surveys data centres' water use annually and 233 of 334 identified facilities never
+returned a survey ([Texas 2026](research/water/041-twdb-2026-texas-data-centre-water-survey-compliance.md)).
 
 Oregon is the exception, and a narrow one. A large load is not energised until a plan of service
 exists that does not impede the utility's statutory emissions targets, and lower-queued loads may

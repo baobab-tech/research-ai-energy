@@ -1765,3 +1765,94 @@ Current literature measures first two terms imperfectly; largely ignores last tw
 
 ---
 
+
+---
+
+## 2026-10-25 — Water update (water and policy folders)
+
+Scope: items published or revised since the 2026-09-19 pass, water first, grey literature and
+social/blog sources included. Excerpts written: water/036-041, policy/027-029. Existing files
+corrected: water/027, 030, 035, README; policy/024; washing/023.
+
+### Duplicate checks run first
+`grep -ril` across research/ for: water-stressed, hidden thirst, acs.est, 2610.04735, 2609.25437,
+nxsust, Texas, Mistral, "0.000085", "carbon and water footprints of data centers". Only de Vries-Gao
+(ghg/022) and Sharma (water/027) were already held. Policy/020 already holds the first-period EU
+figures that COM(2026) 500 restates.
+
+### Queries run
+**Serper /search and /news, past month (tbs=qdr:m)**: data center water consumption report October
+2026; AI data center water use study 2026; hyperscale water positive replenishment audit 2026; Meta 2026
+sustainability report water; Amazon AWS water use effectiveness; Microsoft zero-water cooling; data
+center water disclosure legislation state 2026; drought/aquifer/groundwater permit 2026; LBNL data
+center water 2026; EESI/WRI; WUE per inference query; Great Lakes/Arizona/Texas demand; Uptime WUE
+survey; EU Article 12 water; Mistral/OpenAI/Anthropic water per query; EPRI; AWWA; Pacific Institute /
+Great Lakes; Ireland/Spain/Netherlands regulators; Ceres/Lincoln/WRF; Mexico/Chile/Uruguay/Brazil; UK
+Environment Agency/Ofwat; Google water disclosure by site; "water positive" critique; LBNL national;
+county-record/FOIA disclosure; Singapore/Malaysia/India; IEA/OECD/UNEP; reclaimed water policy;
+Stargate Abilene.
+**OpenAlex** `filter=title_and_abstract.search:...,from_publication_date:2026-08-20` for six phrasings;
+**arXiv API** `search_query=all:"data center" AND all:water` sorted by submission date.
+
+### Written
+| Source | File |
+|---|---|
+| Rosa et al., ES&T (PMC copy via Jina) | water/036 |
+| Masanet, arXiv 2610.04735 | water/037 |
+| Alston et al., arXiv 2609.25437 | water/038 |
+| IEA, Powering Artificial Intelligence (PDF) | water/039 |
+| DRBC data-centres page | water/040 |
+| Texas Governor/AG releases and Texas Tribune | water/041 |
+| NCSL, California Governor release, Mayer Brown, Holland & Knight | policy/027 |
+| Commission COM(2026) 500 | policy/028 |
+| Lighthouse Reports, Politico | policy/029 |
+
+### Read and not written
+| Source | Reason |
+|---|---|
+| SustainAI, arXiv 2609.30747 | The 11-fold regional spread is built in: WUE_reg = 1 + 2 × Aqueduct stress score with hardware held constant. The "real-time metering" is a calculation. Google explorCSR funds part of it |
+| Beyond Energy (PRISM), arXiv 2609.35569 | Water is one of four dimensions; no water measurement |
+| Bahi et al., arXiv 2609.32960 | Conceptual, order-of-magnitude estimates from published data |
+| Penn State Data Commons, Southwest panel | Abstract-only; the panel ends in 2020 |
+| NRDC "The Data Is Clear" | Repeats LBNL and Bloomberg figures; pointers only |
+| Climate Mayors water brief (Bloomberg Associates) | Second-hand figures (indirect "about 70%"); points to an EPA reuse case study at Quincy, WA |
+| NGWA FAQ | No figures |
+| Global Action Plan "Not a drop to drink" | Advocacy; figures rest on Li et al. withdrawal projection and a Substack post; its own 84% overlay method unpublished |
+| Food & Water Watch | Billing data; no original data-centre water analysis |
+| ILEPI, WEF MENA, WRI policy levers | Author estimates or qualitative |
+| LA Times / Bloomberg (2026-10) | Same article; sets LBNL consumption against Ceres withdrawal |
+| Zenodo benchmark compilations | Unreviewed compilations; primaries for Altman (0.32 mL) and Mistral (45 mL) not yet held |
+| Zenodo "Invisible Consumption" (India BRSR) | Independent working paper; TCS spot-check consistent, Infosys unchecked |
+
+### Blocked or unreadable
+| Route | Outcome |
+|---|---|
+| Resources, Conservation & Recycling, Albatayneh (Texas WEF stress) | ScienceDirect interstitial |
+| Next Sustainability, Alobid & Szűcs review | ScienceDirect interstitial |
+| J. Cleaner Production, Wang et al. (China WUE); Brahmbhatt et al. (burden shifting; SSRN preprint) | Closed access / SSRN interstitial |
+| Discover Sustainability, Kordani et al. | Springer page returns the abstract and redirects to an auth handshake |
+| Tropical Doctor, LMIC water insecurity | Closed |
+| ACS Environmental Science & Technology (publisher) | Cloudflare; PMC HTML copy worked, PMC PDF sits behind proof-of-work |
+| Warren Senate report (2026-10-02) | 403 direct and via Jina |
+| UNECE Sustainable Data Centres page | Cloudflare |
+| Reuters, India data-centre policy | Blocked |
+| University of Minnesota, SE Minnesota report | OpenAlex metadata only |
+| leginfo.legislature.ca.gov (AB 2469) | Cloudflare; AB 2619 text partial |
+| Commission Qlik dashboard (link.europa.eu/q7x39t) | Does not render for automated retrieval; EU Login for the platform |
+| Bloomberg (2026-10-12) | Paywall; LA Times copy read |
+
+### Social and blog reachability (Jina Reader)
+LinkedIn posts return the opening text only; comments and the rest sit behind sign-in. Medium and
+independent blogs return in full. Instagram and Facebook return a caption. All treated as pointers.
+
+### Arithmetic done here, not in the sources
+- Masanet 24-fold: 612 × (2.5 + 13.3) ÷ [295 × (0.22 + 1.15)] = 23.9, from the paper's stated inputs.
+- COM(2026) 500: 14,088 GWh reported (policy/020) against 68 TWh EU consumption = 20.7% by energy.
+- Rosa et al.: US exposed 764 = 260 + 402 + 102; counts re-added to 9,347 in each scenario.
+
+### Retrieval notes worth reusing
+- PMC article HTML (pmc.ncbi.nlm.nih.gov/articles/PMC…/) returns full text through Jina when the
+  publisher page is blocked; the PMC PDF link sits behind a proof-of-work gate.
+- IEA reports: the PDF on iea.blob.core.windows.net downloads directly when the iea.org page is blocked.
+- The arXiv listing parsed with `paste - - -` misaligned titles and ids. Confirm every record with
+  `export.arxiv.org/api/query?id_list=<id>` before citing.

@@ -1,6 +1,6 @@
 # Policy and Regulation Index
 
-14 excerpts, every one verified against its source. Summary in [README.md](README.md).
+17 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -15,6 +15,9 @@
 | 021 | [Texas SB 6 / PUCT, 2025](021-texas-2025-sb6-large-load-curtailment.md) | Texas made remote disconnection of 75 MW+ data centres a condition of grid interconnection |
 | 022 | [FERC, 2026](022-ferc-2026-large-load-show-cause-orders.md) | FERC ordered all six RTOs to justify or rewrite their large-load interconnection tariffs, defining a large load as 50 MW above 69 kV |
 | 023 | [SEC / CARB, 2026](023-sec-carb-2026-climate-disclosure-status.md) | The SEC moved to rescind its climate rule in 2026 while California's emissions law survived injunction — US mandatory emissions reporting now rests on one state statute |
-| 024 | [US states, 2026](024-us-states-2026-data-centre-legislation.md) | US states legislated on data-centre cost allocation in 2026; water and energy disclosure bills were mostly introduced and not enacted |
+| 024 | [US states, 2026](024-us-states-2026-data-centre-legislation.md) | US states legislated mainly on data-centre cost allocation in 2026; water reporting passed in Virginia and California, and the other disclosure bills listed were introduced and not enacted |
 | 025 | [CRU Ireland, 2025](025-cru-2025-ireland-data-centre-connection-policy.md) | Ireland replaced its de facto data-centre connection moratorium with a matching-generation and 80% renewable condition |
 | 026 | [Oregon PUC, 2026](026-oregon-puc-2026-power-act-large-load.md) | Oregon conditioned data-centre energisation on clean-energy compliance, and declined to impose any efficiency, emissions or water obligation on the facility itself |
+| 027 | [NCSL / California, 2026](027-ncsl-california-2026-state-data-centre-water-laws.md) | About 100 State Bills in 39 States Addressed Data-Centre Water in 2025-26; California Signed Two Water Laws on 21 September 2026, One Requiring Use Estimates Under Penalty of Perjury |
+| 028 | [European Commission, 2026](028-ec-2026-com-500-data-centre-energy-efficiency-report.md) | The Commission's September 2026 Report Puts Average EU Reported WUE at 0.58 m³/MWh on 458 Facilities and Finds About Half of Reporters Above Its PUE 1.5 and WUE 0.4 Baselines |
+| 029 | [Lighthouse Reports, 2026](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md) | Lighthouse Reports' Freedom-of-Information Requests Across 27 EU Member States: Ten Said They Hold No Data-Centre Figures, and the Dutch Registry Lists 104 of at Least 186 Reportable Facilities |

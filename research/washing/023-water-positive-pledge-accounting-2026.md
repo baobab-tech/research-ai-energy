@@ -8,7 +8,7 @@
 
 ## Finding
 
-Neither Google nor Amazon is water positive, and both say so in their data while continuing to headline the pledge. Google replenished 7.7 billion gallons in 2025, equal to 78% of its freshwater consumption, against a 120%-by-2030 target; its freshwater consumption rose 37% in the same year. Amazon reports 75% progress toward its water-positive data centre goal, with a footnote stating that "a number below 100% indicates we are still working to meet the water positive goal"; its data centres withdrew 9.4 billion litres in 2025 and its replenishment projects returned 9.4 billion litres — but the returns come from 45 projects worldwide, not from the watersheds the withdrawals occurred in. Amazon separately reports that 22% of its data centre withdrawals were in regions of high or extremely high water stress. Both companies count replenishment volumes pooled across a global portfolio against consumption that is concentrated in specific, often stressed, basins.
+Neither Google nor Amazon is water positive, and both say so in their data while continuing to headline the pledge. Google replenished 7.7 billion gallons in 2025, equal to 78% of its freshwater consumption, against a 120%-by-2030 target; its freshwater consumption rose 37% in the same year. Amazon reports 75% progress toward its water-positive data centre goal, with a footnote stating that "a number below 100% indicates we are still working to meet the water positive goal"; its data centres withdrew 9.4 billion litres in 2025 and its replenishment projects returned 9.4 billion litres — but the returns come from 45 projects worldwide and the report gives no basin-by-basin comparison with where the water was withdrawn. Amazon's Water Positive Methodology (March 2026) states that the goal applies both globally and within every water-scarce basin where AWS withdraws more than 25 million gallons a year; the basin-level result is not published. Amazon separately reports that 22% of its data centre withdrawals were in regions of high or extremely high water stress. Both companies count replenishment volumes pooled across a global portfolio against consumption that is concentrated in specific, often stressed, basins.
 
 ## Key Data
 
@@ -33,7 +33,7 @@ Neither Google nor Amazon is water positive, and both say so in their data while
 
 Google uses Volumetric Water Benefit Accounting 2.0, quantified by a third party, and states it counts benefits only "from projects that are active within the watersheds that our operations rely on and that have confirmed volumetric benefits from the reporting year" — a within-year, within-watershed constraint that is stricter than the pooled-global reading. Google excludes seawater and reclaimed wastewater from the consumption denominator. Amazon measures progress by adding reused water, avoided water and replenished water against data centre use under its own Water Positive Methodology; its replenishment figure is a global sum and the report does not disclose the basin-level match between where water was withdrawn and where it was returned.
 
-Both companies report large forward-looking replenishment capacities (Google 19.7 bn gallons by 2030; Amazon 18 bn litres annually once complete) that have not yet been delivered. Amazon's claim that its data centres withdraw "about one-seventh of what an average data center withdraws" is a comparison against an unnamed industry average.
+Both companies report large forward-looking replenishment capacities (Google 19.7 bn gallons by 2030; Amazon 18 bn litres annually once complete) that have not yet been delivered. Amazon's claim that its data centres are seven times more water-efficient than the industry average compares its withdrawal WUE of 0.12 L/kWh with 0.84 L/kWh, a value Amazon's footnote calculates from a consumption WUE of 0.56 L/kWh (de Vries-Gao 2025) and an assumed 3 cycles of concentration; it is a computed figure, not a measured average. Amazon's 2 October 2026 post also states that over 65 contracted projects are expected to return more than 8 billion gallons a year, "more than double" its 2025 data-centre use; that figure and the 18 bn litres above come from different documents and are not reconciled here.
 
 ## Limitations and conflicts
 
@@ -41,8 +41,8 @@ Self-reported, with company-defined methodologies. VWBA 2.0 is an established th
 
 ## Relation to existing corpus
 
-No direct overlap in `research/washing/`. Relates to the water-footprint material in `research/water/` but addresses pledge accounting rather than consumption volumes.
+No direct overlap in `research/washing/`. Relates to the water-footprint material in `research/water/` but addresses pledge accounting rather than consumption volumes. The IEA records Google's WUE as consumption-based and Amazon's as withdrawal-based (`research/water/039-iea-2026-powering-ai-wue-measures-water-stress.md`).
 
 ---
-Retrieved: 2026-09-19
-Search: PDF text extraction of Google 2026 Environmental Report (water replenishment sections) and Amazon 2025 Sustainability Report (water sections); Amazon URL https://sustainability.aboutamazon.com/2025-amazon-sustainability-report.pdf
+Retrieved: 2026-09-19 (Google 2026 Environmental Report; Amazon 2025 Sustainability Report); 2026-10-25 (Amazon water page, Water Positive Methodology, 2 October 2026 post)
+Search: PDF text extraction of Google 2026 Environmental Report (water replenishment sections) and Amazon 2025 Sustainability Report (water sections); Amazon URL https://sustainability.aboutamazon.com/2025-amazon-sustainability-report.pdf ; https://sustainability.aboutamazon.com/natural-resources/water ; https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together

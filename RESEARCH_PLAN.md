@@ -35,7 +35,7 @@ Evidence for each item is in the topic folder named. Claims that could not be so
   1+2. GPT-3 training is 5.44 million litres total, of which 0.71 million is the on-site term
   usually quoted alone. The 4.2-6.6 bn m3 projection is withdrawal; consumption is 0.38-0.60 bn
   m3. Nationally ~2% of US consumptive use; at one site, 134% of the host utility's peak-day
-  delivery capacity. No source establishes that liquid or immersion cooling reduces water use.
+  delivery capacity. No measurement exists of water use at liquid- or immersion-cooled sites; the IEA's statement that liquid cooling with dry coolers limits on-site water is modelled.
 - **Grid economics**: PJM's market monitor attributes $6.50bn of one capacity auction to
   data-centre load, 76% of it forecast load. Counter-evidence exists
   (IV study finding rates fell); the disagreement is about supply constraints.
@@ -43,7 +43,7 @@ Evidence for each item is in the topic folder named. Claims that could not be so
   No source publishes GW actually energised per year.
 - **Regulation**: the EU AI Act energy duty is applicable and has no measurement standard behind
   it; the GPAI form records inference as a FLOPs count. US instruments govern curtailment and cost
-  allocation. Every US state energy and water disclosure bill failed to pass.
+  allocation. State water reporting has passed in Virginia and California; the federal and ERCOT instruments contain no water term.
 - **Avoided-emissions claims**: Google's 41 Mt figure is 68% Google Earth, computed without an
   attribution fraction or additionality test. The IEA's 1,400 Mt scenario is qualified by the
   IEA's own text.

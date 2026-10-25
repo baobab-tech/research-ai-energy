@@ -1,6 +1,6 @@
 # Policy and Regulation
 
-14 excerpts, every one verified against its source. Instruments that bind AI and data-centre
+17 excerpts, every one verified against its source. Instruments that bind AI and data-centre
 environmental reporting or operation, plus two studies on how such duties perform.
 
 [Full index](_index.md)
@@ -41,10 +41,18 @@ load ([019](019-eu-2024-eed-article-12-delegated-regulation-1364.md)). The first
 Facility-level data is confidential under Article 5(5), so no figure can be attributed to a
 named operator.
 
+The Commission's own report of 21 September 2026 restates the first-round results (WUE 0.58 m³/MWh
+on 458 facilities, input-based), finds about half of reporters above PUE 1.5 and/or WUE 0.4, adopts
+a common rating scheme and opens a consultation on minimum performance standards
+([028](028-ec-2026-com-500-data-centre-energy-efficiency-report.md)). Lighthouse Reports' requests
+in all 27 member states found ten that held no figures and a Dutch registry listing 104 of at
+least 186 reportable facilities; its Aarhus complaint faces an admissibility test in November
+([029](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md)).
+
 ## US: grid economics, not environment
 
-Enacted instruments govern curtailment and cost allocation and contain no energy, water or
-emissions term.
+Most enacted instruments govern curtailment and cost allocation and contain no energy, water or
+emissions term. Water is the exception at state level, below.
 
 - **Texas SB 6**, effective 20 June 2025: remote-disconnection equipment as a condition of ERCOT
   interconnection at 75 MW. Proposed PUCT rule adds $50,000/MW security and a $50,000/MW
@@ -56,9 +64,16 @@ emissions term.
   terms, 90% minimum generation and transmission demand, exit fee, and a 1 cent/kWh surcharge on
   customers above 100 MW funding efficiency and DER for energy-burdened customers
   ([026](026-oregon-puc-2026-power-act-large-load.md)).
-- **States**, 2026: Virginia enacted cost allocation at 25 MW. Energy and water **disclosure**
-  bills in California, Georgia, South Carolina, Kansas, Iowa and Michigan were introduced and
-  failed to pass ([024](024-us-states-2026-data-centre-legislation.md)).
+- **States**, 2026: Virginia enacted cost allocation at 25 MW and water-reporting bills HB 496
+  and SB 553. Disclosure bills in Georgia, South Carolina, Kansas, Iowa and Michigan were
+  introduced and had not passed as of March 2026
+  ([024](024-us-states-2026-data-centre-legislation.md)).
+- **State water law**, 2025-26: NCSL counts about 100 bills in 39 states, mostly reporting. On
+  21 September 2026 California signed AB 2619 (use estimates under penalty of perjury, actual use
+  and cooling type on renewal) and AB 2469 (water supply assessment, and from 2028 a water
+  scarcity plan, before a permit)
+  ([027](027-ncsl-california-2026-state-data-centre-water-laws.md)). Enactment of the Utah,
+  Florida and Oklahoma measures was not checked against statute text.
 
 Oregon is the one US instrument with a clean-energy condition on grid access. Under HB 3546, a
 large load on PGE's Schedule 96 is not energised until a plan of service exists that does not

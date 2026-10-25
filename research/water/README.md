@@ -1,6 +1,6 @@
 # Water
 
-16 excerpts, every one verified against its source.
+22 excerpts, every one verified against its source.
 
 [Full index](_index.md)
 
@@ -12,6 +12,11 @@ Almost every apparent conflict in this literature is a boundary mismatch:
   water removed from it. For electricity generation the two differ by about an order of magnitude.
 - **Scope 1** is water evaporated in the facility's own cooling. **Scope 2** is water consumed
   generating its electricity, and it is the larger term.
+- **WUE** has no single numerator. Google's counts consumption. Microsoft, AWS and Meta count
+  withdrawal, and AWS converts an industry consumption WUE of 0.56 L/kWh to a withdrawal value of
+  0.84, a 50% increase for the same system
+  ([IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md)). The EU database reports
+  water input ([Commission 2026](../policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md)).
 
 ## Per-request figures, like for like
 
@@ -55,10 +60,22 @@ Scope 2 water against scope 1:
 | [LBNL 2024](029-shehabi-2024-lbnl-direct-vs-indirect-water.md) | 12:1 | 66 GL direct, ~800 GL indirect |
 | [Guidi & Dominici 2026](032-guidi-dominici-2026-scope1-scope2-water-geography.md) | 3:1 | 472 facilities; 1.7:1 without hydro allocation |
 | [CRS / IEA 2026](034-crs-2026-data-centers-water-faq.md) | 1.5:1 | 40:60 direct to indirect |
+| [IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | About 2.7:1 | About two-thirds electricity and primary energy, one-quarter direct cooling, remainder chip manufacturing; no method stated |
 
 The spread turns on whether reservoir evaporation is allocated to hydropower. Three independent
 sources converge on 1.78 to 1.80 L/kWh for thermoelectric generation excluding hydro. The choice
-can reverse regional rankings 94-fold.
+can reverse regional rankings 94-fold. Of 31 published estimation studies rated by Masanet, 85%
+of those with indirect estimates do not state their hydropower accounting
+([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)).
+
+## Why totals diverge
+
+Combining the highest and lowest published inputs for one US 2030 scenario gives a 24-fold span in
+total consumption: IT electricity 295 or 612 TWh, WUE 0.22 or 2.5 L/kWh, PUE 1.04 or 1.75, and
+electricity-water factor 1.11 or 7.6 L/kWh
+([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)). The span combines
+extremes; it is not the difference between two actual studies. Only 29% of the 31 studies avoid
+imprecise terms such as "footprint" and "usage", and none counts water used to fill cooling loops.
 
 ## Scale depends on where it is measured
 
@@ -66,6 +83,12 @@ Direct data-centre water is about 2% of US consumptive use
 ([034](034-crs-2026-data-centers-water-faq.md)). Peak-day demand at one Meta campus reaches 134%
 of its host utility's entire delivery capacity, with burden across ten US sites spanning 0.002 to
 1.34 ([033](033-akinade-2026-water-consumption-impact-utility-burden.md)).
+
+Of 9,347 mapped facilities worldwide, 25% sit in cells where water demand exceeded supply for at
+least one month a year under 2001-2010 hydrology, rising to 33% at +3 °C. That counts exposure; it
+estimates no consumption ([036](036-rosa-2026-global-data-centres-water-gap-exposure.md)). The IEA
+puts about 34% of AI-dedicated capacity in high or extremely high baseline stress, and its
+executive summary says nearly 40% ([039](039-iea-2026-powering-ai-wue-measures-water-stress.md)).
 
 Load balancing redistributes the burden without removing it. Water-minimising placement still
 leaves the worst-hit site at 1.62x the fleet average, and it is the worst strategy for carbon at
@@ -87,12 +110,32 @@ Electricity-related water is 75% of operational water consumption across 472 US 
 facilities, and it lands in different basins from the facilities themselves
 ([032](032-guidi-dominici-2026-scope1-scope2-water-geography.md)).
 
+State and basin regulators see little of it. Texas's water board surveyed 329 data centres for
+2025 and about 30% responded; 233 of 334 facilities identified for 2020 to 2025 never returned a
+survey, and the 97 responders reported 1.4 billion gallons
+([041](041-twdb-2026-texas-data-centre-water-survey-compliance.md)). The Delaware River Basin
+Commission counts about 65 operating data centres and has no application from any, because all
+buy public supply ([040](040-drbc-2026-delaware-basin-data-centre-tracking.md)). New statutes:
+California AB 2619 and AB 2469
+([policy 027](../policy/027-ncsl-california-2026-state-data-centre-water-laws.md)). The EU
+reporting scheme and the access dispute around it are in
+[policy 028](../policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md) and
+[policy 029](../policy/029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md).
+
 ## Cooling
 
-Dry cooling cuts water by more than 90% for a 1 to 1.5% output penalty; hybrid cuts evaporation
-75%; zero-liquid-discharge reverse osmosis costs under 0.1% of output
-([035](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md)). Vendor near-zero-water
-claims in that source are announcements, not measurements, and LBNL projects national site WUE
+At power plants, dry cooling cuts water by more than 90% for a 1 to 1.5% output penalty; hybrid
+cuts evaporation 75%; zero-liquid-discharge reverse osmosis costs under 0.1% of output
+([035](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md)). For data-centre
+cooling the same source gives near-zero water for closed-loop direct-to-chip with dry coolers as
+an announcement, not a measurement.
+
+In a Michigan grid model, replacing a water-cooled with an air-cooled chiller cut a 200 MW
+facility's total water 44% and direct water 97%, raised generator water 32%, and moved 96.6% of the
+remaining footprint off-site; the model assigns hydropower zero
+([038](038-alston-2026-cooling-choices-shift-water-across-grid.md)). The IEA likewise states that
+liquid cooling with a dry cooler limits on-site water, and that a closed server loop feeding an
+evaporative tower still consumes it (modelled, not measured). LBNL projects national site WUE
 rising to 0.45 to 0.48 L/kWh.
 
 US midsize data centres improved PUE from 1.46-1.83 to 1.43-1.76 while WUE **rose** from
@@ -112,5 +155,11 @@ found scientific uncertainty on aquifer availability
 - No independent verification of Google's 0.26 mL beyond reconstruction from Google's own inputs.
 - No independent assessment of water-positive pledge delivery. Corporate self-report only.
 - Meta has published no FY2025 water data; its latest covers calendar 2024.
-- No source establishes that liquid or immersion cooling reduces water consumption. The claim was
-  asserted in earlier secondary summaries and is absent from the primary cooling literature.
+- No measurement of water consumption at liquid-cooled or immersion-cooled sites. The IEA and
+  Gaster state that liquid cooling with dry coolers limits on-site water; both are modelled or
+  announced, and Masanet notes closed loops still need fill water and humidification.
+- No facility-level water consumption for most data centres. Texas's survey reached about 30% of
+  facilities, the Delaware basin regulator sees none, and the EU database is not public at
+  facility level.
+- The Commission's aggregate EU totals for the second reporting period, and Meta's calendar-2025
+  water data, are not held.

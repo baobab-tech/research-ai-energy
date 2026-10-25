@@ -9,7 +9,7 @@
 
 ## Finding
 
-Google's 0.26 mL per median Gemini text prompt is a Category 2 water-usage-effectiveness figure: freshwater consumed inside the facility for cooling only, excluding water consumed at upstream generation plants. The authors reconstruct it to within 2.3% from Google's own published inputs (0.24 Wh/prompt, fleet WUE 1.15 L/kWh, 8% overhead exclusion), obtaining 0.254 mL. Adding the water consumed generating that electricity — at a US thermoelectric intensity of 1.80 L/kWh — adds 0.471 mL, for a boundary-complete total of 0.725 mL, 179% above the disclosure. The boundary choice therefore accounts for a factor of ~2.8, not the 40-100x gap against Li et al.; the remainder is prompt length and the choice of median. The same paper's tier analysis puts a long Gemini prompt at 9.2 Wh and 28 mL total water — inside Li et al.'s 10-25 mL range.
+Google's 0.26 mL per median Gemini text prompt is a Category 2 water-usage-effectiveness figure: freshwater consumed inside the facility for cooling only, excluding water consumed at upstream generation plants. The authors reconstruct it to within 2.3% from Google's own published inputs (0.24 Wh/prompt, fleet WUE 1.15 L/kWh, 8% overhead exclusion), obtaining 0.254 mL. Adding the water consumed generating that electricity — at a US thermoelectric intensity of 1.80 L/kWh — adds 0.471 mL, for a boundary-complete total of 0.725 mL, 179% above the disclosure. The boundary choice accounts for a factor of ~2.8 on a median prompt. The paper's tier analysis, which scales energy linearly with token count, puts a long Gemini prompt (11,500 tokens) at 9.2 Wh and 28 mL total water (Monte Carlo 90% interval 13-55 mL), against 0.97 mL for a short prompt (400 tokens).
 
 ## Key Data
 
@@ -56,7 +56,7 @@ The reconstruction is arithmetic on Google's published inputs, so it verifies th
 
 ## Relation to existing corpus
 
-This is the independent verification flagged as missing in `research/water/_index.md` and in `research/water/017-google-2025-gemini-water-measurements.md`. It settles the boundary question: Google's 0.26 mL counts on-site evaporative loss only and excludes the water behind the electricity. It partially reconciles the gap with `research/water/018-li-2025-cacm-ai-water-projections.md` (10-25 mL/query): boundary explains ~2.8x, prompt-length tier explains most of the rest (a long prompt reaches 28 mL on a full boundary). It does not vindicate either side — Li et al.'s figure is a 2023-vintage estimate for a different model on Microsoft infrastructure.
+This reconstructs Google's 0.26 mL in `research/water/017-google-2025-gemini-water-measurements.md` from Google's own inputs and adds the generation term; it does not measure anything independently. Google's figure counts on-site evaporative loss only and excludes the water behind the electricity. The paper does not cite Li et al.; the comparison with `research/water/001-li-2023-making-ai-less-thirsty.md` (16.904 mL per medium request on a US-average scope 1+2 boundary, prompt defined by word count) is made in the folder README. Prompt definitions differ: this paper tiers by token count (400, 2,000, 11,500) following Jegham et al.
 
 ---
 Retrieved: 2026-09-19

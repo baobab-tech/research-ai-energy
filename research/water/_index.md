@@ -1,6 +1,6 @@
 # Water Index
 
-16 excerpts, every one verified against its source. Summary in [README.md](README.md).
+22 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -19,4 +19,10 @@
 | 032 | [Guidi et al., 2026](032-guidi-dominici-2026-scope1-scope2-water-geography.md) | Across 472 US Hyperscale Facilities, Electricity-Related Water Is 75% of Operational Water Consumption — and Lands in Different Places from Cooling Water |
 | 033 | [Akinade et al., 2026](033-akinade-2026-water-consumption-impact-utility-burden.md) | One Meta Campus's Peak-Day Cooling Demand Equals 134% of Its Host Utility's Delivery Capacity; Burden Across Ten US Sites Spans Three Orders of Magnitude |
 | 034 | [CRS, 2026](034-crs-2026-data-centers-water-faq.md) | CRS: Direct Data-Centre Water Is ~2% of US Water Consumption; IEA Puts the Direct:Indirect Split at 40:60; No Federal Agency Has Ever Measured It |
-| 035 | [Gaster (ITIF), 2026](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md) | Quantified Cooling Trade-Offs: Dry Cooling Cuts Water >90% for a 1-1.5% Output Penalty; Hybrid Cuts Evaporation 75%; and the LBNL Indirect Figure Turns on Hydro |
+| 035 | [Gaster (ITIF), 2026](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md) | Quantified Cooling Trade-Offs at Power Plants: Dry Cooling Cuts Water >90% for a 1-1.5% Output Penalty; Hybrid Cuts Evaporation 75%; and the LBNL Indirect Figure Turns on Hydro |
+| 036 | [Rosa et al., 2026](036-rosa-2026-global-data-centres-water-gap-exposure.md) | 25% of 9,347 Mapped Data Centres Sit in Grid Cells Where Water Demand Exceeded Supply for at Least One Month a Year; the Share Rises to 33% at +3 °C |
+| 037 | [Masanet, 2026](037-masanet-2026-estimating-data-center-water-use-best-practices.md) | Data-Centre Water Estimates Span 24-Fold for One US 2030 Scenario Depending on Which Published Inputs Are Chosen; 85% of Studies With Indirect Estimates Do Not State Their Hydropower Accounting |
+| 038 | [Alston et al., 2026](038-alston-2026-cooling-choices-shift-water-across-grid.md) | In a Michigan Grid Model, Air-Cooled Chillers Cut a 200 MW Data Centre's Total Water 44% but Moved 96.6% of It to Power Generators |
+| 039 | [IEA, 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | IEA, October 2026: Hyperscaler WUE Figures Use Two Different Water Measures, and 34% of AI Data-Centre Capacity Sits in High Baseline Water Stress |
+| 040 | [DRBC, 2026](040-drbc-2026-delaware-basin-data-centre-tracking.md) | The Delaware River Basin Commission Counts About 65 Operating Data Centres in the Basin and Has Received No Application From Any, Because All Buy Public Supply |
+| 041 | [Texas Governor, AG and Tribune, 2026](041-twdb-2026-texas-data-centre-water-survey-compliance.md) | Texas Surveys Data Centres' Water Use Annually: 233 of 334 Facilities Identified for 2020-2025 Never Returned a Survey, and the Penalty Is a $500 Misdemeanour |

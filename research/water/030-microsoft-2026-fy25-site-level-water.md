@@ -67,7 +67,7 @@ Global average WUE 0.27 L/kWh; 25% reduction against a 2022 baseline; 2030 targe
 | Querétaro (MX) | 6,362 | 19 | 2.986 | 1,119 |
 | Cheyenne (WY) | 1,091,460 | 188 | 0.172 | 61 |
 
-(L/kWh here is withdrawal per unit of electricity — not WUE, which is a consumption metric. The two differ by whatever is discharged.)
+(L/kWh here is withdrawal per unit of total site electricity, not per unit of IT energy. The IEA (2026) records Microsoft's WUE numerator as withdrawal, so the 0.27 L/kWh headline is a withdrawal-based WUE; Google's WUE is consumption-based. See `research/water/039-iea-2026-powering-ai-wue-measures-water-stress.md`.)
 
 ## Methodology
 

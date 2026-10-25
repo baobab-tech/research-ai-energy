@@ -1,4 +1,4 @@
-# US states legislated on data-centre cost allocation in 2026; water and energy disclosure bills were mostly introduced and not enacted
+# US states legislated mainly on data-centre cost allocation in 2026; water reporting passed in Virginia and California, and the other disclosure bills listed were introduced and not enacted
 
 **Topic:** Policy and regulation — what US state data-centre law actually passed in 2026
 **Source:** Virginia General Assembly 2026 session; MultiState legislative tracking; ArentFox Schiff survey
@@ -9,7 +9,7 @@
 
 ## Finding
 
-Where US states legislated on data centres in 2026, they legislated about who pays for electricity, not about what facilities emit or consume. Virginia passed 15 data-centre bills in its 2026 session, led by HB 1393, which directs the electric utility to petition the State Corporation Commission for rates recovering new generating-capacity costs from customers with 25 MW or more of demand. The water and energy disclosure bills introduced across at least seven states — California AB 1577 (monthly water reports to the Energy Commission), Iowa HF 2447, Michigan SB 762, Iowa HF 2261, South Carolina HB 4583 (mandatory closed-loop cooling, zero net water withdrawal), Kansas SB 400, Georgia SB 421 (banning local NDAs that conceal energy and water use) — were introduced, not enacted, as of the reporting dates. Virginia SB 417, conditioning grant funds on treated wastewater use, failed crossover and was carried to 2027.
+Where US states legislated on data centres in 2026, they legislated about who pays for electricity, not about what facilities emit or consume. Virginia passed 15 data-centre bills in its 2026 session, led by HB 1393, which directs the electric utility to petition the State Corporation Commission for rates recovering new generating-capacity costs from customers with 25 MW or more of demand. Water and energy disclosure bills in Iowa HF 2447, Michigan SB 762, Iowa HF 2261, South Carolina HB 4583 (mandatory closed-loop cooling, zero net water withdrawal), Kansas SB 400 and Georgia SB 421 (banning local NDAs that conceal energy and water use) were introduced, not enacted, as of the reporting dates. Water reporting did pass in Virginia (HB 496, SB 553) and, after the reporting dates, in California (AB 2619 and AB 2469, signed 21 September 2026; see `027-ncsl-california-2026-state-data-centre-water-laws.md`). Virginia SB 417, conditioning grant funds on treated wastewater use, failed crossover and was carried to 2027.
 
 ## Key Data
 
@@ -25,7 +25,7 @@ Where US states legislated on data centres in 2026, they legislated about who pa
 | Indiana | HB 1210 | Data centres with sales-tax exemptions share 1% of savings with localities | Enacted, effective 12 March 2026 |
 | Georgia | SB 421 | Prohibits local NDAs hiding energy and water usage data | Introduced |
 | South Carolina | HB 4583 | Closed-loop cooling mandate; zero net water withdrawal and net zero wastewater discharge | Introduced |
-| California | AB 1577 | Monthly data-centre water consumption and WUE reports to the Energy Commission | Introduced |
+| California | AB 1577 | Permitting estimates of energy, generation and sound; annual operational report to the Energy Commission (PUE, fuel, cooling data, renewable procurement, noise) | Signed 2026-09-21 (see 027) |
 | Ohio | — | Governor directed the Tax Credit Authority to pause new exemption requests, 27 May | Executive, not statute |
 
 ## Methodology
@@ -34,7 +34,7 @@ Bill status from legislative trackers as of March 2026; enacted/effective dates 
 
 ## Limitations and conflicts
 
-These are secondary trackers, not statute text; bill numbers are reliable, effective dates and final amended content are not. MultiState is a subscription government-relations firm serving corporate clients; ArentFox Schiff is a law firm. Sessions ran past the reporting dates, so bills listed as introduced may since have passed or died. The substantive pattern is nonetheless clear from the enacted set: every enacted 2026 instrument allocates cost or conditions tax benefit, and the water and energy disclosure measures — the ones that would generate data usable for research — were the ones that did not pass.
+These are secondary trackers, not statute text; bill numbers are reliable, effective dates and final amended content are not. MultiState is a subscription government-relations firm serving corporate clients; ArentFox Schiff is a law firm. Sessions ran past the reporting dates, so bills listed as introduced may since have passed or died. Most enacted 2026 instruments allocate cost or condition a tax benefit; the Virginia water-reporting measures and the later California laws are the exceptions, and the other disclosure bills listed had not passed as of the reporting dates.
 
 ## Relation to existing corpus
 

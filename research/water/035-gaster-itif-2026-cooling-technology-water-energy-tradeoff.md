@@ -1,4 +1,4 @@
-# Quantified Cooling Trade-Offs: Dry Cooling Cuts Water >90% for a 1-1.5% Output Penalty; Hybrid Cuts Evaporation 75%; and the LBNL Indirect Figure Turns on Hydro
+# Quantified Cooling Trade-Offs at Power Plants: Dry Cooling Cuts Water >90% for a 1-1.5% Output Penalty; Hybrid Cuts Evaporation 75%; and the LBNL Indirect Figure Turns on Hydro
 
 **Topic:** Water — cooling technology water/energy trade-off; critique of the indirect-water multiplier
 **Source:** Robin Gaster, Information Technology and Innovation Foundation (ITIF), 2026

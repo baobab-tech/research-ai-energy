@@ -1,10 +1,10 @@
 # Research Queue
 
-Last updated: 2026-09-19
+Last updated: 2026-10-25
 
 ## State
 
-126 excerpts, one file per finding. Every excerpt has been read against its source, carries a
+135 excerpts, one file per finding. Every excerpt has been read against its source, carries a
 stated system boundary, and records funding and affiliation.
 
 ## Complete
@@ -19,6 +19,30 @@ and were rewritten; the rest were removed. Removals fell into five groups: sourc
 data-centre content whose relevance had been asserted by the excerpt, duplicate write-ups of one
 source, files whose headline claims were not in the cited paper, one file citing the wrong paper
 entirely, and files whose claims inverted what the source states.
+
+## 2026-10-25 water update
+
+Nine excerpts added (water 036-041, policy 027-029). Corrections to water/027, 030, 035,
+policy/024 and washing/023, and to the statements in README.md, RESEARCH_PLAN.md and the water
+and policy READMEs that every state disclosure bill failed. Other folders were not re-audited.
+
+Needs manual retrieval (blocked to automated routes):
+
+- [ ] Albatayneh 2026, *Resources, Conservation and Recycling* (Texas water-energy-food stress),
+      doi 10.1016/j.resconrec.2026.109144
+- [ ] Alobid & Szűcs 2026, *Next Sustainability* review, doi 10.1016/j.nxsust.2026.100470
+- [ ] Wang et al. 2026, *J. Cleaner Production* (WUE across China), doi 10.1016/j.jclepro.2026.149559;
+      Brahmbhatt et al. 2026 (burden shifting), SSRN 6722099
+- [ ] Kordani et al. 2026, *Discover Sustainability* (water and carbon in cooling), doi 10.1007/s43621-026-04733-1
+- [ ] Warren Senate report, 2 October 2026; UNECE Sustainable Data Centres page; Reuters 14 October on India
+- [ ] Commission dashboard totals for the second reporting period (link.europa.eu/q7x39t)
+- [ ] University of Minnesota report on data centres in Southeast Minnesota (openalex W7223427921)
+
+Leads not yet chased: Mistral Large 2 LCA and Altman's 0.32 mL as primaries; CEEW and Systemiq 2026
+report on India; Environmental Law Institute analysis; Thames Water document behind the Global Action
+Plan range; arXiv 2603.02705 ("Small Bottle, Big Pipe"; check against water/033); AWWA "Cooling the
+Cloud"; the University of Michigan estimate of 14 billion gallons off-site cited by Bloomberg; Meta's
+calendar-2025 data when published.
 
 ## Next
 
