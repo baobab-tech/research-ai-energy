@@ -1905,3 +1905,14 @@ Siddik et al. 2021; water/045 UT Austin BEG white paper.
 ### Blocked
 SELC's health-damage study (registration gate), Reuters (read via syndicated copy only), VCU paper,
 Senate EPW letter, NGI, Wired (paywall), Bloomberg original (paywall), NYT on Pecos County.
+
+### Manual retrievals, 2026-10-26
+Supplied by the user and written with `Retrieval: manual` (CLAUDE.md rule 12): water/046 Privette,
+Barros and Cai, *AGU Advances* (publisher PDF, previously blocked by Wiley); community/028 Pitt, Suen
+and Plisko, VCU (report PDF); community/029 Reuters 2026-07-14 (pasted text).
+Read and not written: SELC press release of 2026-02-16 (pasted). It describes EmPower Analytics'
+study of the 41 permanent turbines but the study was not supplied, and a press release is not full
+text (CLAUDE.md rule 2). Figures noted in the queue for when the study arrives.
+Arithmetic done here: Reuters 2,500 short tons NOx = about 2,270 t = about 260 kg/h.
+Checked against the paper: VCU 218.03 to 562.01 tons NOx (+111%), 42.91 to 169.29 tons CO (+196%),
+permitted NOx 9,995 tons, actual 2022 NOx 460 tons = 4.6%.

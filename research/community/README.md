@@ -1,6 +1,6 @@
 # Grid and Community Impact
 
-12 excerpts, every one verified against its source, on electricity prices, cost allocation, siting conflict, air quality and
+14 excerpts, every one verified against its source (excerpts 028 and 029 were read from copies the user supplied), on electricity prices, cost allocation, siting conflict, air quality and
 environmental justice. Files 016 onward are regulatory filings, grid-operator data and
 peer-reviewed empirics from 2026.
 
@@ -50,6 +50,17 @@ ozone non-attainment airshed ([022](022-naacp-xai-2026-memphis-turbines-clean-ai
 Nationally, 74 gas plants are proposed for data centres totalling 143 GW and 662 Mt CO2e a year,
 88% of them in counties with below-average income
 ([024](024-environmental-integrity-2026-gas-plants-for-data-centers.md)).
+
+Reuters, from regulator emails, counts 59 unpermitted xAI turbines for Colossus 2 and models about
+2,500 short tons of NOx a year from 30 of them at 80% load. About 46% of residents within five miles
+in DeSoto County, Mississippi, are Black against 33% countywide, and about 94% on the Tennessee side
+against 52% in Shelby County ([029](029-reuters-2026-xai-turbines-unpermitted-analysis.md)). Backup
+generators are a smaller source and show a different pattern. In Northern Virginia, reported
+generator NOx rose 111% from 2015 to 2023, to 562 tons; actual emissions were 4% to 10% of permitted
+totals; and block-group exposure correlates with lower income, fewer degrees and fewer owner-occupiers,
+with no significant correlation to non-white share
+([028](028-vcu-2026-northern-virginia-data-centre-generator-emissions.md)). The VCU method
+interpolates emission tonnage and is not a dispersion model.
 
 Coal retirements fell to 2.6 GW in 2025, the lowest since 2010, with utility plans showing 4 GW
 less coal retirement and 8 GW more gas ([025](025-eia-rmi-2026-retirement-delays-data-center-load.md)).

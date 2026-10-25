@@ -4,7 +4,7 @@ Last updated: 2026-10-25
 
 ## State
 
-145 excerpts, one file per finding. Every excerpt has been read against its source, carries a
+148 excerpts, one file per finding. Every excerpt has been read against its source, carries a
 stated system boundary, and records funding and affiliation.
 
 ## Complete
@@ -52,15 +52,12 @@ community/022 and water/035.
 
 Pointers and leads not yet written:
 
-- [ ] VCU study of Northern Virginia data-centre generator emissions (news.vcu.edu, Feb 2026): actual
-      emissions 4-7% of permitted, generator emissions up 111-196% (2015-23). The paper is behind a bot
-      wall; paste it to write the excerpt
 - [ ] PEC / EmPower Analytics COBRA study (Vantage VA2, Sterling): modelled, permit-based, commissioned
       by an advocacy group
-- [ ] Reuters 2026-07-14 on xAI pollution and Black communities: own modelling of 32 of 59 turbines
-      (about 2,500 t NOx, 4,000 CO, 22 formaldehyde at 80% load); read only via a syndicated copy
-- [ ] SELC / EmPower health-damage study of the 41 permanent turbines ($30-44M a year): behind a
-      registration gate; paste it
+- [ ] SELC / EmPower health-damage study of the 41 permanent turbines: only SELC's press release was
+      supplied ($30-44M a year in health damages; up to 0.5 µg/m³ PM2.5; commissioned by SELC, led by
+      Dr. Michael Cork). The study itself is on SELC's ShareFile
+      (southernenvironment.sharefile.com/share/view/eb945349f3c14a12/foc0fb51-03a4-405e-9198-b5f76b4661b2); paste the PDF to write the excerpt
 - [ ] EPA's 2026 turbine rule (temporary-turbine category, reduced monitoring) cited by the
       Environmental Protection Network; chase the Federal Register notice
 - [ ] EDF analysis of presidential air-pollution exemption requests (Grist, 2026-02-24)
@@ -68,8 +65,12 @@ Pointers and leads not yet written:
       Ohio Bloom fuel-cell permit: read only via secondary pages
 - [ ] Texas rows for community/024 (Environmental Integrity Project: 32 plants, 287 Mt GHG, 20,000 t NOx)
 - [ ] Siddik et al. 2024 (*Water Resources Research*) and Meta's primary indirect-water figure
-- [ ] Privette, Barros & Cai (*AGU Advances* 2026), the one peer-reviewed water-boundary critique still
-      blocked by Wiley
+
+## Manual retrievals, 2026-10-26
+
+Water 046 (Privette et al., publisher PDF), community 028 (VCU report PDF) and community 029 (Reuters
+text) were read from copies the user supplied and carry `Retrieval: manual`. This also clears two
+items from the 2026-10-25 lead list above (VCU, Reuters) and the earlier Privette item.
 
 ## Next
 

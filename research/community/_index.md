@@ -1,6 +1,6 @@
 # Grid and Community Impact Index
 
-12 excerpts, every one verified against its source. Summary in [README.md](README.md).
+14 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -16,3 +16,5 @@
 | 025 | [EIA / RMI / Evergy, 2026](025-eia-rmi-2026-retirement-delays-data-center-load.md) | US coal retirements fell to 2.6 GW in 2025, the lowest since 2010; utility resource plans now show 4 GW less coal retirement and 8 GW more gas than six months earlier — but the federal data does not attribute this to data centres |
 | 026 | [CRS, 2026](026-crs-2026-data-centers-water-municipal-supply.md) | Congress's research service finds municipal systems supply ~97% of US data-centre on-site water, that rates and service agreements are largely non-public, and that no comprehensive dataset on data-centre water sources exists |
 | 027 | [GMU CRA / Integra, 2026](027-property-values-2026-null-findings-thin-evidence.md) | Two 2026 analyses find no measurable data-centre penalty on nearby house prices; both have small samples, one was commissioned by a developer seeking approval, and neither is peer-reviewed |
+| 028 | [Pitt et al., 2026](028-vcu-2026-northern-virginia-data-centre-generator-emissions.md) | Northern Virginia Data Centres' Reported Generator NOx Rose 111% From 2015 to 2023, to 562 Tons, and Actual Emissions Are 4-7% of What Their Permits Allow |
+| 029 | [Reuters, 2026](029-reuters-2026-xai-turbines-unpermitted-analysis.md) | Reuters Counts 59 Unpermitted xAI Turbines for Colossus 2 From Regulator Emails and Models About 2,500 Tons of NOx a Year From 30 of Them; Residents Within Five Miles Are Disproportionately Black |

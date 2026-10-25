@@ -1,6 +1,6 @@
 # Water Index
 
-26 excerpts, every one verified against its source. Summary in [README.md](README.md).
+27 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -30,3 +30,4 @@
 | 043 | [UNECE, 2026](043-unece-2026-sustainable-data-centres-central-asia.md) | UNECE Is Preparing Water-Footprint Analysis for Data Centres in Central Asia, Where No Mandatory Water Reporting Exists; Its Page States Figures Without Sources |
 | 044 | [Siddik et al., 2021](044-siddik-2021-environmental-footprint-us-data-centers.md) | About Three-Fourths of US Data Centres' 2018 Operational Water Footprint Was Indirect, but Direct Water Is Over 40% of the Scarcity-Weighted Footprint |
 | 045 | [UT Austin BEG, 2025](045-beg-2025-texas-data-centre-water-white-paper.md) | A UT Austin Scenario Study Puts Texas Data Centres' Water at 33, 225 and 348 Billion Gallons for 2025, 2030 and 2040, About 60% of It Indirect |
+| 046 | [Privette et al., 2026](046-privette-2026-data-centers-water-footprint-transparency.md) | A Peer-Reviewed Commentary Finds Data-Centre Water Use Is Small Nationally, Large Locally and Largely Undisclosed, Citing Council Bluffs at 21% and The Dalles at 29% of City Use |

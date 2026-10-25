@@ -10,7 +10,7 @@
 A sourced corpus on the environmental footprint of AI systems: energy, emissions, water, grid
 effects, and the distance between corporate environmental claims and the data underlying them.
 
-145 excerpts, one file per finding, each checked against its source by an AI verification pass
+148 excerpts, one file per finding, each checked against its source by an AI verification pass
 (see AI use below). Each records one source, its numbers, the system boundary those numbers were
 computed on, and what the source omits.
 
@@ -46,12 +46,12 @@ in its excerpt. Details are in [NOTICE.md](NOTICE.md).
 | Topic | Focus | Excerpts |
 |-------|-------|---------:|
 | [GHG emissions](research/ghg/) | Training, inference, embodied, and aggregate figures | 21 |
-| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 26 |
+| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 27 |
 | [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 21 |
 | [Greenwashing](research/washing/) | Claims against underlying disclosure, by named company | 11 |
 | [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments | 19 |
 | [Frugal AI](research/frugal/) | Energy measurements of efficiency techniques | 18 |
-| [Grid and community](research/community/) | Prices, cost allocation, siting, environmental justice | 12 |
+| [Grid and community](research/community/) | Prices, cost allocation, siting, environmental justice | 14 |
 | [AI-for-climate narrative](research/narrative/) | Avoided-emissions claims and their counterfactuals | 17 |
 
 ## Findings

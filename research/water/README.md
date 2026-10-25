@@ -1,6 +1,6 @@
 # Water
 
-26 excerpts, every one verified against its source. Excerpts 042 and 043 were read from copies the user supplied.
+27 excerpts, every one verified against its source. Excerpts 042, 043 and 046 were read from copies the user supplied.
 
 [Full index](_index.md)
 
@@ -120,6 +120,11 @@ million gallons, with replenishment covering 78% of **freshwater** consumption a
 Electricity-related water is 75% of operational water consumption across 472 US hyperscale
 facilities, and it lands in different basins from the facilities themselves
 ([032](032-guidi-dominici-2026-scope1-scope2-water-geography.md)).
+
+A peer-reviewed commentary reports the same gap from the facility side: WUE is tracked by fewer than
+one-third of operators, utilities redact records, and cited local shares include 21% of Council Bluffs
+water use and 29% of The Dalles demand, none independently derived
+([046](046-privette-2026-data-centers-water-footprint-transparency.md)).
 
 State and basin regulators see little of it. Texas's water board surveyed 329 data centres for
 2025 and about 30% responded; 233 of 334 facilities identified for 2020 to 2025 never returned a
