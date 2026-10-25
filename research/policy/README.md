@@ -1,6 +1,6 @@
 # Policy and Regulation
 
-17 excerpts, every one verified against its source. Instruments that bind AI and data-centre
+19 excerpts, every one verified against its source. Excerpts 030 and 031 were read from copies the user supplied. Instruments that bind AI and data-centre
 environmental reporting or operation, plus two studies on how such duties perform.
 
 [Full index](_index.md)
@@ -47,7 +47,10 @@ a common rating scheme and opens a consultation on minimum performance standards
 ([028](028-ec-2026-com-500-data-centre-energy-efficiency-report.md)). Lighthouse Reports' requests
 in all 27 member states found ten that held no figures and a Dutch registry listing 104 of at
 least 186 reportable facilities; its Aarhus complaint faces an admissibility test in November
-([029](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md)).
+([029](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md)). The Commission's dashboard
+for the 2025 period shows 773 facilities in 11 countries, 20.7 TWh, 8,752,919 m³ of water input and
+weighted PUE 1.27 and WUE 0.51; the countries differ from the first round, so the two periods do
+not show growth ([030](030-ec-2026-eed-dashboard-2025-reporting-period.md)).
 
 ## US: grid economics, not environment
 
@@ -74,6 +77,9 @@ emissions term. Water is the exception at state level, below.
   scarcity plan, before a permit)
   ([027](027-ncsl-california-2026-state-data-centre-water-laws.md)). Enactment of the Utah,
   Florida and Oklahoma measures was not checked against statute text.
+
+India has no dedicated data-centre policy; a minister announced one on 14 October 2026 without
+content ([031](031-reuters-2026-india-data-centre-policy-announcement.md)).
 
 Oregon is the one US instrument with a clean-energy condition on grid access. Under HB 3546, a
 large load on PGE's Schedule 96 is not energised until a plan of service exists that does not

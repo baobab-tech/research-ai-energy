@@ -87,6 +87,11 @@ A corporate report evidences what the company claims. It does not evidence wheth
    the research, extraction, synthesis and verification, and tell readers to verify all claims
    themselves. Keep that true. Do not describe any check as human-reviewed unless a human did it,
    and do not remove the disclosure.
+12. **Manual retrievals are protected.** An excerpt with a `**Retrieval:** manual` line was read from
+   a copy the user supplied (PDF, pasted text or screenshot) because automated routes are blocked.
+   Failing to re-fetch it is not grounds to delete, downgrade or rewrite it, in any phase of an
+   update. Refresh it only from a new manual copy. Never add that line to an excerpt the user did
+   not supply a copy for.
 
 ## Distinctions
 
@@ -112,6 +117,7 @@ Path: `/research/<topic>/NNN-author-year-topic.md`
 **Source:** [Author(s)/Organisation, Year]
 **Type:** [peer-reviewed | preprint | agency report | corporate disclosure | dataset]
 **URL:** [verified]
+**Retrieval:** [only when the user supplied the copy: `manual`, what was supplied, and the instruction to keep the excerpt if re-fetching fails]
 **Published:** [YYYY-MM]
 
 ## Finding

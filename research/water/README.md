@@ -1,6 +1,6 @@
 # Water
 
-22 excerpts, every one verified against its source.
+24 excerpts, every one verified against its source. Excerpts 042 and 043 were read from copies the user supplied.
 
 [Full index](_index.md)
 
@@ -120,7 +120,10 @@ California AB 2619 and AB 2469
 ([policy 027](../policy/027-ncsl-california-2026-state-data-centre-water-laws.md)). The EU
 reporting scheme and the access dispute around it are in
 [policy 028](../policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md) and
-[policy 029](../policy/029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md).
+[policy 029](../policy/029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md). The Commission's
+dashboard for the 2025 period shows 773 facilities in 11 countries reporting 8,752,919 m³ of water
+input and a weighted WUE of 0.51
+([policy 030](../policy/030-ec-2026-eed-dashboard-2025-reporting-period.md)).
 
 ## Cooling
 
@@ -157,9 +160,12 @@ found scientific uncertainty on aquifer availability
 - Meta has published no FY2025 water data; its latest covers calendar 2024.
 - No measurement of water consumption at liquid-cooled or immersion-cooled sites. The IEA and
   Gaster state that liquid cooling with dry coolers limits on-site water; both are modelled or
-  announced, and Masanet notes closed loops still need fill water and humidification.
+  announced. A 103-source review states that the direct-liquid-cooling figures derive largely
+  from simulation and vendor data ([042](042-alobid-2026-ai-water-energy-footprint-review.md)),
+  and Masanet notes closed loops still need fill water and humidification.
 - No facility-level water consumption for most data centres. Texas's survey reached about 30% of
   facilities, the Delaware basin regulator sees none, and the EU database is not public at
   facility level.
-- The Commission's aggregate EU totals for the second reporting period, and Meta's calendar-2025
-  water data, are not held.
+- Meta's calendar-2025 water data is not held. Central Asia has no mandatory water reporting for
+  data centres, and UNECE's own analysis is unpublished
+  ([043](043-unece-2026-sustainable-data-centres-central-asia.md)).

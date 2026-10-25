@@ -1,6 +1,6 @@
 # Policy and Regulation Index
 
-17 excerpts, every one verified against its source. Summary in [README.md](README.md).
+19 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -21,3 +21,5 @@
 | 027 | [NCSL / California, 2026](027-ncsl-california-2026-state-data-centre-water-laws.md) | About 100 State Bills in 39 States Addressed Data-Centre Water in 2025-26; California Signed Two Water Laws on 21 September 2026, One Requiring Use Estimates Under Penalty of Perjury |
 | 028 | [European Commission, 2026](028-ec-2026-com-500-data-centre-energy-efficiency-report.md) | The Commission's September 2026 Report Puts Average EU Reported WUE at 0.58 m³/MWh on 458 Facilities and Finds About Half of Reporters Above Its PUE 1.5 and WUE 0.4 Baselines |
 | 029 | [Lighthouse Reports, 2026](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md) | Lighthouse Reports' Freedom-of-Information Requests Across 27 EU Member States: Ten Said They Hold No Data-Centre Figures, and the Dutch Registry Lists 104 of at Least 186 Reportable Facilities |
+| 030 | [European Commission dashboard, 2026](030-ec-2026-eed-dashboard-2025-reporting-period.md) | Commission Dashboard for the 2025 Reporting Period: 773 Data Centres in 11 Countries Report 20.7 TWh and 8.75 Million m³ of Water Input; Weighted WUE 0.51 |
+| 031 | [Reuters, 2026](031-reuters-2026-india-data-centre-policy-announcement.md) | India Has No Dedicated Data-Centre Policy and a Minister Announced One on 14 October 2026 Without Saying What It Would Cover |

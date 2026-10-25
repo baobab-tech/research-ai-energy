@@ -21,7 +21,7 @@ From October 2025 Lighthouse Reports requested, in all 27 member states, the ind
 | Netherlands: facilities in the RVO registry | 104 | Lighthouse, from the partial response |
 | Netherlands: commercial data centres of 500 kW or more, end of 2025 | 186 | Dutch Data Center Association, cited by Lighthouse |
 | France | The environment ministry released a document with columns in random order after the access commission ruled it must answer | Lighthouse's account |
-| Commission figures for 2025, as relayed by Politico | 20.7 TWh and more than 8 million m³ of water, up 26% and 52% on 2024 | Politico; no Commission document containing them was retrieved |
+| Commission figures for 2025, as relayed by Politico | 20.7 TWh and more than 8 million m³ of water, up 26% and 52% on 2024 | Politico. The totals match the Commission dashboard for 2025 (`research/policy/030-ec-2026-eed-dashboard-2025-reporting-period.md`); the percentages could not be reproduced |
 
 ## Methodology
 
@@ -29,7 +29,7 @@ Freedom-of-information requests and appeals, a request to the Commission for a s
 
 ## Limitations and conflicts
 
-Lighthouse is both the investigator and the complainant, and its account of government responses is not independently verified here. The Dutch comparison counts commercial facilities only, so 104 of 186 understates registry coverage of all facilities and overstates the gap if some registered sites fall outside the association's count. The Commission's 2025 totals as Politico describes them (20.7 TWh and over 8 million m³ for "Europe's data centers") cannot be traced to a Commission document and cannot be reconciled with the 6,223,391 m³ and 14,088 GWh of the first period in `research/policy/020-dg-ener-2025-first-eu-data-centre-reporting-round.md`; they appear to be reported-subset totals, since the Commission's own estimate of all EU data-centre consumption in 2024 is 68 TWh (`research/policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md`). The Commission's aggregate dashboard is a Qlik page that does not render for automated retrieval.
+Lighthouse is both the investigator and the complainant, and its account of government responses is not independently verified here. The Dutch comparison counts commercial facilities only, so 104 of 186 understates registry coverage of all facilities and overstates the gap if some registered sites fall outside the association's count. The Commission's 2025 totals as Politico describes them (20.7 TWh and over 8 million m³ for "Europe's data centers") are the reporting subset of 773 facilities in 11 countries, not all EU data centres: the Commission's own estimate of EU data-centre consumption in 2024 is 68 TWh (`research/policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md`). Against the first period's 14,088 GWh and 6,223,391 m³ (`research/policy/020-dg-ener-2025-first-eu-data-centre-reporting-round.md`) the totals are +47% and +41%, not Politico's +26% and +52%, and the two periods cover different countries and facilities. The dashboard is a Qlik page that does not render for automated retrieval; the figures were read from a user-supplied screenshot.
 
 ## Relation to existing corpus
 

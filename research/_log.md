@@ -1856,3 +1856,13 @@ independent blogs return in full. Instagram and Facebook return a caption. All t
 - IEA reports: the PDF on iea.blob.core.windows.net downloads directly when the iea.org page is blocked.
 - The arXiv listing parsed with `paste - - -` misaligned titles and ids. Confirm every record with
   `export.arxiv.org/api/query?id_list=<id>` before citing.
+
+### Manual retrievals, 2026-10-25
+The user supplied copies of sources blocked to automated routes. Written with `Retrieval: manual`
+(protected by CLAUDE.md rule 12, METHOD.md Phase 3 and `skills/verification.md` check 11):
+water/042 Alobid & Szűcs (publisher PDF); water/043 UNECE page (pasted text); policy/030 Commission
+EED dashboard, 2025 period (screenshot); policy/031 Reuters 14 October on India (pasted text).
+Read and not written: ESMC report 26-03 (Southeast Minnesota Community Needs Assessment, December
+2025), which holds no data-centre content and is not the Minnesota data-centre report sought.
+Resolved: the Politico 20.7 TWh and >8 million m³ figures are the dashboard totals for 773 facilities
+in 11 countries; Politico's +26% and +52% do not reproduce from the first-period totals (+47%, +41%).

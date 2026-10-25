@@ -1,6 +1,6 @@
 # Water Index
 
-22 excerpts, every one verified against its source. Summary in [README.md](README.md).
+24 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -26,3 +26,5 @@
 | 039 | [IEA, 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | IEA, October 2026: Hyperscaler WUE Figures Use Two Different Water Measures, and 34% of AI Data-Centre Capacity Sits in High Baseline Water Stress |
 | 040 | [DRBC, 2026](040-drbc-2026-delaware-basin-data-centre-tracking.md) | The Delaware River Basin Commission Counts About 65 Operating Data Centres in the Basin and Has Received No Application From Any, Because All Buy Public Supply |
 | 041 | [Texas Governor, AG and Tribune, 2026](041-twdb-2026-texas-data-centre-water-survey-compliance.md) | Texas Surveys Data Centres' Water Use Annually: 233 of 334 Facilities Identified for 2020-2025 Never Returned a Survey, and the Penalty Is a $500 Misdemeanour |
+| 042 | [Alobid & Szűcs, 2026](042-alobid-2026-ai-water-energy-footprint-review.md) | A Review of 103 Sources Finds the Evidence for Direct Liquid Cooling's Water Advantage Rests on Simulation and Vendor Data, and Per-Query Estimates Differ 2.4-Fold on Measurement Boundary Alone |
+| 043 | [UNECE, 2026](043-unece-2026-sustainable-data-centres-central-asia.md) | UNECE Is Preparing Water-Footprint Analysis for Data Centres in Central Asia, Where No Mandatory Water Reporting Exists; Its Page States Figures Without Sources |

@@ -186,6 +186,9 @@ for f in README.md METHOD.md CLAUDE.md RESEARCH_PLAN.md research/*/README.md; do
   [ "$n" -gt 0 ] && echo "$f: $n style hits"
 done
 
+# 11. Manual retrievals: user-supplied copies. Never delete or downgrade for failing to re-fetch.
+grep -l '^\*\*Retrieval:\*\* manual' research/*/[0-9]*.md
+
 # 10. No changelog scaffolding in the corpus
 grep -rln "supersede\|correction needed\|Corrected excerpt\|Gap closed" \
   research/*/[0-9]*.md research/*/_index.md research/*/README.md README.md

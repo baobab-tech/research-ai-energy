@@ -4,7 +4,7 @@ Last updated: 2026-10-25
 
 ## State
 
-135 excerpts, one file per finding. Every excerpt has been read against its source, carries a
+139 excerpts, one file per finding. Every excerpt has been read against its source, carries a
 stated system boundary, and records funding and affiliation.
 
 ## Complete
@@ -22,7 +22,7 @@ entirely, and files whose claims inverted what the source states.
 
 ## 2026-10-25 water update
 
-Nine excerpts added (water 036-041, policy 027-029). Corrections to water/027, 030, 035,
+Nine excerpts added (water 036-041, policy 027-029), then four more from user-supplied copies (water 042-043, policy 030-031; marked `Retrieval: manual` and protected from pruning, see CLAUDE.md rule 12). Corrections to water/027, 030, 035,
 policy/024 and washing/023, and to the statements in README.md, RESEARCH_PLAN.md and the water
 and policy READMEs that every state disclosure bill failed. Other folders were not re-audited.
 
@@ -30,13 +30,13 @@ Needs manual retrieval (blocked to automated routes):
 
 - [ ] Albatayneh 2026, *Resources, Conservation and Recycling* (Texas water-energy-food stress),
       doi 10.1016/j.resconrec.2026.109144
-- [ ] Alobid & Szűcs 2026, *Next Sustainability* review, doi 10.1016/j.nxsust.2026.100470
 - [ ] Wang et al. 2026, *J. Cleaner Production* (WUE across China), doi 10.1016/j.jclepro.2026.149559;
       Brahmbhatt et al. 2026 (burden shifting), SSRN 6722099
 - [ ] Kordani et al. 2026, *Discover Sustainability* (water and carbon in cooling), doi 10.1007/s43621-026-04733-1
-- [ ] Warren Senate report, 2 October 2026; UNECE Sustainable Data Centres page; Reuters 14 October on India
-- [ ] Commission dashboard totals for the second reporting period (link.europa.eu/q7x39t)
-- [ ] University of Minnesota report on data centres in Southeast Minnesota (openalex W7223427921)
+- [ ] Warren Senate report, 2 October 2026
+- [ ] UNECE slide decks linked from the Sustainable Data Centres page (403): `unece.org/sites/default/files/2026-07/EN-data-centers_0.pdf` and `2026-10/EN-data-centers-CA-KAZ-NPD-Sept-2026.pdf`
+- [ ] Commission dashboard: the Data sheet and the 2024 period for comparison (only the 2025 overview was supplied)
+- [ ] University of Minnesota, "Data Centers, Water, and Energy: Considerations for Local Government Decision-making in Southeast Minnesota" (openalex W7223427921). The PDF supplied, ESMC report 26-03, is the Southeast Minnesota Community Needs Assessment and has no data-centre content
 
 Leads not yet chased: Mistral Large 2 LCA and Altman's 0.32 mL as primaries; CEEW and Systemiq 2026
 report on India; Environmental Law Institute analysis; Thames Water document behind the Global Action

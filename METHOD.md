@@ -68,6 +68,12 @@ not be checked. Never carry a number forward because the corpus already contains
 
 `DELETE` is a valid outcome. An excerpt that misdescribes its source is worse than no excerpt.
 
+One exception to the retrieval requirement: excerpts carrying `**Retrieval:** manual` were read
+from a copy the user supplied because the source blocks automated routes. List them
+(`grep -l '^\*\*Retrieval:\*\* manual' research/*/[0-9]*.md`), skip them in the re-pull step, and
+never prune them for failing to retrieve. They are checked only against a new manual copy. Where
+none is available, say so in the report to the user and leave the excerpt as it is.
+
 ### Phase 4. Prune
 
 Remove, in this order:
