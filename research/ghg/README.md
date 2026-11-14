@@ -1,6 +1,6 @@
 # GHG Emissions
 
-21 excerpts, every one verified against its source, on the greenhouse-gas footprint of AI: training, inference, embodied emissions, and
+23 excerpts, every one verified against its source, on the greenhouse-gas footprint of AI: training, inference, embodied emissions, and
 the aggregate figures published by agencies and operators.
 
 [Full index](_index.md)
@@ -15,6 +15,7 @@ the aggregate figures published by agencies and operators.
 | AI emissions, 2025 | 32.6 to 79.7 MtCO2 | operational only; excludes manufacturing | [022](022-de-vries-gao-2025-ai-carbon-water-footprint.md) |
 | Per-query energy | 0.31 Wh median, IQR 0.16 to 0.60 | full-node, PUE-inclusive, 8xH100 FP8 | [026](026-oviedo-2026-per-query-inference-energy.md) |
 | Per-question energy, measured | 0.058 to 4.26 Wh | device counters only; no PUE, cooling or network | [019](019-dauner-2025-energy-costs-communicating-ai.md) |
+| Agentic working session, per model | 2.3 Wh (GPT-5 nano) to 88.0 Wh (Kimi K3); Fable 5 76.2, Haiku 4.5 5.3 | estimated for closed models; total facility energy; same token budget for all | [033](033-jegham-2026-cleer-per-session-energy-closed-models.md) |
 | Embodied per TPU chip | 386 to 692 kgCO2e | manufacturing, six-year life; operational is 70-90% of lifetime | [027](027-schneider-2025-tpu-lifecycle-embodied-emissions.md) |
 | Hyperscale carbon intensity | 545 gCO2/kWh, 48% above US grid | 403 sites attributed to eGRID plants | [030](030-guidi-2026-us-hyperscale-carbon-intensity.md) |
 
@@ -39,6 +40,18 @@ factor contributes more than hardware and PUE combined.
 
 **Training figures disagree by 2x on undisclosed runs.** Grok 4 is estimated at 72,000 tCO2e by
 the Stanford AI Index and ~154,000 tCO2e by Epoch ([032](032-epoch-2026-grok4-training-emissions.md)).
+
+**Per-model session figures are estimates, and the headline ones are the least certain.** CLEER
+([033](033-jegham-2026-cleer-per-session-energy-closed-models.md)) gives 2.80 Wh for a typical
+Claude Fable 5 chat and 76.2 Wh for a typical agentic session, 14x Claude Haiku 4.5. Fable 5's
+match confidence is 0.133, in the schema's "extrapolated" band, and nearly two-thirds of its proxy
+weight is Kimi K3. Open models are measured at batch 384 on chosen GPUs; closed models are
+projected from latency. The rank of Qwen against GPT-5.6 Terra reverses between the chat and
+agentic workloads. The 640 gCO2e/kWh default assumes gas generation behind the meter; the same
+document's grid default is 0.41 kgCO2e/kWh. Vals ([034](034-vals-2026-open-model-task-footprint-ecologits.md))
+gives 169.5 Wh for a 10-turn Kimi K3 conversation on an H100 16-bit assumption, against CLEER's
+2.25 Wh for a short chat session; the workloads and hardware differ, so the levels are not
+comparable. The two agree on the Kimi K3 to GLM-5.2 ratio (3.4x against 3.0x).
 
 ## Comparisons that need their counterfactual read
 
@@ -76,4 +89,6 @@ many fine-tunings occur, so it supports no aggregate claim in either direction.
 - Foundry-level emission factors per wafer. No primary TSMC or Samsung disclosure at that granularity.
 - NVIDIA accelerator lifecycle assessment. No equivalent to Google's TPU LCA exists.
 - Marginal emissions of added data-centre load. Attribution here is average-intensity only.
-- Agentic and multi-turn workloads. Per-query measurements exclude tool calling by construction.
+- Measured agentic and multi-turn energy. Per-query measurements exclude tool calling by construction; the agentic-session figures in [033](033-jegham-2026-cleer-per-session-energy-closed-models.md) are modelled from fixed token budgets that the authors do not publish.
+- Any provider measurement of a closed model other than Google's Gemini median prompt. Every other closed-model figure is a third-party estimate.
+- Water per session in CLEER (not yet reported) and Vals' hardware and grid inputs.

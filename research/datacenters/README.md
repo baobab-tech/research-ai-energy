@@ -1,6 +1,6 @@
 # Data Centres
 
-21 excerpts, every one verified against its source, on infrastructure: buildout and interconnection, power sourcing, cooling, and
+22 excerpts, every one verified against its source, on infrastructure: buildout and interconnection, power sourcing, cooling, and
 efficiency metrics.
 
 [Full index](_index.md)
@@ -95,6 +95,13 @@ proposed 9 GW Utah campus gives generating-plant water of 16.6 billion gallons a
 combined-cycle turbines and 2 billion for reciprocating engines, with NOx of 1,857 and about
 12,000 tons ([029](029-uce-2026-stratos-onsite-gas-emissions-water-estimate.md)).
 
+Global Energy Monitor's tracker counts 189 GW of US gas capacity in development to serve data
+centres directly, nearly double six months earlier, in a US gas pipeline of 378 GW. 16.9 GW of it
+is under construction (of 52 GW under construction for all uses, twice China's 24 GW). Engines and
+aeroderivatives tied to data centres more than tripled to 45 GW as developers avoid the turbine
+queue. Most of the pipeline is early stage and GEM calls its scale uncertain
+([030](030-gem-2026-us-gas-data-center-189gw.md)).
+
 ## Counter-evidence on overbuild
 
 CBRE reports 1.4% vacancy and 80.4% of 7,481 MW under construction preleased, with Northern
@@ -106,6 +113,7 @@ are separate phenomena.
 ## Gaps
 
 - **GW actually energised per year is published by no source.** The largest hole in this folder.
+- Capacity of the 189 GW that will be built, and by when. GEM's count is a pipeline stock, and 16.9 GW is under construction.
 - Measured emissions from on-site gas at any campus other than Southaven. No source gives trucks per day, gas volumes or emissions for trucked supply.
 - Accelerator depreciation schedules from primary filings. Commentary only.
 - 24/7 carbon-free energy progress reporting for 2026.

@@ -25,3 +25,5 @@
 | 030 | [Guidi et al., 2026](030-guidi-2026-us-hyperscale-carbon-intensity.md) | 403 US hyperscale data centres drew 68-99 TWh and emitted 37-54 MtCO2 in one year, at a carbon intensity 48% above the US grid average |
 | 031 | [EIA, 2026](031-eia-2026-data-center-electricity-outlook.md) | EIA now models data-centre servers separately: ~7% of US commercial electricity in 2025, rising to 22-33% by 2050 |
 | 032 | [Epoch AI / Stanford AI Index, 2026](032-epoch-2026-grok4-training-emissions.md) | Two credible estimates of Grok 4's training emissions differ by 2x (72,000 vs 154,000 tCO2e) — and both are 14-30x GPT-4 |
+| 033 | [Jegham et al. / Sustainable AI Group, 2026](033-jegham-2026-cleer-per-session-energy-closed-models.md) | CLEER estimates agentic-session energy at 76.2 Wh for Claude Fable 5 and 5.3 Wh for Haiku 4.5 across 51 named models; Fable 5's estimate sits in the "extrapolated" confidence band |
+| 034 | [Vals AI, 2026](034-vals-2026-open-model-task-footprint-ecologits.md) | EcoLogits on an assumed H100 stack puts a 10-turn chat at 169.5 Wh on Kimi K3 and 10.5 Wh on DeepSeek V4 Flash; open-weight models only |

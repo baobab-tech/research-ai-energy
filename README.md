@@ -10,7 +10,7 @@
 A sourced corpus on the environmental footprint of AI systems: energy, emissions, water, grid
 effects, and the distance between corporate environmental claims and the data underlying them.
 
-148 excerpts, one file per finding, each checked against its source by an AI verification pass
+151 excerpts, one file per finding, each checked against its source by an AI verification pass
 (see AI use below). Each records one source, its numbers, the system boundary those numbers were
 computed on, and what the source omits.
 
@@ -45,9 +45,9 @@ in its excerpt. Details are in [NOTICE.md](NOTICE.md).
 
 | Topic | Focus | Excerpts |
 |-------|-------|---------:|
-| [GHG emissions](research/ghg/) | Training, inference, embodied, and aggregate figures | 21 |
+| [GHG emissions](research/ghg/) | Training, inference, embodied, and aggregate figures | 23 |
 | [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 27 |
-| [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 21 |
+| [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 22 |
 | [Greenwashing](research/washing/) | Claims against underlying disclosure, by named company | 11 |
 | [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments | 19 |
 | [Frugal AI](research/frugal/) | Energy measurements of efficiency techniques | 18 |
@@ -182,6 +182,15 @@ training figure citing only the final run understates by about 5x
 ([Morrison et al. 2026](research/frugal/018-morrison-2026-olmo3-reasoning-posttraining-17x.md)).
 Test-time scaling multiplies per-query energy roughly 13x
 ([Oviedo et al. 2026](research/ghg/026-oviedo-2026-per-query-inference-energy.md)).
+
+Per-model session estimates exist for 51 named models. CLEER puts a typical agentic working
+session at 76.2 Wh for Claude Fable 5 and 5.3 Wh for Claude Haiku 4.5, under a gas-generation
+carbon scenario, with Fable 5 in the schema's lowest ("extrapolated") confidence band. Open
+models are measured; closed models are projected from latency and matched to open proxies
+([Jegham et al. 2026](research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md)).
+An independent EcoLogits estimate on an H100 assumption gives 169.5 Wh for a 10-turn Kimi K3
+conversation against CLEER's 2.25 Wh for a short chat; workloads and hardware differ
+([Vals 2026](research/ghg/034-vals-2026-open-model-task-footprint-ecologits.md)).
 
 Published per-query figures are not comparable across studies. Task type alone swings energy 25x
 and utilisation another 3 to 5x

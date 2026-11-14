@@ -1,10 +1,10 @@
 # Research Queue
 
-Last updated: 2026-10-25
+Last updated: 2026-11-09
 
 ## State
 
-148 excerpts, one file per finding. Every excerpt has been read against its source, carries a
+151 excerpts, one file per finding. Every excerpt has been read against its source, carries a
 stated system boundary, and records funding and affiliation.
 
 ## Complete
@@ -93,3 +93,27 @@ Standing item: no source publishes GW energised per year.
 Read METHOD.md. An update is audit, search, verify, prune, rebuild. The September 2026 refresh
 added 82 excerpts without reopening any existing file, and verification afterwards found the
 corpus's most-quoted figure was not in its cited paper.
+
+## 2026-11-09 Bloomberg explainer pass
+
+Three excerpts added (ghg 033-034, datacenters 030) from the primaries a Bloomberg explainer
+(2026-11-08, pasted by the user) points to. Bloomberg itself is not written up. Other folders were
+not re-audited.
+
+Leads not yet chased:
+
+- [ ] CLEER technical report PDF (`CLEER-Text-0926.pdf`) and accounting PDF (`CAIEC-0926.pdf`): the
+      web versions were read, sections 5 (clustering distances), 9 (model development), 11
+      (sensitivities) and the annexes were not
+- [ ] Holbrook et al. 2026 (behind-the-meter generation mix, ~75 GW), cited by the CAIEC document
+- [ ] Google 2026 Environmental Report: the page did not render via Jina. Bloomberg attributes the
+      0.24 Wh, 33x and 44x figures to it; the corpus holds them from the August 2025 paper
+      (water/017, May 2024 to May 2025). Check whether the 2026 report restates or updates them
+- [ ] Sierra Club analysis (new US data centres emit more CO2 than Mexico by 2030, permit-based)
+- [ ] RMI estimate of cement emissions from US AI facilities to 2030 (415,000 cars)
+- [ ] EPRI 2024 whitepaper 3002028905 (ChatGPT query vs Google search, ~10x)
+- [ ] Hugging Face / Luccioni AI + Environment primer (cooling "as much as 40%" of data-centre energy)
+- [ ] Delta Electronics claim (0.5% power-supply efficiency gain = ~5 TWh and 2 Mt CO2 a year); vendor claim
+- [ ] Morningstar report on AI disclosure; Watershed AI emissions framework (US PUE 1.45)
+- [ ] Bloomberg 2026-09-03 article on the Vals report ("10,000 times" per-task claim, absent from the Vals text)
+- [ ] CLEER dashboard states "Water soon"; re-check when water per session is published

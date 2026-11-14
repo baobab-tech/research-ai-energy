@@ -1916,3 +1916,44 @@ text (CLAUDE.md rule 2). Figures noted in the queue for when the study arrives.
 Arithmetic done here: Reuters 2,500 short tons NOx = about 2,270 t = about 260 kg/h.
 Checked against the paper: VCU 218.03 to 562.01 tons NOx (+111%), 42.91 to 169.29 tons CO (+196%),
 permitted NOx 9,995 tons, actual 2022 NOx 460 tons = 4.6%.
+
+---
+
+## 2026-11-09 — Bloomberg explainer: per-model emissions
+
+User pasted Bloomberg Green, "Which AI Chatbots Have the Highest Emissions?" (Raimonde and Roston,
+2026-11-08). Journalism, used to reach primaries; no Bloomberg excerpt written.
+
+### Retrieved
+- CLEER dashboard, technical report, accounting document (CAIEC-0926) and GitHub `data/v1/`
+  (`models.json`, `cleer-dashboard-data.csv`, `meta.json`, `schema.md`) → ghg/033
+- Vals AI environmental impacts report (2026-09-03) → ghg/034
+- Global Energy Monitor, US gas for data centres (page dated 2026-11-09) → datacenters/030
+- Sustainable AI Group launch page (acknowledgements: Radium, Lambda) and arXiv 2505.09598 abstract page
+- Google 2026 Environmental Report URL: page did not render; nothing written
+
+### Bloomberg statements checked against the primaries
+- Fable 5 agentic 76.2 Wh and "four smartphone charges": matches `models.json` agentic typical,
+  default (non-verbosity-adjusted) view; 52.1 gCO2e at 640 gCO2e/kWh behind-the-meter gas.
+- Baseline "US data center using a dedicated gas-fired power plant": matches the 640 gCO2e/kWh scenario.
+- Sonnet "almost 60% more tokens" than Opus: verbosity factors give Sonnet 5 / Opus 5 = 1.62.
+- "US models such as GPT 5.6 Terra consume more than Qwen": holds on the chat workload (0.55 Wh
+  against 0.52 and 0.45), reverses on the agentic workload (16.7 against 50.3 and 20.2).
+- Reason given for Chinese models using less (a "reasoning" architecture activating part of the
+  network): the CLEER report describes sparse mixture-of-experts, used by most recent frontier
+  models including DeepSeek, Qwen and Gemma, and says active, not total, parameters drive power.
+  Sparse activation is not a reasoning architecture.
+- GEM 189 GW "proposed in the first half of 2026 ... double full-year 2025": GEM reports a 189 GW
+  stock across announced, pre-construction and construction phases that nearly doubled over the half-year.
+- Google "2026 environmental report" 0.24 Wh, 33x, 44x: figures traced to the August 2025 paper
+  (May 2024 to May 2025). Not confirmed in the 2026 report.
+- Vals "10,000 times": not in the Vals report text.
+- Bistline "up to 30 times" model-selection spread: a quote; not checked. CLEER's closed-model
+  agentic range (Fable 5 76.2 Wh against GPT-5 nano 2.3 Wh) is 33x but compares models of unequal capability.
+
+### Arithmetic done here, not in the sources
+- Fable 5 agentic: 31.83 Wh × 1.50 × 1.10 × 1.45 = 76.15 Wh; × 640 g/kWh = 48.7 g operational;
+  embodied 90 g/kWh × 31.83 Wh = 2.86 g; construction 7 g/kWh × 76.15 Wh = 0.53 g.
+- Vals: 66M × 10.5 Wh = 693 MWh; 46 mL × 66M = 3.0M L; energy per 1,000 tokens 26.5 / 4.1 / 1.5 Wh.
+- Kimi K3 : GLM-5.2 ratio 3.36x (Vals, 169.5 / 50.4) against 3.0x (CLEER chat typical, 2.25 / 0.75).
+
