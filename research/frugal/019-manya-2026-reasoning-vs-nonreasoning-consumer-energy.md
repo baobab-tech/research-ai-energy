@@ -76,7 +76,7 @@ longer generations under production batching, and
 /research/frugal/029-hf-2025-ai-energy-score-v2-reasoning.md measures 154–697x on H100 for the same open
 model with reasoning switched on. The three differ in method and boundary; all three find a large
 multiplier. The estimation method is the one extended in
-/research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md.
+/research/ghg/047-jegham-2026-cleer-per-session-energy-closed-models.md.
 
 ---
 Retrieved: 2026-12-10

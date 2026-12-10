@@ -62,7 +62,7 @@ The only developer-published model LCA held. Its 11% embodied share sits inside 
 by Google's TPU LCA ([027](027-schneider-2025-tpu-lifecycle-embodied-emissions.md)), which puts
 operational at 70-90%. Its 1.14 gCO2e per response is location-based and includes embodied share,
 against OpenAI's location-based, electricity-only 0.15 gCO2e median query
-([036](036-openai-2026-chatgpt-codex-per-query-energy-emissions.md)) and Google's market-based
+([033](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md)) and Google's market-based
 0.03 gCO2e ([water/017](../water/017-google-2025-gemini-water-measurements.md)). The 45 mL figure
 is cited secondhand in [water/027](../water/027-sharma-2026-water-cost-of-intelligence-boundary.md).
 

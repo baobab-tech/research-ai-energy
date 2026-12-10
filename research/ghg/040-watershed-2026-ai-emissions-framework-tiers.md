@@ -67,10 +67,10 @@ energy reduction from 47-fold to 33-fold. The announcement blog still carries th
 ## Relation to existing corpus
 
 The same white paper is read for its dual market- and location-based reporting at [washing/031](../washing/031-watershed-2026-ai-emissions-framework-dual-reporting.md); this file holds the tiers, defaults and worked example. Builds its hyperscaler defaults on the Gemini median held at `research/water/017` and the Oviedo
-benchmark gap in 026. The CLEER accounting document (033) adopts Watershed's structure and its 1.45
+benchmark gap in 026. The CLEER accounting document (047) adopts Watershed's structure and its 1.45
 PUE default. Embodied default rests on NVIDIA's HGX H100 PCF (041). Its training share sits beside
 Epoch's per-run estimates (032); its per-token factors are well below CLEER's closed-model session
-estimates (033), which is a boundary and method difference (Google-measured median against
+estimates (047), which is a boundary and method difference (Google-measured median against
 latency-projected models).
 
 ---

@@ -40,7 +40,7 @@ Earthjustice is counsel for the plaintiffs in the xAI litigation (025), and both
 
 ## Relation to existing corpus
 
-Reconciles the pipeline counts in the folder: GEM's 189 GW in `030-gem-2026-us-gas-data-center-189gw.md` (which includes some grid plants), SemiAnalysis's 75 GW of firm orders in `033-holbrook-2026-semianalysis-btm-75gw-orders.md`, and the IEA's ~180 GW in `031-iea-2026-weo-data-centre-electricity-capacity.md`. The EIP count it cites is held as `../community/024-environmental-integrity-2026-gas-plants-for-data-centers.md`. Its technology mix (27/25/42/6) is the planned-capacity sensitivity used in the CLEER accounting document behind `../ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md`. The 60% capacity-factor derivation rests on the same ~80% power-utilisation idea that LBNL treats as poorly documented in `016-lbnl-2026-us-dc-energy-2025-update.md`.
+Reconciles the pipeline counts in the folder: GEM's 189 GW in `030-gem-2026-us-gas-data-center-189gw.md` (which includes some grid plants), SemiAnalysis's 75 GW of firm orders in `033-holbrook-2026-semianalysis-btm-75gw-orders.md`, and the IEA's ~180 GW in `031-iea-2026-weo-data-centre-electricity-capacity.md`. The EIP count it cites is held as `../community/024-environmental-integrity-2026-gas-plants-for-data-centers.md`. Its technology mix (27/25/42/6) is the planned-capacity sensitivity used in the CLEER accounting document behind `../ghg/047-jegham-2026-cleer-per-session-energy-closed-models.md`. The 60% capacity-factor derivation rests on the same ~80% power-utilisation idea that LBNL treats as poorly documented in `016-lbnl-2026-us-dc-energy-2025-update.md`.
 
 ---
 Retrieved: 2026-12-10

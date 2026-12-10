@@ -2351,3 +2351,48 @@ Failed: ScienceDirect (narrative/023, Wang 2025, Albatayneh, Wang JCP, JCP 14987
 - Jina Reader: https://r.jina.ai/https://practicalesg.com/2026/04/66-signatories-send-letter-opposing-ghg-protocol-scope-2-changes/ → paywall teaser only.
 - Jina Reader: https://r.jina.ai/https://bezerocarbon.com/insights/a-benchmark-for-robust-due-diligence-bezero-publishes-lessons-from-projects-in-microsoft-s-carbon-portfolio → article without ratings.
 
+
+---
+
+## 2026-12-10 — OpenAI per-query disclosure and the Sustainable AI Group commentary
+
+Prompted by the user supplying https://sustainableaigroup.com/openai-dec2026.
+
+### Duplicate checks
+`grep -ril` for jegham, CLEER, "sustainable ai group", "chun et al": no prior file. Luccioni held
+at frugal/027 (different study). Elsworth (Google) at water/017; Oviedo at ghg/026 and frugal/017.
+
+### Written
+ghg/033 Chun, Donnelly, Mohammad, Gaubert (OpenAI), *Inference Water and Energy Use*, PDF dated
+2026-12-08, read in full with `pdftotext -layout`; blog summary read via Jina Reader.
+ghg/034 Sustainable AI Group commentary, read via Jina Reader and raw HTML (reader view shows
+chart values as 0.00 placeholders; CLEER point estimates are in the page text).
+
+### Findings
+- SAIG states OpenAI's median IT energy as 0.28 Wh (85%) with 0.05 Wh overhead. The report gives
+  "median total energy use is 0.33 Wh, of which 0.25 Wh is IT energy". SAIG's GPU band of 0.14 to
+  0.17 Wh and its "squarely aligned" CLEER comparison rest on the 0.28 figure.
+- SAIG's tail simulation reproduces from its stated log-normal assumption.
+- No DOI for either document; Crossref check not applicable.
+
+### Arithmetic done here, not in the sources
+- Log-normal through 0.33 and 2.7 Wh: σ = ln(2.7/0.33)/1.2816 = 1.640; mean 1.27 Wh; lightest 90%
+  contribute 0.457 Wh; top tenth averages (2.9 − 0.457)/0.1 = 24.4 Wh, 74× median, 84.3% of energy;
+  lower half 2.2%.
+- Distribution-free bound: lightest 90% contribute at most 0.5 × 0.33 + 0.4 × 2.7 = 1.245 Wh, so the
+  top tenth carries at least 57% of energy.
+- 0.33 / 0.25 = 1.32 (ratio of medians, not a PUE). 2.9 / 0.33 = 8.8.
+- GPU share from 0.25 Wh × "just over half" = about 0.13 Wh and up.
+
+### Not checked
+CLEER technical report (reports.sustainableaigroup.com) not read; CLEER figures recorded as SAIG
+states them.
+
+## 2026-12-10, merge with origin/main
+
+Local ghg/033 (CLEER) and 034 (Vals) renumbered to 047 and 048 to keep the published ghg/033
+(OpenAI) and 034 (SAIG); local ghg/036 removed as a duplicate of ghg/033. 047 and 048 re-verified.
+
+- raw.githubusercontent.com/sustainableaigroup/CLEER/main/data/v1/models.json (redirects to cleer-public) and cleer-public data/v1/models.json, schema.md, cleer-dashboard-data.csv: fetched. The GitHub API tree for cleer-public was used to list files.
+- Jina Reader: https://cleerdash.sustainableaigroup.com/ (dashboard updated 2026-12-09); https://reports.sustainableaigroup.com/CLEER-Tech-Report; https://reports.sustainableaigroup.com/ai-emissions (CAIEC-1226, change log F.2); https://www.sustainableaigroup.com/cleerlaunch (Radium and Lambda acknowledgements); https://www.vals.ai/blogs/vals-environmental-impacts-report.
+- Direct PDF https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf, pdftotext, to compare against the deleted 036.

@@ -50,7 +50,7 @@ PDF sits behind its download flow.
 
 The 2.9 Wh against 0.3 Wh pair also appears secondhand in
 [narrative/020](../narrative/020-ai-wastewater-treatment-limits-2025.md). OpenAI's first-party
-measurement ([036](036-openai-2026-chatgpt-codex-per-query-energy-emissions.md)) gives a mean of
+measurement ([033](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md)) gives a mean of
 2.9 Wh and a median of 0.33 Wh per ChatGPT/Codex query in July 2026; the matching mean is a
 numerical coincidence across a different boundary, period and workload. Measured and modelled
 medians in [026](026-oviedo-2026-per-query-inference-energy.md) (0.31 Wh) and

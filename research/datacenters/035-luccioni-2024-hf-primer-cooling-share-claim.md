@@ -28,7 +28,7 @@ The primer's text was read in both published versions and the footnotes checked 
 
 ## Limitations and conflicts
 
-The primer's authors are Hugging Face staff; Luccioni also co-founded the Sustainable AI Group behind the CLEER dashboard (`../ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md`). The primer is a policy explainer, not research, and makes no claim to have measured the figure. The cooling share does vary by facility: small and legacy sites with PUEs near 2 (`012-lei-2025-us-small-midsize-dc-cbecs.md` estimates 1.82-2.28 for US small data centres) could have cooling near 30-40% of total energy, so the range is plausible for that part of the stock and wrong as an average for current, hyperscale-weighted consumption. LBNL's 31% is itself modelled.
+The primer's authors are Hugging Face staff; Luccioni also co-founded the Sustainable AI Group behind the CLEER dashboard (`../ghg/047-jegham-2026-cleer-per-session-energy-closed-models.md`). The primer is a policy explainer, not research, and makes no claim to have measured the figure. The cooling share does vary by facility: small and legacy sites with PUEs near 2 (`012-lei-2025-us-small-midsize-dc-cbecs.md` estimates 1.82-2.28 for US small data centres) could have cooling near 30-40% of total energy, so the range is plausible for that part of the stock and wrong as an average for current, hyperscale-weighted consumption. LBNL's 31% is itself modelled.
 
 ## Relation to existing corpus
 

@@ -4,7 +4,7 @@ Last updated: 2026-12-10
 
 ## State
 
-209 excerpts across eight folders (community 20, datacenters 31, frugal 26, ghg 35, narrative 19,
+210 excerpts across eight folders (community 20, datacenters 31, frugal 26, ghg 36, narrative 19,
 policy 27, washing 17, water 34). The 2026-12-10 full rescan re-pulled every held excerpt except
 the user-supplied copies (`Retrieval: manual`) and ghg/033-034, checked each for a newer version,
 and confirmed its numbers against the current text. Searches covered work published from
@@ -71,7 +71,10 @@ GHG and frugal:
 - [ ] ITU-T L.1801 (02/2026) LCA guidelines for AI systems
 - [ ] arXiv 2610.41672, 2611.10315, 2611.11696, 2611.27189 (agent and MoE energy measurements)
 - [ ] Anthropic IPO filing environmental content; Oracle Project Jupiter environmental data
-- [ ] CLEER technical PDFs (`CLEER-Text-0926.pdf`, `CAIEC-0926.pdf`) sections 5, 9, 11 and annexes; CLEER water per session (still "Water soon")
+- [ ] CLEER technical PDFs (`CLEER-Text-0926.pdf`, `CAIEC-0926.pdf`) sections 5, 9, 11 and annexes; CLEER water per session (still "Water soon"); the technical report also tests the per-token
+      factors the Sustainable AI Group applies in ghg/034
+- [ ] A revised OpenAI report, or a Sustainable AI Group revision of the 0.28 Wh median IT figure
+      that ghg/034 attributes to OpenAI (the report gives 0.25 Wh)
 
 Water:
 

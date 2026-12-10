@@ -10,7 +10,7 @@
 A sourced corpus on the environmental footprint of AI systems: energy, emissions, water, grid
 effects, and the distance between corporate environmental claims and the data underlying them.
 
-209 excerpts, one file per finding, each checked against its source by an AI verification pass
+210 excerpts, one file per finding, each checked against its source by an AI verification pass
 (see AI use below). Each records one source, its numbers, the system boundary those numbers were
 computed on, and what the source omits.
 
@@ -45,7 +45,7 @@ in its excerpt. Details are in [NOTICE.md](NOTICE.md).
 
 | Topic | Focus | Excerpts |
 |-------|-------|---------:|
-| [GHG emissions](research/ghg/) | Training, inference, embodied, marginal and aggregate figures | 35 |
+| [GHG emissions](research/ghg/) | Training, inference, embodied, marginal and aggregate figures | 36 |
 | [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 34 |
 | [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 31 |
 | [Greenwashing](research/washing/) | Claims against underlying disclosure, by named company | 17 |
@@ -223,15 +223,15 @@ On coding agents, GPU telemetry missed 48 to 80% of measured system energy
 
 OpenAI measured a median ChatGPT or Codex query at 0.33 Wh and a mean of 2.9 Wh in July 2026,
 total facility energy including idle capacity
-([OpenAI 2026](research/ghg/036-openai-2026-chatgpt-codex-per-query-energy-emissions.md)).
+([OpenAI 2026](research/ghg/033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md)).
 Per-model session estimates exist for 51 named models. CLEER puts a typical agentic working
 session at 76.2 Wh for Claude Fable 5 and 5.3 Wh for Claude Haiku 4.5, total facility energy,
 with Fable 5 in the schema's lowest ("extrapolated") confidence band. Open models are measured;
 closed models are projected from latency and matched to open proxies
-([Jegham et al. 2026](research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md)).
+([Jegham et al. 2026](research/ghg/047-jegham-2026-cleer-per-session-energy-closed-models.md)).
 An independent EcoLogits estimate on an H100 assumption gives 169.5 Wh for a 10-turn Kimi K3
 conversation against CLEER's 2.25 Wh for a short chat; workloads and hardware differ
-([Vals 2026](research/ghg/034-vals-2026-open-model-task-footprint-ecologits.md)).
+([Vals 2026](research/ghg/048-vals-2026-open-model-task-footprint-ecologits.md)).
 
 Published per-query figures are not comparable across studies. Task type alone swings energy 25x
 and utilisation another 3 to 5x

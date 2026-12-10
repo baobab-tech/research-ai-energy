@@ -45,7 +45,7 @@ explicitly. The report is agnostic about whether generation is grid-connected or
 EPRI is funded by member utilities. All four principal investigators are listed as EPRI staff;
 John Bistline appears as a Watershed affiliate in
 [community/018](../community/018-watten-2026-data-centers-lowered-rates-iv.md) and reviewed the
-OpenAI methodology in [036](036-openai-2026-chatgpt-codex-per-query-energy-emissions.md) as Watershed's
+OpenAI methodology in [033](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md) as Watershed's
 Head of Science. The 0.3-0.4
 figure is a national model result stated in one sentence; regional values, the year it applies to
 and whether it includes non-CO2 gases are not given in the text retrieved. The emissions figure is

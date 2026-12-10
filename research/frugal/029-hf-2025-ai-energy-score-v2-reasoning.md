@@ -46,7 +46,7 @@ Energy Benchmarks, built with Neuralwatt.
 The blog is the project's own announcement and reports results for its own benchmark. Luccioni was at
 Hugging Face, which hosts the leaderboard; the post does not state Gamazaychikov's affiliation, and the
 corpus records both authors under the Sustainable AI Group in
-/research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md. The post promotes adoption of the
+/research/ghg/047-jegham-2026-cleer-per-session-energy-closed-models.md. The post promotes adoption of the
 benchmark by Salesforce. No funding is stated.
 
 The three reasoning multipliers are for one model each with reasoning toggled, on the benchmark's prompt
