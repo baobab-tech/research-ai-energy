@@ -1,6 +1,6 @@
 # GHG Emissions
 
-34 excerpts on the greenhouse-gas footprint of AI and data centres: training, inference, embodied
+35 excerpts on the greenhouse-gas footprint of AI and data centres: training, inference, embodied
 hardware, marginal emissions of added load, and the totals published by agencies and operators.
 
 [Full index](_index.md)
@@ -24,6 +24,8 @@ hardware, marginal emissions of added load, and the totals published by agencies
 | Embodied per TPU chip | 386 to 692 kgCO2e | cradle-to-grave, six-year life; operational 70 to 90% of lifetime | first-party LCA | [027](027-schneider-2025-tpu-lifecycle-embodied-emissions.md) |
 | Embodied per GPU baseboard | 1,312 kgCO2e (HGX H100, 8 GPUs); 2,274 (HGX B200) | cradle-to-gate; no use phase or end of life | ISO 14067 PCF | [041](041-nvidia-2025-hgx-h100-b200-product-carbon-footprint.md) |
 | Advanced logic wafer | ~1,600 kgCO2e per N2 wafer | industry-average grid | model output | [042](042-imec-2025-n2-wafer-carbon-footprint.md) |
+| Foundry total, TSMC 2025 | 49.63 MtCO2e, 73% Scope 3; Scope 1 0.0026 tCO2e per 12-inch-equivalent wafer mask layer | company inventory, site grid factors for Scope 2 | corporate disclosure, DNV-verified | [046](046-tsmc-2026-sustainability-report-fy25-wafer-emissions.md) |
+| Foundry product footprint change, 2023-2025 | −46.5% at ≤7nm fabs; −8.8% at >7nm | ISO 14067 cradle-to-gate per wafer | corporate disclosure | [046](046-tsmc-2026-sustainability-report-fy25-wafer-emissions.md) |
 | Grok 4 training | 72,816 tCO2e (AI Index) to ~154,000 tCO2e (Epoch) | final run only | outside estimates | [032](032-epoch-2026-grok4-training-emissions.md) |
 | Open-model training, aggregate | ~60,000 ± 24,000 tCO2e | 5,227 Hugging Face models over 5,000 downloads | estimate | [045](045-wang-2026-hugging-carbon-open-model-training-emissions.md) |
 
@@ -111,7 +113,7 @@ so it supports no aggregate claim.
 
 ## Gaps
 
-- Foundry-disclosed emission factors per wafer. The only figure held is imec's model ([042](042-imec-2025-n2-wafer-carbon-footprint.md)); TSMC's intensity per wafer layer was not retrieved and Samsung reports intensity per sales only.
+- Foundry-disclosed carbon footprint per wafer by node. TSMC publishes ISO 14067 per-wafer figures by node ([046](046-tsmc-2026-sustainability-report-fy25-wafer-emissions.md)), but the extracted chart cannot be read node by node; the per-node figure held is imec's model ([042](042-imec-2025-n2-wafer-carbon-footprint.md)). Samsung reports intensity per sales only.
 - Full lifecycle of a GPU accelerator, including use phase and end of life. NVIDIA publishes cradle-to-gate only.
 - Measured agentic and multi-turn energy on a production system. The session figures in [033](033-jegham-2026-cleer-per-session-energy-closed-models.md) and [034](034-vals-2026-open-model-task-footprint-ecologits.md) are modelled.
 - Provider measurements exist for Gemini and ChatGPT only; every other closed-model figure is a third-party estimate.

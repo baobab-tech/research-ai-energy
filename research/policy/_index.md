@@ -1,6 +1,6 @@
 # Policy and Regulation Index
 
-24 excerpts. 030 and 031 were read from copies the user supplied. Summary in [README.md](README.md).
+27 excerpts. 030 and 031 were read from copies the user supplied. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -9,7 +9,7 @@
 | 016 | [European Commission, 2025](016-ec-2025-gpai-code-of-practice-model-documentation-form.md) | The GPAI Code of Practice reduces inference energy to a FLOPs count and sends no energy figure to downstream users |
 | 017 | [Bundesnetzagentur, 2026](017-bnetza-2026-no-harmonised-standard-ai-energy-efficiency.md) | A national AI Act regulator states that no standard defines how to document AI energy efficiency |
 | 018 | [European Commission, 2026](018-ec-2026-consultation-measuring-ai-energy-label.md) | The Commission ran a 2026 consultation to build the measurement method the AI Act already presupposes, and to scope an AI energy label |
-| 019 | [EED Art. 12 / DR 2024/1364](019-eu-2024-eed-article-12-delegated-regulation-1364.md) | The EU's only mandatory data-centre reporting regime collects facility-level energy and water data and then keeps it confidential |
+| 019 | [EED Art. 12 / DR 2024/1364](019-eu-2024-eed-article-12-delegated-regulation-1364.md) | The EU's mandatory data-centre reporting regime collects facility-level energy and water data and publishes it only in aggregate |
 | 020 | [DG ENER, 2025](020-dg-ener-2025-first-eu-data-centre-reporting-round.md) | The first EU data-centre reporting round captured 36% of facilities, six member states reported nothing, and the weighted average PUE was 1.36 |
 | 021 | [Texas SB 6 / PUCT, 2025-26](021-texas-2025-sb6-large-load-curtailment.md) | Texas made remote disconnection of 75 MW+ loads a condition of ERCOT interconnection, and its 2026 rule requires $50,000/MW security without the proposed non-refundable fee |
 | 022 | [FERC, 2026](022-ferc-2026-large-load-show-cause-orders.md) | FERC ordered the six RTOs to justify or revise their large-load tariffs; the 17 August responses were held in abeyance and PJM and MISO filed tariff changes on 16 November 2026 |
@@ -28,3 +28,6 @@
 | 035 | [Municipality of Amsterdam, 2026](035-amsterdam-2026-datacenters-zoning-plan.md) | Amsterdam's city-wide zoning plan forbids building or expanding a data centre beyond 2,000 m² and a 5 MVA connection |
 | 036 | [IMDA / EDB Singapore, 2025-26](036-imda-edb-2026-singapore-dc-cfa2.md) | Singapore allocates new data-centre capacity by tender: 200 MW in 2026 to four operators, conditional on PUE 1.25 and at least 50% from listed green energy pathways |
 | 037 | [SEA Chile, 2026](037-sea-chile-2026-data-centre-seia-criterion.md) | Chile's environmental assessment service states that data centres have no express trigger for environmental impact assessment and enter case by case, mainly through fuel storage and transmission lines |
+| 038 | [New Jersey P.L. 2026, c.75](038-nj-2026-pl-c75-data-centre-water-energy-reporting.md) | New Jersey requires every data centre to file semi-annual energy and water reports that the regulator publishes by facility; efficiency ratios stay confidential |
+| 039 | [Warren, Van Hollen & Blumenthal, 2026](039-warren-2026-senate-data-centre-cost-nda-investigation.md) | A Senate inquiry into seven data-centre operators reports that all four hyperscalers seek NDAs, that the companies oppose but-for cost allocation, and that none gave comprehensive job figures |
+| 040 | [CEEW & SYSTEMIQ, 2026](040-ceew-systemiq-2026-india-data-centre-state-policies.md) | India has no binding national data-centre policy; 15 states support data centres, and 5 of their policies carry sustainability provisions, with no PUE, WUE or carbon benchmark |

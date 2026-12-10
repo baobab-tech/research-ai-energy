@@ -1,9 +1,9 @@
 # Policy and Regulation
 
-24 excerpts on the instruments that bind AI and data-centre energy, water and emissions reporting,
+27 excerpts on the instruments that bind AI and data-centre energy, water and emissions reporting,
 grid access and siting: EU, US federal and state, Ireland, Oregon, Amsterdam, Singapore, Chile and
-India. Excerpts 030 and 031 were read from copies the user supplied. 002, 015 and 019 could not be
-re-read in the December 2026 pass and carry their September 2026 retrieval.
+India. Excerpts 030 and 031 were read from copies the user supplied. 002 and 015 could not be
+fully re-read in the December 2026 pass and carry their September 2026 retrieval.
 
 [Full index](_index.md)
 
@@ -24,6 +24,8 @@ re-read in the December 2026 pass and carry their September 2026 retrieval.
 | Virginia: 10,290 Tier 2 or older generator sets (26,718 MW); 3,477 Tier 4 or equivalent (6,414 MW) | Permitted data-centre generator sets, nameplate | Permit records | [033](033-va-scc-2026-data-centre-load-water-generator-report.md) |
 | Ireland: data centres about 22% of national electricity consumption in 2024, from about 5% in 2015 | National consumption | CRU, from system data | [025](025-cru-2025-ireland-data-centre-connection-policy.md) |
 | Singapore: 200 MW allocated to four operators; design PUE 1.25 or better at 100% IT load; at least 50% from listed green energy pathways | New capacity under DC-CFA2 | Allocation conditions | [036](036-imda-edb-2026-singapore-dc-cfa2.md) |
+| New Jersey: every data centre files semi-annual energy (kWh) and water input (m³) reports, published by facility; PUE and WUE confidential | All data centres, no size threshold; water is input | Statute, P.L. 2026 c.75 | [038](038-nj-2026-pl-c75-data-centre-water-energy-reporting.md) |
+| India: 15 states support data centres; 5 state policies carry sustainability provisions; none sets PUE, WUE or carbon benchmarks | State policies | Authors' coding | [040](040-ceew-systemiq-2026-india-data-centre-state-policies.md) |
 | Amsterdam: no new or expanded data centre beyond 2,000 m² and 5 MVA | Whole municipality, three parcels excluded | Zoning plan | [035](035-amsterdam-2026-datacenters-zoning-plan.md) |
 
 ## EU
@@ -71,6 +73,14 @@ term.
   100 MW or more need a siting assessment ([024](024-us-states-2026-data-centre-legislation.md)).
   The SCC's first statutory report gives contracted demand and generator counts and no water
   figures ([033](033-va-scc-2026-data-centre-load-water-generator-report.md)).
+- **New Jersey.** P.L. 2026, c.75 requires every data centre to report total and IT energy, total
+  and peak daily water input, water sources and on-site generation permits twice a year; the Board
+  of Public Utilities publishes them by facility. Efficiency ratios are confidential and required
+  only of incentive recipients ([038](038-nj-2026-pl-c75-data-centre-water-energy-reporting.md)).
+- **Congressional inquiry.** Three senators report that all four hyperscalers seek NDAs, that seven
+  operators broadly opposed but-for cost allocation, and that none gave comprehensive job figures;
+  the report paraphrases company responses and measures nothing
+  ([039](039-warren-2026-senate-data-centre-cost-nda-investigation.md)).
 - **Other states.** NCSL counts about 100 bills in 39 states on data-centre water. California
   signed AB 2619 (licence-stage water estimates and renewal reporting) and AB 2469 (water supply
   assessment, scarcity plan from 2028) on 21 September 2026; Florida SB 484 is law
@@ -91,8 +101,10 @@ term.
 - **Chile.** Data centres have no express environmental-assessment trigger and enter case by case
   through fuel storage, transmission lines or generation above 3 MW; water use is not a trigger
   ([037](037-sea-chile-2026-data-centre-seia-criterion.md)).
-- **India** has no dedicated data-centre policy; a minister announced one on 14 October 2026
-  without content ([031](031-reuters-2026-india-data-centre-policy-announcement.md)).
+- **India** has no binding national data-centre policy; 15 states support data centres and their
+  policies set no PUE, WUE or carbon benchmark ([040](040-ceew-systemiq-2026-india-data-centre-state-policies.md)).
+  A minister announced a national policy on 14 October 2026 without content
+  ([031](031-reuters-2026-india-data-centre-policy-announcement.md)).
 - An IMF review of AI regulation to early 2024 lists six rationales for regulating AI, none
   environmental ([002](002-comunale-2024-imf-ai-regulation-review.md)). This is the authors'
   reading of the debate, not a coded count of instruments.
@@ -113,6 +125,9 @@ term.
 - **Environmental terms bind utilities, not facilities.** Oregon's queue and PacifiCorp's
   non-emitting condition operate on the utility's resource plan; no US instrument held here caps a
   facility's emissions, efficiency or water use.
+- **New Jersey is the exception on publication.** Its reports publish absolute energy and water
+  input by named facility; the EU publishes aggregates and, from 2027, class labels without
+  absolute figures.
 
 ## Gaps
 
@@ -124,8 +139,8 @@ term.
 - Virginia data-centre water use: the SCC report is empty; the DEQ dashboard is due 1 January 2027.
   The enacted text of Virginia HB 1393 and the bill-to-chapter mapping.
 - California, Florida and Oklahoma enacted texts; Utah HB 76 status.
-- New Jersey's 2026 data-centre energy and water reporting law (P.L. 2026, c.75), whose text was
-  not retrieved.
-- Any facility-level energy, water or emissions figure for a named AI or data-centre operator from
-  a mandatory regime.
-- India's announced policy, and the CEEW-Systemiq analysis of Indian data centres.
+- Whether the New Jersey Board of Public Utilities has published any facility reports.
+- Any published facility-level energy, water or emissions figure for a named AI or data-centre
+  operator from a mandatory regime; New Jersey's law requires one and none is held yet.
+- India's announced national policy; any measured Indian data-centre water figure (the 150 billion
+  litre estimate in 040 is a market-research figure with no stated boundary).

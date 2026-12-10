@@ -4,14 +4,15 @@ Last updated: 2026-12-10
 
 ## State
 
-204 excerpts across eight folders (community 20, datacenters 31, frugal 26, ghg 34, narrative 19,
-policy 24, washing 17, water 33). The 2026-12-10 full rescan re-pulled every held excerpt except
+209 excerpts across eight folders (community 20, datacenters 31, frugal 26, ghg 35, narrative 19,
+policy 27, washing 17, water 34). The 2026-12-10 full rescan re-pulled every held excerpt except
 the user-supplied copies (`Retrieval: manual`) and ghg/033-034, checked each for a newer version,
 and confirmed its numbers against the current text. Searches covered work published from
 2026-09-01. Search detail is in `_log.md` under 2026-12-10.
 
-Excerpts that could not be re-pulled and still carry an earlier Retrieved date: narrative/023,
-policy/002, policy/015, policy/019, water/029.
+A Jina retry the same day recovered policy/019 and water/029. Excerpts that could not be
+re-pulled and still carry an earlier Retrieved date: narrative/023, policy/002, and policy/015
+(articles confirmed; Annex XI and the Omnibus dates not reached).
 
 ## Before the next pass
 
@@ -19,7 +20,8 @@ Read METHOD.md. An update is audit, search, verify, prune, rebuild. The Septembe
 added 82 excerpts without reopening any existing file, and verification afterwards found the
 corpus's most-quoted figure was not in its cited paper.
 
-The `JINA_API_KEY` in `.env` returned HTTP 401 on 2026-12-10.
+Jina reaches EUR-Lex, LBNL, Springer, senate.gov and state legislature PDFs. It does not get past
+ScienceDirect, Cell, Wiley, ACM or SSRN challenges.
 
 ## Needs manual retrieval
 
@@ -29,22 +31,19 @@ Held excerpts that could not be re-checked:
 
 - [ ] narrative/023 O'Keeffe & Brander, doi 10.1016/j.jclepro.2026.147672 (CC BY; ScienceDirect and Edinburgh repository blocked)
 - [ ] policy/002 IMF WP/24/65
-- [ ] policy/015 and policy/019 EUR-Lex texts
-- [ ] water/029 LBNL 2024 US Data Center Energy Usage Report (`escholarship.org/content/qt32d6m0d1/qt32d6m0d1.pdf`)
+- [ ] policy/015 AI Act Annex XI and the consolidated text after Omnibus 2026/1744
 
 Sources not yet held:
 
 - [ ] Sierra Club, "Artificial Intelligence, Real Pollution" (Nov 2026): `sierraclub.org/sites/default/files/2026-11/artificialintegrity_report_pdf.pdf`
-- [ ] Warren Senate report, October 2026: `warren.senate.gov/wp-content/uploads/2026/10/471703-ai-data-center-boom-cost-Digital-8.5x11.pdf`
-- [ ] CEEW-Systemiq India data-centre study (Feb 2026): `ceew.in/sites/default/files/ceew-data-centre-study-web-ready-final.pdf`
 - [ ] NY Executive Order 62, statewide data-centre moratorium (14 Jul 2026): `governor.ny.gov/sites/default/files/2026-07/EO_62.pdf`
-- [ ] New Jersey P.L. 2026 c.75 (S3379, energy and water reporting): `pub.njleg.gov/Bills/2026/PL26/75_.PDF`
+- [ ] New Jersey c.32, California AB 2619 and AB 2469 (chaptered texts)
 - [ ] Wang et al. 2025, *Energy Strategy Reviews* (deleted from narrative as abstract-only; gold OA): `sciencedirect.com/science/article/pii/S2211467X24003092`
 - [ ] Guidi et al. 2026, *Nature Sustainability* main text (ghg/030 rests on the abstract, SI and Peer Review File)
 - [ ] Siddik et al. 2024, *Water Resources Research*, doi 10.1029/2024WR038350 (the Water IMPACT method OpenAI uses)
-- [ ] Albatayneh 2026, doi 10.1016/j.resconrec.2026.109144; Wang et al. 2026, doi 10.1016/j.jclepro.2026.149559; Kordani et al. 2026, doi 10.1007/s43621-026-04733-1; Brahmbhatt et al. 2026, SSRN 6722099; JCP doi 10.1016/j.jclepro.2026.149874; ESS Open Archive 10.22541/essoar.15013562
+- [ ] Albatayneh 2026, doi 10.1016/j.resconrec.2026.109144; Wang et al. 2026, doi 10.1016/j.jclepro.2026.149559; Brahmbhatt et al. 2026, SSRN 6722099; JCP doi 10.1016/j.jclepro.2026.149874; ESS Open Archive "Climatology" preprint (DOI 10.22541/essoar.15013562 does not resolve; needs the URL)
 - [ ] AWWA 2026 "Cooling the Cloud" utility guidance (form-gated)
-- [ ] TSMC 2025 Sustainability Report: `esg.tsmc.com/file/public/2025-TSMC-Sustainability-Report-e.pdf`
+- [ ] TSMC 2025 Sustainability Report pages 96-98 (charts flattened in the Jina text; ghg/046 cannot read per-wafer values by node)
 - [ ] "CO2ST of Agentic AI", doi 10.1145/3821402.3830115; de Vries 2023 *Joule*, doi 10.1016/j.joule.2023.09.004 (checks EPRI's 2.9 Wh)
 - [ ] ISO/IEC TR 20226:2025, CEN/CLC/TR 18145:2025, AFNOR Spec 2314 (paywalled standards)
 - [ ] BeZero ratings of the 14 Microsoft-portfolio carbon projects (platform login)
@@ -53,7 +52,7 @@ Sources not yet held:
 - [ ] Virginia DEQ assessment of the Vantage VA2 on-site gas plant, Ashburn (reported emissions from an operating 132 MW plant)
 - [ ] Ohio EPA permit for the AEP Hilliard fuel cells; Texas governor's ERCOT data-centre audit directive
 - [ ] Verrus "Beyond PUE" white paper (gated); DELTa Q3 2026 update (sign-up form)
-- [ ] Court orders in NAACP v. xAI (October 2026), read only through Earthjustice quotes; the orders are on SELC's ShareFile
+- [ ] Court order denying DOJ's motion in NAACP v. xAI (October 2026), and the brief's exhibits (engineering declaration, MZX modelling report, permit), read only through Earthjustice quotes; the orders are on SELC's ShareFile
 - [ ] UNECE slide decks and ACCC page for the Lighthouse admissibility decision (403)
 - [ ] Commission EED dashboard Data sheet and 2024 period; University of Minnesota Southeast Minnesota local-government report (openalex W7223427921)
 
@@ -94,7 +93,6 @@ Washing and narrative:
 
 - [ ] Nvidia SBTi withdrawal (December 2026): needs an Nvidia or SBTi primary
 - [ ] Amazon interim carbon-intensity goal
-- [ ] GHG Protocol public consultation summary of feedback (2026-08-25)
 - [ ] Microsoft CDR Lessons Learned 2026 and its 2026 removal-purchase pause
 - [ ] Texas rows of community/024: the 20,000 t NOx figure needs EIP's spreadsheet
 

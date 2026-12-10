@@ -1,6 +1,6 @@
 # Water Index
 
-33 excerpts. Summary in [README.md](README.md).
+34 excerpts. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -37,3 +37,4 @@
 | 051 | [Han et al., 2026](051-han-2026-every-liter-zip-code-subwatershed.md) | 1,451 US Data Centres Consumed an Estimated 37.94 Billion Gallons in 2024, 60% Off Site, Drawn From 857 of 86,733 Subwatersheds |
 | 052 | [Davis et al., 2026](052-davis-2026-data-centre-water-estimates-methodological-divergence.md) | Across 100 Published Data-Centre Water Estimates, Scope 2 Runs 2-12 Times Scope 1 Within the Same Source, and One of 28 Self-Reports States It Was Metered |
 | 053 | [OpenAI (Chun et al.), 2026](053-openai-2026-chatgpt-query-direct-indirect-water.md) | OpenAI Estimates a Median ChatGPT or Codex Query Consumed 0.002 mL On Site and 0.91 mL at Power Plants in July 2026; Means Are 0.97 mL and 11 mL |
+| 054 | [Kordani et al., 2026](054-kordani-2026-cooling-water-carbon-circularity-model.md) | In a Monte Carlo Model of a Hypothetical 100 MW Data Centre, Sealed Closed-Loop Cooling Saves Water but Carries a Median 33% Cooling-Carbon Penalty; Embodied Fab Water Is About 55% of Low-Evaporation Designs' Water |

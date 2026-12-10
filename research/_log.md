@@ -2297,3 +2297,57 @@ Duplicate checks run before writing: `grep -ril` for BCG, "Boston Consulting", S
 - Serper "AI Act standardisation request energy consumption general-purpose AI models measurement methodology 2026" -> Commission targeted consultation on measuring energy and emissions of AI models (2026-04); not retrieved.
 - Serper "IEEE P7100 ..." -> working group pages only; no published standard.
 
+
+## 2026-12-10, Jina retry
+
+All 27 blocked targets re-fetched through r.jina.ai with the API key; 11 returned full text.
+Failed: ScienceDirect (narrative/023, Wang 2025, Albatayneh, Wang JCP, JCP 149874), IMF WP/24/65
+(policy/002), Sierra Club PDF (empty), NY EO 62 (404), Wiley (Siddik), SSRN (Brahmbhatt), ACM
+(CO2ST), Cell (de Vries 2023), AWWA (form), ESS Open Archive (DOI does not resolve).
+
+### ghg
+
+- Jina Reader https://r.jina.ai/https://esg.tsmc.com/file/public/2025-TSMC-Sustainability-Report-e.pdf (default markdown, fetched by coordinator to jina/tsmc.md): 238 pages, full text; chart layouts lost.
+- Same URL with header x-respond-with: text: same chart-order loss.
+- Direct curl download of the same PDF: refused by the session's permission classifier, not retried.
+
+
+### water
+
+- 2026-12-10 | r.jina.ai https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf | 79-page full text | water/029 verified
+- 2026-12-10 | r.jina.ai https://link.springer.com/content/pdf/10.1007/s43621-026-04733-1.pdf | 42-page full text | water/054 written
+
+
+### datacenters
+
+- Jina: https://r.jina.ai/https://verrusdata.com/news/beyond-pue (via jina/verrus.md) → landing article only; white paper gated.
+- Serper web: `Verrus "Beyond PUE" white paper pdf PUx PowerFlow` → landing page, LinkedIn post; no PDF.
+- Serper web: `Virginia DEQ Vantage VA2 stationary source assessment health impact claims pdf` → PEC report, press, social posts; no DEQ document.
+- Serper web: `site:deq.virginia.gov Vantage Data Centers VA2` → DEQ data-centre air permits page, reports index; no SSA document.
+- Jina: https://r.jina.ai/https://content.govdelivery.com/accounts/VADEQ/bulletins/4281817 → no Vantage item.
+- Direct: https://www.deq.virginia.gov/home/showdocument?id=39106 → HTML, not the document.
+
+
+### community
+
+- Jina, pre-fetched: https://r.jina.ai/https://earthjustice.org/document/xai-preliminary-injunction-brief → resolved to https://earthjustice.org/wp-content/uploads/2026/05/file-stamped-xai-pi-brief.pdf (30 pp.).
+- Jina: https://r.jina.ai/https://www.selc.org/press-release/judge-throws-out-u-s-doj-attempt-to-deny-communities-day-in-court-against-musks-company-xai/ → failed (ad-tracker redirect, 429 bytes). The October 2026 order denying DOJ's motion was not retrieved.
+- The 30 Oct 2026 opinion denying xAI's motion was already retrieved directly in the main pass: https://earthjustice.org/wp-content/uploads/2026/10/10313375508_6407.pdf
+
+
+### policy
+
+- https://r.jina.ai/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689 (coordinator fetch): AI Act articles, no annexes.
+- https://r.jina.ai/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689 (policy agent): CloudFront 403.
+- https://r.jina.ai/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1364 (coordinator fetch): full DR 2024/1364.
+- https://r.jina.ai/https://www.warren.senate.gov/wp-content/uploads/2026/10/471703-ai-data-center-boom-cost-Digital-8.5x11.pdf (coordinator fetch): 27 pages.
+- https://r.jina.ai/https://www.ceew.in/sites/default/files/ceew-data-centre-study-web-ready-final.pdf (coordinator fetch): 28 pages.
+- https://r.jina.ai/https://pub.njleg.gov/Bills/2026/PL26/75_.PDF (coordinator fetch): 3 pages, chaptered text.
+
+
+### washing
+
+- Jina Reader: https://r.jina.ai/https://ghgprotocol.org/sites/default/files/2026-08/S2-PublicConsultationSummaryofFeedback-2026.08.25.pdf → full text; support tables used in 029.
+- Jina Reader: https://r.jina.ai/https://practicalesg.com/2026/04/66-signatories-send-letter-opposing-ghg-protocol-scope-2-changes/ → paywall teaser only.
+- Jina Reader: https://r.jina.ai/https://bezerocarbon.com/insights/a-benchmark-for-robust-due-diligence-bezero-publishes-lessons-from-projects-in-microsoft-s-carbon-portfolio → article without ratings.
+

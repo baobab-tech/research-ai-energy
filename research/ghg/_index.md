@@ -1,6 +1,6 @@
 # GHG Emissions Index
 
-34 excerpts. Summary in [README.md](README.md).
+35 excerpts. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -38,3 +38,4 @@
 | 043 | [Shi & Yan, 2026](043-shi-yan-2026-pjm-directional-carbon-intensity-ramps.md) | On PJM's 2025 fossil fleet, a data-centre load ramp causes 0.65 to 0.69 tCO2/MWh while location-based reporting assigns it 0.35 to 0.36, leaving 47% to 59% of the caused emission to other consumers |
 | 044 | [Wang, Fang & Liu, 2026](044-wang-fang-liu-2026-china-ai-data-centre-operational-emissions.md) | A China panel of 1,090 data centres reports operational emissions rising from 20.5 to 86.2 MtCO2 over 2015-2024 and associates a regional AI index with higher emissions; its electricity and effect-size figures do not reconcile |
 | 045 | [Wang et al., 2026](045-wang-2026-hugging-carbon-open-model-training-emissions.md) | Training the 5,227 Hugging Face models with more than 5,000 downloads emitted an estimated 60,000 ± 24,000 tCO2e, with fewer than 0.2% of repositories disclosing any footprint |
+| 046 | [TSMC, 2026](046-tsmc-2026-sustainability-report-fy25-wafer-emissions.md) | TSMC emitted 49.63 MtCO2e in 2025, 73% of it Scope 3, and reports a 46.5% fall since 2023 in the cradle-to-gate carbon footprint of its 7nm-and-below wafers |

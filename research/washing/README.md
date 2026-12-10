@@ -32,6 +32,7 @@ location-based figure applies grid-average emission factors to the electricity c
 | Meta 2023 data-centre emissions: 733 t reported, 770,000 t net consequential | hourly marginal emissions; 8.12 Mt induced, ~7.35 Mt avoided | model estimate by WattTime, whose studies Meta and Apple have funded | [021](021-watttime-2025-meta-carbon-matching.md) |
 | Share of 206 companies behind their market-based Scope 2 targets: 28% as reported, up to 50% under stricter REC rules | country, facility-age and PPA restrictions | peer-reviewed recomputation | [025](025-bjorn-2025-stricter-scope2-rules.md) |
 | Same US clean-electricity procurement cuts 10.7 Mt CO2/yr under national annual matching, 76.4 Mt/yr under hourly matching in 16 zones | US power sector, 2035, procurement = 10% of C&I load | model output, preprint, Amazon-funded | [030](030-livengood-2026-spatiotemporal-matching-consequential.md) |
+| GHG Protocol consultation: 22% of 909 raters supported mandatory hourly matching, 70% no or low support; companies 12%, NGOs 49%, academia 48% | self-selected respondents, 43.5% companies; 1-5 rating | standard-setter count | [029](029-ghgp-2026-scope2-dual-method-direction.md) |
 | 87% of offsets retired by the 20 largest corporate buyers (2020-2023) are high-risk | SEI/GHGMI quality framework; no tech company in the sample | peer-reviewed | [027](027-trencher-2024-offset-quality-base-rate.md) |
 | Water replenishment: Google 78% of freshwater consumption, Amazon 75% toward data-centre water positive (2025) | global project portfolios; no published basin-level balance | company-reported | [023](023-water-positive-pledge-accounting-2026.md) |
 | Llama 3.3 training: 11,390 tCO2e location-based, 0 tCO2e market-based | Meta model card as cited by Watershed | company-reported, cited | [031](031-watershed-2026-ai-emissions-framework-dual-reporting.md) |
@@ -78,6 +79,8 @@ replenishment figures ([023](023-water-positive-pledge-accounting-2026.md)).
 - Google filed in support of hourly matching and deliverability. Amazon and Apple signed an April
   2026 statement asking that both stay optional; the Emissions First Partnership, including Amazon
   and Meta, opposed them ([024](024-influencemap-2026-ghgp-scope2-lobbying.md)).
+- In the consultation, 12% of company respondents and 49% of NGO respondents supported mandatory
+  hourly matching ([029](029-ghgp-2026-scope2-dual-method-direction.md)).
 - The GHG Protocol is developing two market-based methods; the annual-matching method stays
   permitted until an undecided date, with the final standard slated for Q4 2028
   ([029](029-ghgp-2026-scope2-dual-method-direction.md)).

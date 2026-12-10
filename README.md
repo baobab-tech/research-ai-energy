@@ -10,7 +10,7 @@
 A sourced corpus on the environmental footprint of AI systems: energy, emissions, water, grid
 effects, and the distance between corporate environmental claims and the data underlying them.
 
-204 excerpts, one file per finding, each checked against its source by an AI verification pass
+209 excerpts, one file per finding, each checked against its source by an AI verification pass
 (see AI use below). Each records one source, its numbers, the system boundary those numbers were
 computed on, and what the source omits.
 
@@ -45,11 +45,11 @@ in its excerpt. Details are in [NOTICE.md](NOTICE.md).
 
 | Topic | Focus | Excerpts |
 |-------|-------|---------:|
-| [GHG emissions](research/ghg/) | Training, inference, embodied, marginal and aggregate figures | 34 |
-| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 33 |
+| [GHG emissions](research/ghg/) | Training, inference, embodied, marginal and aggregate figures | 35 |
+| [Water](research/water/) | Per-request figures, boundaries, cooling, disclosure | 34 |
 | [Data centres](research/datacenters/) | Buildout, interconnection, power sourcing, efficiency metrics | 31 |
 | [Greenwashing](research/washing/) | Claims against underlying disclosure, by named company | 17 |
-| [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments, other jurisdictions | 24 |
+| [Policy](research/policy/) | AI Act, EED Article 12, US state and federal instruments, other jurisdictions | 27 |
 | [Frugal AI](research/frugal/) | Energy measurements of efficiency techniques | 26 |
 | [Grid and community](research/community/) | Prices, cost allocation, air quality, siting, environmental justice | 20 |
 | [AI-for-climate narrative](research/narrative/) | Avoided-emissions claims and their counterfactuals | 19 |
@@ -364,8 +364,8 @@ Each topic folder opens on its own summary. Start there:
 
 Claims are checked against the documents underlying them, including claims whose conclusions
 support the corpus's critical framing. Every excerpt here was read against its source in
-December 2026, with two exceptions. Five could not be re-retrieved and carry their earlier
-verification (narrative/023; policy/002, 015 and 019; water/029). Seven were read from copies the
+December 2026, with two exceptions. Three could not be fully re-retrieved and carry their
+earlier verification (narrative/023 and policy/002; policy/015 for its Annex XI wording). Seven were read from copies the
 user supplied and are checked only against a new copy (community/028-029, policy/030-031,
 water/042, 043 and 046). What the checks found:
 
