@@ -19,7 +19,7 @@ WattTime recalculated Meta's 2023 data centre electricity emissions three ways. 
 | Induced emissions, carbon matching | 8,120,000 tonnes CO2e | hourly, location-specific marginal emissions rates |
 | Avoided emissions, carbon matching | ~7,350,000 tonnes CO2e | displacement attributable to Meta's own procurement |
 | Net emissions, carbon matching | 770,000 tonnes CO2e | induced minus avoided |
-| Ratio, carbon matching to reported | ~1,050x | 770,000 ÷ 733 |
+| Ratio, carbon matching to reported | ~1,050x | this excerpt's arithmetic, 770,000 ÷ 733 |
 | Portfolio-wide hourly CFE score | 79% | share of hours with matched clean supply in-region |
 | PACW (Oregon) CFE score / avoided | 72% / 108,000 tonnes | grid already 69% clean before Meta acted |
 | MISO (Midwest) CFE score / avoided | 92% / ~1,200,000 tonnes | grid 34% clean before Meta acted |
@@ -33,12 +33,12 @@ The PACW/MISO comparison is the report's sharpest result: two regions where Meta
 
 ## Limitations and conflicts
 
-WattTime is a nonprofit that develops and sells marginal-emissions data and has an institutional interest in the GHG Protocol adopting emissions-matching methods; carbon matching is its own proposed methodology. The case study was produced as an input to the GHGP revision. Marginal emissions rates are modelled, not measured, and attributing displacement to a specific generator carries counterfactual uncertainty not quantified in the excerpt above. WattTime states the physical emissions impact of Meta's 2023 activity was identical under all three methods and that only the reported figure changes. The report is not adversarial toward Meta: its avoided-emissions estimate credits Meta's procurement with roughly 7.35 Mt of genuine reductions.
+WattTime is a nonprofit that develops and sells marginal-emissions data, and carbon matching is its own proposed methodology; the report frames itself around the GHG Protocol revision then under way. InfluenceMap (`research/washing/024-influencemap-2026-ghgp-scope2-lobbying.md`) records that WattTime "has published several studies on emissions accounting funded by Meta, Apple, and other Technology sector companies," describes the study WattTime cited in its consultation response as "co-sponsored by Apple and Meta," and quotes WattTime's response calling hourly matching "an existential threat to global, equitable, and impactful decarbonization." Meta supplied the hourly generation data, covering 65% of its 2023 clean energy procurement; short-term RECs without precise location data (under 5% of purchases) were excluded. The report praises Meta's "decision to voluntarily disclose these insights." Marginal emissions rates are modelled, not measured, and the report does not quantify the counterfactual uncertainty in attributing displacement to specific generators. The analysis credits Meta's procurement with roughly 7.35 Mt of avoided emissions, so it cuts against both the reported figure and the claim that the procurement achieved nothing.
 
 ## Relation to existing corpus
 
-No direct overlap. Supplies the consequential counterpart to the disclosed figures in `research/washing/020-meta-2025-scope2-4394x-gap.md`, and gives the folder a quantified answer to the additionality question rather than a theoretical one.
+Supplies the consequential counterpart to the disclosed figures in `research/washing/020-meta-2026-scope2-restatement-and-reduction-claim.md`, and gives the folder a quantified answer to the additionality question rather than a theoretical one. Meta's 2026 report restates its 2023 total market-based Scope 2 but leaves the 2023 data-centre figure at 733 t, the value used here. The EPRI capacity-expansion study in `research/washing/030-livengood-2026-spatiotemporal-matching-consequential.md` models the same annual-versus-hourly question at system level.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Web search "Meta scope 2 location-based market-based"; PDF text extracted from the WattTime case study

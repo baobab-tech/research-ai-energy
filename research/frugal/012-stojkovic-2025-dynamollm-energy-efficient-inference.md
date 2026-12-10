@@ -52,7 +52,9 @@ energy against a CAISO carbon-intensity trace.
 ## Limitations and conflicts
 
 Three of the five authors are Microsoft Azure Research staff and the production traces come from
-Microsoft's own fleet, so the workload cannot be independently reproduced. The baseline is chosen by the
+Microsoft's own fleet, so the workload cannot be independently reproduced. Crossref lists the
+Semiconductor Research Corporation as funder of the HPCA version; the arXiv text carries no
+acknowledgements section. The baseline is chosen by the
 authors and is deliberately unoptimised: one pool, maximum clock, widest parallelism, no autoscaling.
 Part of the reported saving is consolidation onto fewer GPUs rather than any gain in energy per token,
 which the cost breakdown makes explicit, with GPU rental accounting for $1362.7/h of saving against $4.4/h
@@ -73,5 +75,5 @@ This bounds the claim in file 025 (Chung 2026) that scheduling choices swing mea
 showing the swing is largest exactly where utilisation is lowest.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Crossref DOI lookup, then full text of arXiv:2408.00741 (PDF, pdftotext)

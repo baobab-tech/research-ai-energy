@@ -14,7 +14,7 @@ Google reports 0.24 Wh and 0.26 mL of water for the median Gemini Apps text prom
 
 | Metric | Value | Boundary / method |
 |--------|-------|-------------------|
-| Water per prompt, comprehensive | 0.26 mL | (E_total − E_overhead) × WUE; on-site cooling consumption only, WUE Category 2 (ISO/IEC 30134-9), median Gemini Apps text prompt, May 2025 |
+| Water per prompt, comprehensive | 0.26 mL | (E_total − E_overhead) × WUE; on-site cooling consumption only, ISO WUE Category 2 (water input minus water returned), median Gemini Apps text prompt, May 2025 |
 | Water per prompt, narrow boundary | 0.12 mL | Same formula on the narrow energy figure; accelerators only, sampled from the 10% most efficient data centres |
 | Energy per prompt, comprehensive | 0.24 Wh | Active accelerators 0.14 + host CPU/DRAM 0.06 + idle capacity 0.02 + facility overhead 0.02; fleet average; measured at the PSU |
 | Energy per prompt, narrow | 0.10 Wh | Active accelerators only, top-10% most efficient data centres; excludes the other three components |
@@ -50,5 +50,5 @@ The paper compares its 0.26 mL to "previous estimates of 45 to 50 mL" without no
 The comparison against `research/water/001-li-2023-making-ai-less-thirsty.md` and `research/water/018-li-2025-cacm-ai-water-projections.md` is boundary-mismatched as usually stated. Li et al.'s comparable scope-1 figure is 2.200 mL per medium request on US-average Microsoft assumptions, against 0.26 mL here; their 16.904 mL includes generation water and is not the right comparator.
 
 ---
-Retrieved: 2026-09-19
-Search: arXiv PDF https://arxiv.org/pdf/2508.15734, full text via pdftotext
+Retrieved: 2026-12-10
+Search: arXiv API id_list=2508.15734 (v1 only, 2025-08-21); arXiv PDF https://arxiv.org/pdf/2508.15734, full text via pdftotext

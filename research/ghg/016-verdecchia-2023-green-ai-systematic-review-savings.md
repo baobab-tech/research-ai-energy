@@ -40,8 +40,8 @@ Academic authors at two universities; no funding statement and no declared confl
 
 ## Relation to existing corpus
 
-Duplicated as `research/water/021-verdecchia-2023-green-ai-systematic-review.md`, which covers the same paper. The finding that efficiency results are laboratory-scale and do not constrain totals is the argument of `research/frugal/026-wright-2025-compute-energy-carbon-efficiency.md`. The review's exclusion of hardware-specific work means it has no bearing on `research/ghg/015-tpu-v4-energy-efficiency-numbers.md` or `research/ghg/027-schneider-2025-tpu-lifecycle-embodied-emissions.md`.
+The finding that efficiency results are laboratory-scale and do not constrain totals is the argument of `research/frugal/026-wright-2025-compute-energy-carbon-efficiency.md`. The review's exclusion of hardware-specific work means it has no bearing on `research/ghg/015-tpu-v4-energy-efficiency-numbers.md` or `research/ghg/027-schneider-2025-tpu-lifecycle-embodied-emissions.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1002/widm.1507 via Crossref; arXiv 2301.11047 PDF and the GitHub replication package extraction sheet, both extracted locally

@@ -32,5 +32,5 @@ Counts are approximate and the page does not say how sites are identified or wha
 A regulator-level instance of the gap stated in `research/water/034-crs-2026-data-centers-water-faq.md` that no federal agency has measured data-centre water, and of the Texas survey compliance in `research/water/041-twdb-2026-texas-data-centre-water-survey-compliance.md`. Utility-level consequences of public-supply connection are the subject of `research/water/033-akinade-2026-water-consumption-impact-utility-burden.md`.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: Serper web search "Lawrence Berkeley National Laboratory data center water 2026" (2026-10) surfaced the page; fetched via Jina Reader

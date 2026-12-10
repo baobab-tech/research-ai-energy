@@ -53,5 +53,5 @@ The arXiv version of this work is `research/water/001-li-2023-making-ai-less-thi
 The per-query numbers here are what `research/water/017-google-2025-gemini-water-measurements.md` positions itself against. The comparison is boundary-mismatched: Google's 0.26 mL is scope-1 only, against 2.2 mL scope-1 here. `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md` reconstructs Google's figure on a scope-1 + scope-2 basis at 0.725 mL and puts a long Gemini prompt at 28 mL.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Crossref for DOI 10.1145/3724499 (CACM 68(7), 54-61); full text via author copy at crystal.uta.edu, cross-checked against arXiv 2304.03271v5 appendix

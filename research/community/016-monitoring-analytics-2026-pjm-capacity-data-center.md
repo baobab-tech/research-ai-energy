@@ -39,8 +39,8 @@ The measured quantity is capacity-market revenue, not retail bills. Capacity is 
 
 ## Relation to existing corpus
 
-No direct overlap. The community folder contained no PJM, capacity-market or wholesale-price material; files 005 and 009 discuss the 2022 European energy crisis and household energy poverty in general terms, not data-centre cost allocation. This is the first documented causal-mechanism evidence in the folder.
+Quantifies the data-centre share of the capacity cost whose price and adequacy record is in /Users/olivier/DEV/research-ai-energy/research/community/017-pjm-2026-bra-2028-2029-shortfall.md. Contradicted on a different measure and period by /Users/olivier/DEV/research-ai-energy/research/community/018-watten-2026-data-centers-lowered-rates-iv.md, which finds falling average retail rates through 2024.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "PJM capacity auction 2026 results data center load electricity price increase ratepayers" -> Utility Dive -> primary IMM report PDF

@@ -54,5 +54,5 @@ The missing-denominator problem it describes, a disclosed withdrawal rate agains
 The documented shift from a water-cooled to a no-water design under public pressure is a data point on the corporate-disclosure question raised by `research/water/031-google-2026-fy2025-water-disclosure.md`: the commitment here is asserted, never accompanied by a published design or a site figure.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: OpenAlex DOI lookup for 10.1007/s00146-024-01922-2, then Unpaywall to the King's College London repository copy at kclpure.kcl.ac.uk/ws/files/256002257/elementalethicsslehuede.pdf (link.springer.com blocks automated requests)

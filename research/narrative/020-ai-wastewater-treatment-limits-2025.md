@@ -40,5 +40,5 @@ The central claim carries no number. "Almost all" is not a counted share, and wi
 Reproduces in a second sector the result `narrative/025-neubauer-2026-llm-hvac-no-sustained-deployment.md` establishes with a denominator for HVAC, where 4 of 66 LLM studies reach pilot level and none reports sustained operational deployment. Both find the literature concentrated in research and pilots rather than running installations, which bears on `narrative/021-iea-2025-energy-and-ai-avoided-emissions-scenario.md`: the IEA's own text states there is no momentum that could ensure widespread adoption of the applications its 1,400 Mt scenario depends on, and this review is sector-level evidence of what that absence looks like.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.3390/w17020170; MDPI open-access PDF extracted locally

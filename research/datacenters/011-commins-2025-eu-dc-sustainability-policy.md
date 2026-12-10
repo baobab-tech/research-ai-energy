@@ -30,12 +30,12 @@ Legal and policy analysis. The authors read the EU instrument stack applying to 
 
 ## Limitations and conflicts
 
-Both authors are at the University of Amsterdam, Commins as junior lecturer and Irion as associate professor at the Institute for Information Law; the article is open access in a law journal and discloses no external funding or industry involvement. It contributes no energy, water or emissions measurement of its own, and its factual base for sector growth rests on Commission forecasts the authors themselves say are likely to be outpaced by AI-driven buildout. The analysis stops at the point of the 2025 Commission review, so it precedes the first published results of the reporting regime. Being an EU-focused legal reading, it does not transfer to other jurisdictions.
+Both authors are at the University of Amsterdam: Commins as junior lecturer at the College of Politics, Psychology, Law and Economics (PPLE), Irion as associate professor at the Institute for Information Law (IViR). The acknowledgements state funding from the Amsterdam Center for European Studies (ACES) and IViR, both within the University of Amsterdam; no industry funding is disclosed. The article is open access in a law journal. It contributes no energy, water or emissions measurement of its own, and its factual base for sector growth rests on Commission forecasts the authors themselves say are likely to be outpaced by AI-driven buildout. The analysis stops at the point of the 2025 Commission review, so it precedes the first published results of the reporting regime. Being an EU-focused legal reading, it does not transfer to other jurisdictions.
 
 ## Relation to existing corpus
 
 Contradicts nothing in policy/019 and sharpens it. Where 019 records that Delegated Regulation (EU) 2024/1364 Article 5(5) keeps facility-level data confidential and Annex IV publishes only aggregates, Commins and Irion reach the same structural conclusion from the legal side and state its consequence: aggregation at member-state and EU level will not make the impacts of specific data centres visible, leaving civil society and local communities unable to identify local effects. They also recommend the Commission assess reported location-based against market-based emissions to increase transparency on RECs, which is the accounting gap quantified in washing/025.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch for the article title; open PDF from IViR (ivir.nl), text-extracted locally; DOI verified at Crossref
+Retrieved: 2026-12-10
+Search: open PDF from IViR (ivir.nl), text-extracted with pdftotext; DOI 10.71265/c1nnwh92 verified at Crossref

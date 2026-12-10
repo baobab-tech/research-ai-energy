@@ -4,6 +4,7 @@
 **Source:** Central Statistics Office (Ireland), *Data Centres Metered Electricity Consumption 2025*
 **Type:** official statistics (national statistical institute)
 **URL:** https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/
+**Source note:** urban and rural residential shares from the companion release https://www.cso.ie/en/releasesandpublications/ep/p-mec/meteredelectricityconsumption2025/keyfindings/
 **Published:** 2026-07-07
 
 ## Finding
@@ -18,11 +19,11 @@ Ireland's national statistical office reports data-centre metered electricity at
 | 2024 | 6,973 GWh | |
 | Year-on-year growth | +10% | Against +2% for all other users |
 | Share of total metered electricity, 2025 | 23% | Up from 5% in 2015 |
-| Urban residential share | 18% | |
-| Rural residential share | 9% | |
+| Urban residential share | 18% | CSO *Metered Electricity Consumption 2025*, companion release |
+| Rural residential share | 9% | Same companion release |
 | All residential | 28% | |
 | Q1 2015 | 291 GWh | |
-| Q4 2025 | 1,991 GWh | +584% over the period |
+| Q4 2025 | 1,991 GWh | +584% on Q1 2015 (excerpt author's arithmetic) |
 
 ## Methodology
 
@@ -34,8 +35,8 @@ No funding conflict — a national statistical institute publishing under offici
 
 ## Relation to existing corpus
 
-No direct overlap. Complements `011-commins-2025-eu-dc-sustainability-policy.md` on EU policy with the Irish outcome that policy is reacting to. Provides a measured counterpoint to the modelled national figures in `016-lbnl-2026-us-dc-energy-2025-update.md` and `018-iea-2026-global-dc-electricity-us-share.md`.
+Complements `011-commins-2025-eu-dc-sustainability-policy.md` on EU policy with the Irish outcome that policy is reacting to. Provides a measured counterpoint to the modelled national figures in `016-lbnl-2026-us-dc-energy-2025-update.md` and `018-iea-2026-global-dc-electricity-us-share.md`.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "CSO Ireland data centres metered electricity consumption 2025 2026 official statistics share"
+Retrieved: 2026-12-10
+Search: CSO key-findings pages for both 2025 releases re-fetched via Jina Reader and direct request

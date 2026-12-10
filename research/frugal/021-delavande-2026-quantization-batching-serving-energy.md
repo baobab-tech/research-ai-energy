@@ -1,4 +1,4 @@
-# INT8 quantisation raised decode energy 2–3x over FP32 on an H100; request arrival shaping cut per-request energy up to 100x
+# INT8 quantisation raised decode energy 2–3x over FP32 on an H100; a batching server plus fixed request spacing cut per-request energy up to 100x against a sequential baseline
 
 **Topic:** Frugal AI — measured energy effects of the deployed serving stack (precision, batching, scheduling)
 **Source:** Delavande (Hugging Face / ENS Paris-Saclay), Pierrard & Luccioni (Hugging Face), 2026
@@ -14,7 +14,10 @@ up to 4x. In decode — memory-bound at all model sizes and sequence lengths tes
 token was largely invariant across FP32, FP16 and BF16, and INT8 consumed **2–3x more** energy than FP32
 because on-the-fly dequantisation adds small, fragmented, irregular kernels while the GPU's ~120 W idle
 floor keeps burning during the gaps. INT4 landed at roughly FP32 parity. Batching and, more strongly,
-structured request timing dominated: arrival shaping reduced per-request energy by up to 100x.
+structured request timing dominated. For Llama 3.1-8B, moving from sequential requests in HF Transformers
+to the TGI server cut mean energy per request 12.5x (0.12 to 0.0096 Wh), and spacing requests at a fixed
+500 ms brought it to 0.0011 Wh, the paper's 100x against the sequential BF16 baseline. Llama 3.1-70B on
+four H100s reached 0.024 Wh per request under TGI.
 
 ## Key Data
 
@@ -26,9 +29,11 @@ structured request timing dominated: arrival shaping reduced per-request energy 
 | Decode, INT4 vs FP32 | approximately parity | NF4, weights packed two per byte |
 | Latency improvement where energy did not follow | up to 10x lower latency in large models | Faster completion at higher instantaneous power |
 | GPU idle power during decode gaps | ~120 W | Explains why shorter kernels do not save energy |
-| Arrival shaping (request scheduling) | up to 100x lower per-request energy | Varying traffic patterns, batching quality |
+| Sequential Transformers to TGI, Llama 3.1-8B | 1.2 x 10^-1 to 9.6 x 10^-3 Wh per request (12.5x) | TGI burst-mode continuous batching, 10,000 requests, NVML |
+| TGI with fixed 500 ms request spacing, Llama 3.1-8B | 1.1 x 10^-3 Wh per request; 100x below the sequential BF16 baseline | Combines the server change and the arrival pattern |
+| TGI, Llama 3.1-70B on 4x H100 | as low as 2.4 x 10^-2 Wh per request | Same generation settings |
 | Theoretical bandwidth-limited expectation | 2x (FP32→FP16), 4x (FP32→INT8) | Not observed in practice |
-| Models | Qwen 2.5 at 0.5B / 1.5B / 3B / 7B / 14B; Llama 3.1-8B-Instruct | HF Transformers; TGI for serving configuration |
+| Models | Qwen 2.5 at 0.5B / 1.5B / 3B / 7B / 14B; Llama 3.1-8B-Instruct; Llama 3.1-70B for the TGI experiment | HF Transformers; TGI for serving configuration |
 
 ## Methodology
 
@@ -39,7 +44,8 @@ Face Text Generation Inference. Energy per input token is reported both on effec
 padding) and computed tokens (including padding), which matters because padding inflates the apparent
 efficiency of large batches.
 
-The boundary is GPU (plus CPU/RAM estimates) on a single node. No PUE, no datacenter overhead, so these
+The boundary is GPU (plus CPU/RAM estimates) on a single node; the TGI arrival experiments report GPU
+energy via NVML. No PUE, no datacenter overhead, so these
 numbers are not comparable in level to /research/frugal/017 — only in ratio.
 
 An important caveat the authors state: runs use HF Transformers static batching for the batch-size study,
@@ -48,22 +54,28 @@ mechanism identified (idle power between fragmented kernels) is general; the mag
 
 ## Limitations and conflicts
 
-Two of three authors are employed by Hugging Face, which publishes the AI Energy Score — a benchmark that
-/research/frugal/017 (Microsoft) singles out as producing 4–20x overestimates. This paper is in part the
-methodological defence of that position: it argues the serving stack, not the model, dominates. Neither
-side is disinterested.
+All three authors list Hugging Face (Delavande also ENS Paris-Saclay). Hugging Face publishes the AI Energy
+Score, a benchmark that /research/frugal/017 (Microsoft) singles out as producing 4–20x overestimates;
+this paper's finding that serving configuration moves per-request energy by up to 100x is consistent with
+both positions. No funding statement or acknowledgements section appears in the preprint.
 
-Single-GPU only; no multi-node, no tensor parallelism, no MoE, no speculative decoding. bitsandbytes is
+The precision and batching studies run on one GPU; only the TGI arrival experiment extends to Llama
+3.1-70B on four H100s. No MoE and no speculative decoding. The 100x compares a tuned server and arrival
+pattern against a sequential research-library baseline, so it is not a saving available to a deployment
+that already batches. bitsandbytes is
 one quantisation implementation among several and is not what production stacks use for FP8 on Hopper —
 the INT8 penalty reported here should not be generalised to hardware-native FP8 or to FP4 on Blackwell,
 which have dedicated tensor-core paths and no dequantisation kernels.
 
 ## Relation to existing corpus
 
-No direct overlap; the corpus had no measured serving-stack energy at all. It qualifies the blanket claim
-that quantisation reduces energy, which holds only in the compute-bound part of the workload. Luccioni
-also authors /research/frugal/027-luccioni-2024-power-hungry-processing.md.
+It qualifies the blanket claim that quantisation reduces energy, which holds only in the compute-bound
+part of the workload. /research/frugal/025-chung-2026-inference-energy-diagnosis-variance.md finds the same
+batch dependence for hardware-native FP8 on H100 and B200 (FP8 costs more energy than BF16 at batch 8–16
+and less from batch 65), and /research/frugal/031-abkin-2026-quantized-agents-energy-per-task.md finds a
+4-bit model cheaper per token but up to 3.5x costlier per completed agent task. Luccioni also authors
+/research/frugal/027-luccioni-2024-power-hungry-processing.md.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv abs:"quantization" AND abs:"energy" AND abs:"LLM inference", sortBy=submittedDate

@@ -51,5 +51,5 @@ Two of the three authors were at Hugging Face, which publishes many of the model
 Provides the per-task measured baseline that later per-query figures are compared against. The task-specific versus generative gap is the measured counterpart to the fine-tuning and pre-training accounting in ghg/017, which shares two authors (Strubell, Luccioni) and the same CodeCarbon instrument.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv 2311.16863 PDF, text-extracted locally; DOI cross-checked at ACM

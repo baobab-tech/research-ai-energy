@@ -36,8 +36,8 @@ Self-reported by the emitter, with limited assurance only, using a bespoke headl
 
 ## Relation to existing corpus
 
-First corporate primary GHG disclosure in `research/ghg/`. The accounting mechanism that produces the gap is quantified across 206 companies in `research/washing/025-bjorn-2025-stricter-scope2-rules.md`. Supplies the Google-side counterpart to the water claims examined in `research/water/017-google-2025-gemini-water-measurements.md`. Parallel to 029 (Microsoft FY2025), where the same market-vs-location gap appears at similar scale. The same disclosure is examined from the greenwashing angle at `research/washing/018-google-2026-market-vs-location-based-gap.md` and `research/washing/019-google-2026-ambition-boundary-exclusions.md`; this file is the emissions-inventory reading of it.
+The accounting mechanism that produces the gap is quantified across 206 companies in `research/washing/025-bjorn-2025-stricter-scope2-rules.md`. Supplies the Google-side counterpart to the water claims examined in `research/water/017-google-2025-gemini-water-measurements.md`. Parallel to 029 (Microsoft FY2025) and `research/ghg/035-meta-2026-sustainability-report-fy25-emissions.md` (Meta FY2025), where the same market-vs-location gap appears. The same report restates, without new data, the May 2025 median Gemini Apps text prompt figures (0.24 Wh, 0.03 gCO2e, 0.26 mL; 33x and 44x reductions from May 2024) held at `research/water/017-google-2025-gemini-water-measurements.md`, and notes they have not been independently verified. The same disclosure is examined from the greenwashing angle at `research/washing/018-google-2026-market-vs-location-based-gap.md` and `research/washing/019-google-2026-ambition-boundary-exclusions.md`; this file is the emissions-inventory reading of it.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "Google 2026 Environmental Report Scope 3 FY2025"; report PDF extracted locally
+Retrieved: 2026-12-10
+Search: report PDF sustainability.google/files/google-2026-environmental-report extracted locally and searched for the Scope 1-3 table and for per-prompt figures. Earlier: WebSearch "Google 2026 Environmental Report Scope 3 FY2025"

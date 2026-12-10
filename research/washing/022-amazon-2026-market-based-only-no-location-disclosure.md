@@ -23,8 +23,9 @@ Amazon's 2025 report gives a seven-year emissions series on a market-based basis
 | Renewable matching claim | 100% matched, 3rd consecutive year | annual volumetric matching |
 | Clean energy portfolio | 41,670 MW across 712 projects, 30 countries | contracted capacity |
 | EAC reductions applied to Scope 1 | 41,200 tCO2e | SAFc and renewable diesel certificates |
-| EAC reductions applied to Scope 3.1 / 3.4 | 23,700 / 138,800 tCO2e | agricultural certificates; SAFc/RD |
-| Total inset reduction 2025 | 199,400 tCO2e | Amazon's "inset projects" |
+| EAC reductions applied to Scope 3.1 / 3.4 | 23,700 / 138,800 tCO2e | sustainable agricultural certificates; SAFc and Sustainable Marine Fuel certificates |
+| EAC adjustment to Scope 3.3 | +4,300 tCO2e | full life-cycle emissions of the Scope 1 SAFc and RD |
+| Net EAC reduction 2025 | 199,400 tCO2e | Amazon's "inset projects"; sum of the rows above |
 
 ## Methodology
 
@@ -36,12 +37,12 @@ Two facts sit in tension in Amazon's own report: 100% annual renewable matching,
 
 ## Limitations and conflicts
 
-Self-reported; the absence of a location-based series is the central disclosure gap and prevents independent computation of the accounting divergence. Applying certificates against Scope 1 is unusual: Scope 1 is direct combustion, and a certificate does not change the fuel burned, though book-and-claim accounting for aviation and road fuels has precedent under the GHG Protocol. Amazon was among 66 signatories to an April 2026 letter opposing mandatory hourly matching in the GHG Protocol's Scope 2 revision (see `research/washing/024-influencemap-2026-ghgp-scope2-lobbying.md`), and did not submit a public response to the consultation.
+Self-reported; the absence of a location-based series is the central disclosure gap and prevents independent computation of the accounting divergence. Applying certificates against Scope 1 is unusual: Scope 1 is direct combustion, and a certificate does not change the fuel burned, though book-and-claim accounting for aviation and road fuels has precedent under the GHG Protocol. Amazon signed an April 2026 statement asking the GHG Protocol to keep hourly matching optional, filed no public consultation response, and is a member of the Emissions First Partnership, which opposed mandatory hourly or deliverable matching in an identifiable anonymous response (`research/washing/024-influencemap-2026-ghgp-scope2-lobbying.md`). An EPRI modelling study of the same question was funded by an unrestricted gift from Amazon (`research/washing/030-livengood-2026-spatiotemporal-matching-consequential.md`).
 
 ## Relation to existing corpus
 
-No direct overlap. Completes the four-hyperscaler set alongside `research/washing/017-microsoft-2026-unbundled-rec-withdrawal.md`, `018-google-2026-market-vs-location-based-gap.md` and `020-meta-2025-scope2-4394x-gap.md`, and documents non-disclosure rather than divergent disclosure.
+Completes the four-hyperscaler set alongside `research/washing/017-microsoft-2026-unbundled-rec-withdrawal.md`, `018-google-2026-market-vs-location-based-gap.md` and `020-meta-2026-scope2-restatement-and-reduction-claim.md`, and documents non-disclosure rather than divergent disclosure. Morningstar Sustainalytics independently records Amazon as the only one of the Magnificent Seven not to have consistently disclosed both Scope 2 methods over the past three years (`research/washing/033-morningstar-2026-mag7-scope2-disclosure.md`). The same report's water figures are read in `research/washing/023-water-positive-pledge-accounting-2026.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Web search "Amazon sustainability report 2025 scope 2 market-based location-based"; PDF text extracted from Amazon's 2025 Sustainability Report and July 2026 Carbon Methodology (https://sustainability.aboutamazon.com/carbon-methodology.pdf)

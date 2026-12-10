@@ -1,74 +1,83 @@
-# Reasoning modes estimated at 15–20x the per-query energy of non-reasoning modes for tasks where the non-reasoning answer was judged sufficient
+# Reasoning modes of ten commercial models estimated at 15–20x the per-query energy of non-reasoning modes, from response time multiplied by an assumed power factor per model
 
-**Topic:** Frugal AI — accuracy-per-joule of reasoning vs non-reasoning inference; demand-side abatement
-**Source:** Manya, Thorpe, Zhang, Shirk, He, Hsu (UNC Chapel Hill, Data-Driven EnviroLab) & Vandenbergh (Vanderbilt Law), with Arboretica (Rotterdam), 2026
+**Topic:** Frugal AI — reasoning vs non-reasoning inference energy; demand-side abatement through model and prompt choice
+**Source:** Manya & Hsu (Data-Driven EnviroLab and Department of Public Policy, UNC Chapel Hill), Thorpe & Vandenbergh (Climate Governance Lab, Vanderbilt Law School), Shirk (Vanderbilt University), Zhang & He (Arboretica, Rotterdam), 2026
 **Type:** preprint
 **URL:** https://arxiv.org/abs/2608.12350
 **Published:** 2026-07-02
 
 ## Finding
 
-Across ten commercial models from five providers, the reasoning variant was estimated to draw about 20x
-the energy of the non-reasoning variant on simple tasks and about 15x on complex ones, while the authors'
-quality assessment found the non-reasoning output sufficient for the task categories tested. Prompt-level
-interventions on top of non-reasoning models cut estimated energy further: asking for a minimal answer
-saved 38–63%, a terse "caveman" prompt 40–47% (but *increased* energy 5% on knowledge tasks), and simply
-appending an energy-efficiency instruction 4–35%. The headline framing — savings equal to the annual
-electricity of 141,000 US households — is an extrapolation from these per-query deltas, not a measurement.
+Across 300 prompts sent to the reasoning and non-reasoning variants of five providers' models, the
+authors estimate that reasoning variants used about 20x the energy of the non-reasoning baseline on the
+lowest-complexity prompts and about 15x on the highest-complexity ones. Quality was compared by cosine
+similarity of sentence embeddings between the two variants' answers, which exceeded 0.75 for every
+prompt category; no accuracy score was computed. On the non-reasoning models, a "minimal answer"
+instruction cut estimated energy 38–63% by task type, a terse "caveman" instruction 40–47% (with a 5%
+increase on knowledge prompts), and an "energy-efficient persona" instruction 4–35%. The household
+equivalents in the abstract (at least 141,000 US households for switching away from reasoning, up to
+7,200 for the persona prompt) are extrapolations from these per-query differences under a daily-usage
+assumption.
 
 ## Key Data
 
 | Metric | Value | Boundary / method |
 |--------|-------|-------------------|
-| Reasoning vs non-reasoning energy, simple tasks | ~20x | Estimated from client-side time-to-last-token and token counts |
-| Reasoning vs non-reasoning energy, complex tasks | ~15x | Same |
-| Non-reasoning baseline, knowledge tasks | 0.16 Wh median | Estimated; GPU power equation x PUE |
-| Non-reasoning baseline, creation/synthesis tasks | 0.68 Wh median | Same |
-| "Minimal answer" prompt saving | 38–63% depending on task type | Non-reasoning models |
-| "Caveman" terse prompt saving | 40–47%; +5% on knowledge tasks | Non-reasoning models |
-| "Energy-efficient persona" instruction saving | 4–35% | The least intrusive intervention |
-| Extrapolated aggregate saving (reasoning→non-reasoning) | ≥141,000 US household-years of electricity | Daily-usage assumption, stated by authors as uncertain |
-| Extrapolated saving (persona prompt only) | up to 7,200 US household-years | Same |
-| Models tested | 10, across OpenAI, Google, Anthropic, DeepSeek, xAI (reasoning + non-reasoning pairs) | Commercial APIs, black box |
+| Reasoning vs non-reasoning energy, lowest-complexity prompts | ~20x | Estimated: client-side time to last token x assumed per-model power factor (GPU and non-GPU power x PUE) |
+| Reasoning vs non-reasoning energy, highest-complexity prompts | ~15x | Same |
+| Non-reasoning baseline median, knowledge prompts | 0.16 Wh | Same |
+| Non-reasoning baseline median, create prompts | 0.68 Wh | Same |
+| Semantic similarity, reasoning vs non-reasoning answers | >0.75 cosine for all question types | all-MiniLM-L6-v2 embeddings; similarity, not correctness |
+| "Minimal answer" prompt | 38% (knowledge) to 63% (creation) lower estimated energy | Non-reasoning models; cosine similarity to baseline 0.55–0.73 |
+| "Caveman" prompt | 40% (comprehension) to 47% (creation) lower; +5% on knowledge | Non-reasoning models; similarity 0.64–0.75 |
+| "Energy-efficient persona" prompt | 4% (knowledge) to 35% (creation) lower | Non-reasoning models; median similarity 0.8–0.9 |
+| Power factor, OpenAI reasoning vs non-reasoning model | 4,872.0 vs 410.4 (watts; energy = k x seconds / 3600) | Assumed from estimated parameter counts and batching of 16 (reasoning) or 32 (non-reasoning) concurrent requests |
+| Prompts | 300: 50 in each of six Bloom's-taxonomy categories | Drawn from Chatbot Arena, Natural Questions, MMLU |
+| Extrapolated saving, reasoning to non-reasoning | at least 141,000 US household-years of electricity | Authors' daily-usage assumption |
 
 ## Methodology
 
-Energy is **estimated, not measured**. The authors have no access to the serving hardware, so they record
-client-side time to last token plus reported token usage, then apply the estimation method of Jegham et
-al. (2025): a model-specific power equation derived from assumed GPU configuration, multiplied by an
-assumed PUE. Every absolute Wh figure therefore inherits the uncertainty of an assumed hardware and
-serving stack for closed commercial models whose actual deployment (batch size, quantisation, parallelism,
-hardware generation) is undisclosed.
+Energy is **estimated, not measured**. For each query the authors record the client-side time to last
+token and the token count, then apply a per-model equation of the form E(Wh) = k x response time,
+following Jegham et al. (2025) as modified by Bao et al. (2026). The constant k encodes assumed GPU and
+non-GPU power, an assumed batch size (32 concurrent requests for non-reasoning models, 16 for
+reasoning models) and PUE. Parameter counts for the closed models are the authors' estimates; the Gemini
+3.1 figures are lower-bound estimates using Gemini 2.5 parameters. Requests were sent from the US at
+night to limit queuing effects on response time.
 
-The *ratio* between reasoning and non-reasoning modes is more defensible than the absolute levels, since
-the two variants of a given provider are assumed to run on comparable infrastructure, and the difference
-is dominated by generated token count — which is directly observed.
+The reasoning-to-non-reasoning ratio therefore combines two factors: the observed difference in
+response time and the assumed difference in k between the two models of a provider. For OpenAI the
+assumed k differs 11.9-fold (computed here from the paper's Table 3) before any response time enters. For
+xAI the same model is used in both modes and k differs 2-fold. The ratio is not driven by observed token
+counts alone.
 
-Four consumer behaviours were tested as abatement levers: switching to a non-reasoning model, adding an
-energy-efficiency persona, requesting a minimal answer, and a terse "caveman" prompt.
+Quality is assessed as semantic similarity between answers, using all-MiniLM-L6-v2 embeddings and
+cosine similarity. The authors' statement that non-reasoning models "provide sufficient quality" rests on
+that similarity measure.
 
 ## Limitations and conflicts
 
-The claim that non-reasoning models "provide sufficient quality" rests on the authors' own task set and
-quality judgement, not a standard benchmark with an accuracy score, so the accuracy-per-joule trade-off
-is asserted at the task-category level rather than quantified. Reasoning models exist because they raise
-accuracy on hard problems; a study whose task set finds them unnecessary has, in effect, selected tasks
-where they are unnecessary. That is a legitimate finding about typical consumer traffic but not a general
-one about reasoning models.
+Funded by a William and Flora Hewlett Foundation grant to Hsu; no industry funding is declared. Two
+authors are at Arboretica, a Rotterdam company. Vandenbergh's research is on private environmental
+governance and behavioural abatement, which is the frame the paper adopts.
 
-Client-side timing conflates network latency and queueing with compute. Vandenbergh (Vanderbilt Law) works
-on private environmental governance and behavioural abatement, which is the frame the paper adopts; no
-industry funding is disclosed in the abstract. The household-equivalence figures depend on an assumed
-global daily query volume and should be treated as illustrative.
+Every absolute Wh figure and every ratio inherits the assumed hardware, parameter counts and batching
+for closed models whose deployment is undisclosed. Client-side timing includes network latency and
+queuing. Cosine similarity of embeddings measures whether two answers say similar things, not whether
+either is correct, so the paper does not establish an accuracy-per-joule trade-off. Reasoning models are
+deployed for hard problems; a task set drawn from general user prompts is one where their advantage is
+expected to be small. The household equivalents depend on an assumed global query volume.
 
 ## Relation to existing corpus
 
-No direct overlap. Together with /research/frugal/017 (Oviedo et al.) it brackets the reasoning-energy
-question from two directions: 017 models a ~13x rise from longer generations under production batching,
-this paper estimates 15–20x from the client side on commercial APIs. The two are consistent in direction
-and roughly in magnitude despite entirely different methods, which is the strongest thing that can be
-said for either number.
+Brackets the reasoning-energy question from the client side, where
+/research/frugal/017-oviedo-2026-production-inference-energy-test-time-scaling.md models a 13x rise from
+longer generations under production batching, and
+/research/frugal/029-hf-2025-ai-energy-score-v2-reasoning.md measures 154–697x on H100 for the same open
+model with reasoning switched on. The three differ in method and boundary; all three find a large
+multiplier. The estimation method is the one extended in
+/research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md.
 
 ---
-Retrieved: 2026-09-19
-Search: arXiv all:"reasoning models" AND all:"energy", sortBy=submittedDate
+Retrieved: 2026-12-10
+Search: arXiv all:"reasoning models" AND all:"energy", sortBy=submittedDate; full text arXiv PDF v1

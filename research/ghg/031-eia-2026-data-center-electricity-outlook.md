@@ -26,19 +26,21 @@ EIA changed its model rather than only its numbers: for AEO2026 it "updated the 
 | US generation 2026 / 2027 | 4,368 BkWh (+2.2%) / +1.7% | Record |
 | Commercial sales growth 2026 / 2027 | +3.3% / +2.7% | 63% / 56% of total sales growth |
 | Regional concentration | West South Central largest contributor, despite a pause in new Texas projects | |
+| US electricity sales 2026 / 2027, December STEO | 4,177 / 4,230 BkWh (2025: 4,080) | STEO Dec 2026, Table 7a |
+| Commercial sales 2025 / 2026 / 2027, December STEO | 1,503 / 1,562 / 1,598 BkWh | STEO Dec 2026; by the excerpt author's arithmetic, about 61% and 68% of total sales growth in 2026 and 2027 |
 
 ## Methodology
 
-Historical baselines come from the Commercial Buildings Energy Consumption Survey (CBECS), notably 2003 — survey data, more than two decades old for the intensity benchmark. Everything from 2025 onward is model output under two bracketing cases (Counterfactual Baseline and High Electricity Demand), not a forecast with a central estimate. The flat-load-shape assumption for servers is a modelling convenience that matters for capacity planning conclusions. The STEO is a short-horizon forecast revised monthly; EIA cut its 2026 generation forecast by more than a percentage point relative to earlier 2026 editions.
+Historical baselines come from the Commercial Buildings Energy Consumption Survey (CBECS), notably 2003 — survey data, more than two decades old for the intensity benchmark. Everything from 2025 onward is model output under two bracketing cases (Counterfactual Baseline and High Electricity Demand), not a forecast with a central estimate. The flat-load-shape assumption for servers is a modelling convenience that matters for capacity planning conclusions. The STEO is a short-horizon forecast revised monthly: the December 2026 edition raises 2026 sales to 4,177 BkWh from September's 4,135 and no longer states the commercial share of growth in its text.
 
 ## Limitations and conflicts
 
-EIA is a US federal statistical agency with no commercial interest, but its data-centre representation is new and untested, and CBECS-based historical anchors substantially predate the AI buildout. The AEO2026 figures are server electricity, excluding facility cooling and power overhead, so they are not comparable with LBNL's facility-level TWh (025) without adding PUE. EIA publishes electricity, not emissions. The 2050 horizon carries no meaningful confidence: a 22-33% range at 25 years out reflects scenario design, not estimated uncertainty. The STEO attributes growth to data centres qualitatively without quantifying the data-centre contribution separately.
+EIA is a US federal statistical agency with no commercial interest, but its data-centre representation is new and untested, and CBECS-based historical anchors substantially predate the AI buildout. The AEO2026 figures are server electricity, excluding facility cooling and power overhead, so they are not comparable with LBNL's facility-level TWh (`research/datacenters/016-lbnl-2026-us-dc-energy-2025-update.md`) without adding PUE. EIA publishes electricity, not emissions. The 2050 horizon carries no meaningful confidence: a 22-33% range at 25 years out reflects scenario design, not estimated uncertainty. The STEO attributes growth to data centres qualitatively without quantifying the data-centre contribution separately.
 
 ## Relation to existing corpus
 
-No direct overlap — EIA appeared nowhere in `research/` before this file. Provides the official US federal counterpart to the LBNL bottom-up estimate (025) and a near-term demand check on the IEA projections (023, 024).
+Provides the official US federal counterpart to the LBNL bottom-up estimate (`research/datacenters/016-lbnl-2026-us-dc-energy-2025-update.md`) and a near-term demand check on the IEA projections (023, 024).
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "EIA Short-Term Energy Outlook September 2026 data centers"; WebFetch eia.gov Today in Energy 67704 and press592
+Retrieved: 2026-12-10
+Search: Jina Reader on eia.gov Today in Energy 67704 and press592; STEO PDFs eia.gov/outlooks/steo/archives/sep26.pdf and outlooks/steo/pdf/steo_full.pdf (December 2026) extracted locally. Earlier: WebSearch "EIA Short-Term Energy Outlook September 2026 data centers"

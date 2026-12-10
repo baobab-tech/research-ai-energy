@@ -33,7 +33,7 @@ The statutory text fixes no unit, no reporting period, no accelerator-versus-fac
 
 ## Relation to existing corpus
 
-Supersedes the framing in /Users/olivier/DEV/research-ai-energy/research/policy/_index.md that "no dedicated AI environmental regulations exist" and the claims in 001/009 (Capraro 2024) and 012 (Batool 2025) that environmental provisions are absent from AI governance frameworks. A provision exists; it is narrow and non-public. See also 016 (Model Documentation Form) and 017 (missing standards).
+Bears on any claim that no dedicated AI environmental regulation exists, or that environmental provisions are absent from AI governance frameworks. A provision exists; it is narrow and non-public. See also 016 (Model Documentation Form) and 017 (missing standards).
 
 ---
 Retrieved: 2026-09-19

@@ -43,8 +43,8 @@ Every author is a Google employee and the result supports Google's cloud offerin
 
 ## Relation to existing corpus
 
-`research/ghg/027-schneider-2025-tpu-lifecycle-embodied-emissions.md` extends the same programme to full lifecycle for later TPU generations and quantifies the accounting effect left implicit here: Google's own operational emissions are 2.7x higher under location-based than market-based accounting. `research/ghg/028-google-2026-environmental-report-accounting-gap.md` and `research/ghg/029-microsoft-2026-sustainability-report-fy25.md` document the same market-versus-location gap at corporate scale. `research/ghg/030-guidi-2026-us-hyperscale-carbon-intensity.md` measures US hyperscale sites at a location-based 545 gCO2/kWh, against the market-based 74 g Google applies to itself here.
+`research/ghg/027-schneider-2025-tpu-lifecycle-embodied-emissions.md` extends the same programme to full lifecycle for later TPU generations and quantifies the accounting effect left implicit here: its Table 1 operational figures are about 2.7x higher location-based than market-based. `research/ghg/028-google-2026-environmental-report-accounting-gap.md` and `research/ghg/029-microsoft-2026-sustainability-report-fy25.md` document the same market-versus-location gap at corporate scale. `research/ghg/030-guidi-2026-us-hyperscale-carbon-intensity.md` attributes US hyperscale sites a location-based 314 gCO2/kWh, against the market-based 74 g Google applies to itself here.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1145/3579371.3589350; arXiv 2304.01433 PDF extracted locally

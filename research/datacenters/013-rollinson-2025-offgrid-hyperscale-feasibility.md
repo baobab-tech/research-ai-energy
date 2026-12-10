@@ -66,5 +66,5 @@ Directly countered in practice by `025-selc-earthjustice-2026-xai-memphis-unperm
 The paper argues PPAs are a partial solution at best: the consumer must top up from the grid whenever contracted wind and solar are not generating, and the grid is carbon-intensive precisely then, so a certificate-based 100%-renewable claim does not describe the electricity consumed. This is the same gap between contracted and delivered clean power documented in `020-carnegie-2026-hyperscaler-nuclear-13gw-zero-operating.md` and `../washing/027-trencher-2024-offset-quality-base-rate.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.3390/en18020382; open-access PDF via mdpi-res.com

@@ -42,7 +42,7 @@ Two routing regimes are compared, full flexibility (any gateway to any site) and
 
 ## Limitations and conflicts
 
-No conflict is apparent. The work is academic, from UC Riverside and Caltech, with no industry funding declared in the paper.
+No conflict is apparent. The work is academic, from UC Riverside and Caltech. Li, Yang and Ren were supported in part by NSF grants CNS-1910208 and CCF-2324941; Wierman by NSF grants CNS-2146814, CPS-2136197, CNS-2106403 and NGSDI-2105648, and by the Resnick Sustainability Institute. No industry funding is declared.
 
 The construction is synthetic throughout. No real data centre's water consumption was measured; site capacities, server counts, PUE and cooling-tower assumption are stipulated, and the European and Asian fuel mixes are generated from US data. The inequity ratios are therefore properties of a model, and their absolute magnitude depends on the choice of 10 locations, the uniform 1.1 PUE and the uniform cooling-tower assumption. Applying air-side economisers or dry coolers at the hot-climate sites would compress the WUE spread that drives the result.
 
@@ -59,5 +59,5 @@ Supplies the mechanism behind the geographic split reported in `research/water/0
 Cuts against the implicit premise of `research/water/035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md` that national or aggregate water shares settle the question. A sub-1% national share is compatible with a single basin carrying several times the fleet average.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv abs page for 2307.05494, then full PDF of v2 via arxiv.org/pdf; ACM e-Energy '24 reference block confirmed in the PDF header

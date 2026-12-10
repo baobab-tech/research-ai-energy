@@ -4,7 +4,7 @@
 **Source:** Oviedo, Kazhamiaka, Choukse, Kim, Luers, Nakagawa, Bianchini & Lavista Ferres (all Microsoft), 2026
 **Type:** peer-reviewed (Joule) / preprint
 **URL:** https://arxiv.org/abs/2509.20241
-**Published:** 2025-09-24 (v1); revised 2026-06-09; Joule (2026) 102430
+**Published:** 2025-09-24 (arXiv v1); 2026-06-09 (v2); Joule vol. 10, 102430 (2026-08), doi 10.1016/j.joule.2026.102430
 
 ## Finding
 
@@ -84,5 +84,5 @@ unbatched measurement conditions are exactly what this paper argues against. It 
 (Choukse) and the same Microsoft Azure research group.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv all:"energy per token" sortBy=submittedDate; cross-checked via web search "MLPerf Inference v6.0 2026 power results"

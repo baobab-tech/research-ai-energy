@@ -58,5 +58,5 @@ Begins where `004-kim-2024-data-center-pue-economizers.md` ends: that study mode
 The water side of the same source, including the PUE-WUE trade-off in detail, is covered in `../water/022-lei-2025-us-midsize-data-centers-wue.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1016/j.enbuild.2025.115734 (Elsevier 403); accepted manuscript via OSTI purl 3398559

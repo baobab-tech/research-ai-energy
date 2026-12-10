@@ -50,5 +50,5 @@ Reference [7] of this review is `004-kim-2024-data-center-pue-economizers.md`, w
 Independent of the number, the review's documented defect (published breakdowns do not consistently separate IT from facility power) is the same structural objection to PUE made from the opposite direction in `023-verrus-2026-pue-critique-pux.md`, where waste inside the IT envelope leaves the ratio unchanged or improves it.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.3390/en18143689; open-access PDF via mdpi-res.com

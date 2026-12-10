@@ -8,7 +8,7 @@
 
 ## Finding
 
-770 data centres reported under the first round of the European database, which the authors put at 36% of the EU population estimated from datacentermap.com, and they note the ratio of reported to actual installed capacity or energy is probably lower still because large facilities are under-represented. Six member states returned no data at all (Cyprus, Czechia, Estonia, Romania, Slovakia, Slovenia) and five others returned fewer than three facilities. Reporting concentrated in Germany (335 of an estimated 456, 73%) and France (133 of 264, 50%); Ireland, where data centres take roughly a fifth of national electricity, returned 18 of an estimated 123 (15%). Reported facilities consumed 14,088 GWh against 3,738.86 MW of installed IT power demand and drew 6,223,391 m³ of water.
+770 data centres reported under the first round of the European database, which the authors put at 36% of the EU population estimated from datacentermap.com, and they note the ratio of reported to actual installed capacity or energy is probably lower still because large facilities are under-represented. Six member states returned no data at all (Cyprus, Czechia, Estonia, Romania, Slovakia, Slovenia) and five others returned fewer than three facilities. Reporting concentrated in Germany (335 of an estimated 456, 73%) and France (133 of 264, 50%); Ireland returned 18 of an estimated 123 (15%). Reported facilities consumed 14,088 GWh against 3,738.86 MW of installed IT power demand and drew 6,223,391 m³ of water.
 
 ## Key Data
 
@@ -26,7 +26,7 @@
 | Average WUE | 0.58 m³/MWh | Weighted, n=458 (only facilities reporting non-zero water and IT energy) |
 | WUE by size | 0.193, 0.561, 0.413, 0.499, 0.705 m³/MWh across the five size bands | — |
 | Renewable Energy Factor | 0.87 EU weighted average | Against 45.3% renewables in EU gross electricity consumption |
-| Data judged reliable | ~70% of participants | Consistency across reported metrics |
+| Data centres judged reliable | 70.1% of participating data centres | Consistency across reported metrics |
 
 ## Methodology
 
@@ -38,8 +38,8 @@ The authors are consultants (EY Belgium) and research institutes (Borderstep, AI
 
 ## Relation to existing corpus
 
-First mandatory-regime measurement in the corpus. The 1.36 weighted average PUE sits below the Uptime Institute global self-reported figure of ~1.58 cited in the same report, and the gap is worth treating as a coverage effect rather than an EU efficiency advantage. Complements 019. No direct overlap with existing policy excerpts.
+First mandatory-regime measurement in the corpus. The 1.36 weighted average PUE sits below the Uptime Institute global self-reported figure of ~1.58 cited in the same report, and the gap is worth treating as a coverage effect rather than an EU efficiency advantage. Complements `research/policy/019-eu-2024-eed-article-12-delegated-regulation-1364.md`. The Commission restates these results in `research/policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md`. Ireland's low return sits against a data-centre share of about 22% of national electricity consumption in 2024 reported by the CRU in `research/policy/025-cru-2025-ireland-data-centre-connection-policy.md`.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "European database data centres JRC first reporting round results"; PDF retrieved from op.europa.eu and text-extracted locally
+Retrieved: 2026-12-10
+Search: op.europa.eu publication page and its PDF download handler, text extracted with pdftotext -layout

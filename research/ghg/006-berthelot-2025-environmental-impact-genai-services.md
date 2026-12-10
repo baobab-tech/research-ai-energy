@@ -39,5 +39,5 @@ Funded by ANRT under a CIFRE industrial doctoral agreement (2021/0576), by MIAI 
 Contradicts the common framing that AI emissions sit inside the data centre: 45% of carbon here falls on user terminals and networks. The training figures are measured by power meter, giving an instrumented comparator for the TDP-derived training numbers reproduced in ghg/001.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: OpenAlex DOI lookup; HAL and the ACM DL refused automated requests, so the full article text was read from the Internet Archive capture of cacm.acm.org

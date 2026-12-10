@@ -4,12 +4,12 @@
 **Source:** CBRE, *North America Data Center Trends H1 2026*
 **Type:** commercial market report
 **URL:** https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026
-**Source note:** content retrieved 2026-09-19; the URL returns HTTP 403 to plain automated requests but serves in a browser
+**Source note:** the URL returns HTTP 403 and a Cloudflare check to plain and Jina requests; full text retrieved through the Exa contents API
 **Published:** 2026-08-27
 
 ## Finding
 
-If AI data-centre capacity were being overbuilt, it would show as rising vacancy and falling preleasing. It shows the opposite. Primary-market vacancy fell to 1.4% from 1.6% a year earlier, and 80.4% of the 7,481 MW under construction is already preleased, up from 74.3%. Northern Virginia, the largest market at 4,497 MW, has a 0.2% vacancy rate. Under 1,500 MW is available across all primary markets against 10,903 MW of inventory. The constraint CBRE identifies is not demand but delivery: "power availability and infrastructure delivery timelines remain the most decisive factors," with energisation delays from permitting, planning and zoning on last-mile projects.
+If AI data-centre capacity were being overbuilt, it would show as rising vacancy and falling preleasing. It shows the opposite. Primary-market vacancy fell to 1.4% from 1.6% a year earlier, and 80.4% of the 7,481 MW under construction is already preleased, up from 74.3%. Northern Virginia, the largest market at 4,497 MW, has a 0.2% vacancy rate. Under 1,500 MW is available across all primary markets against 10,903 MW of inventory. CBRE states that "power availability and infrastructure delivery timelines remain the most decisive factors" in site selection, leasing and pricing, reports energisation delays from permitting, planning and zoning on last-mile projects, and names local opposition as a serious obstacle.
 
 This is the counterweight to the 2025 lease-cancellation reporting (TD Cowen on Microsoft) that seeded the overbuild narrative. Cancelled leases at one hyperscaler coexisted with an absorption market that has tightened, not loosened. Stranded-capacity risk in this dataset sits in the future — in whether the 7.5 GW under construction energises on schedule and whether preleases signed at today's prices are honoured — not in vacant space today.
 
@@ -30,18 +30,18 @@ This is the counterweight to the 2025 lease-cancellation reporting (TD Cowen on 
 
 ## Methodology
 
-CBRE tracks leased and available megawatts of commissioned IT capacity across defined primary markets from its own brokerage and market-tracking data. Units are MW of IT capacity, not GW of grid interconnection, and the two are not interchangeable — LBNL estimates interconnection capacity runs at roughly 50% utilisation, so 10.9 GW of leased IT capacity implies materially more contracted grid capacity.
+CBRE tracks leased and available megawatts of commissioned IT capacity across defined primary markets from its own brokerage and market-tracking data. Units are MW of IT capacity, not GW of grid interconnection, and the two are not interchangeable — LBNL estimates interconnection capacity runs at roughly 50% utilisation, so 10.9 GW of IT inventory implies materially more contracted grid capacity (the excerpt's inference, not CBRE's).
 
 ## Limitations and conflicts
 
 CBRE is a commercial real-estate brokerage with revenue tied to data-centre transaction volume and a direct interest in a tight, rising market. The methodology is proprietary and the market definitions are CBRE's own. The dataset covers third-party colocation and wholesale leasing; hyperscaler self-build — where most AI training capacity sits — is largely outside it, which is precisely where overbuild risk would concentrate. "Preleased" is a signed commitment, not delivered revenue, and says nothing about whether those leases survive a demand reversal. Vacancy near zero is also consistent with a supply shortage caused by power-delivery failure rather than with healthy demand; CBRE's own energisation-delay commentary supports that reading.
 
-Unresolved: this source does not report cancelled or deferred projects. A complete overbuild-risk picture also needs accelerator depreciation schedules (hyperscalers extended assumed useful life to five to six years, which lowers reported cost per unit of compute and would understate impairment if accelerators retire sooner) — not established here and flagged as a gap.
+Unresolved: this source does not report cancelled or deferred projects. A complete overbuild-risk picture also needs accelerator depreciation schedules; the filings are in `038-hyperscaler-10k-2026-server-useful-lives.md`.
 
 ## Relation to existing corpus
 
-No direct overlap — the folder had no market or capital-market material. Constrains `017-ercot-2026-large-load-queue-474gw.md`: speculative interconnection requests are abundant, but built colocation capacity is absorbed on delivery, so queue inflation and physical overbuild are separate phenomena.
+Constrains `017-ercot-2026-large-load-queue-474gw.md`: speculative interconnection requests are abundant, but built colocation capacity is absorbed on delivery, so queue inflation and physical overbuild are separate phenomena.
 
 ---
-Retrieved: 2026-09-19
-Search: Serper "data center vacancy cancelled leases 2026 Microsoft lease cancellations stranded capacity CBRE absorption"
+Retrieved: 2026-12-10
+Search: CBRE page fetched via Exa /contents after Jina returned a Cloudflare challenge; figures checked against the text

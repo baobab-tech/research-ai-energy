@@ -1,4 +1,4 @@
-# Google's headline "58 million tCO2e avoided" is arithmetically the gap between its two Scope 2 accounting methods
+# Google counts the gap between its two Scope 2 methods as 12 Mt of "avoided" emissions in 2025, inside a 58 Mt total built from seven counterfactuals
 
 **Topic:** Greenwashing evidence — market-based vs location-based Scope 2; avoided-emissions claims
 **Source:** Google/Alphabet, 2026 Environmental Report (calendar year 2025)
@@ -8,38 +8,44 @@
 
 ## Finding
 
-Google reported 2025 Scope 2 emissions of 2,815,000 tCO2e market-based and 15,148,700 tCO2e location-based — a 12.33 Mt gap, with the location-based figure 5.4x the market-based one. Google's front-page claim of "over 58 million tCO2e avoided" is defined in the report's own endnotes as the difference between market-based and location-based accounting (for operations) plus an equivalent counterfactual for the supply chain. Endnote 142 states of the 2012-2025 operational portion: "This estimate hasn't been independently verified." Google's headline "operational emissions" figure (Scope 1 + Scope 2 market-based, 2,901,100 tCO2e) fell 2.3% in 2025 while its location-based Scope 2 rose 36.9% and its electricity consumption rose 37%.
+Google reported 2025 Scope 2 emissions of 2,815,000 tCO2e market-based and 15,148,700 tCO2e location-based, a 12.33 Mt gap with the location-based figure 5.4x the market-based one. Google reports that its operational clean energy avoided "approximately 12 million tCO2e" in 2025, and endnote 144 defines that figure as market-based Scope 2 compared with location-based Scope 2: the gap between two accounting conventions applied to the same electricity. That 12 Mt is one of seven components of the headline "over 58 million tCO2e" avoided in 2025; the largest components are machine hardware efficiency (24.3 Mt) and software and computing efficiency (14.1 Mt), each against a Google-defined no-improvement baseline. The cumulative 2012-2025 clean-energy figure of about 57 Mt is computed the same way, and endnote 142 states "This estimate hasn't been independently verified." Google's headline operational emissions (Scope 1 + Scope 2 market-based, 2,901,100 tCO2e) fell 2.3% in 2025 while its location-based Scope 2 rose 36.9% and its electricity load grew 37%.
 
 ## Key Data
 
 | Metric | Value | Boundary / method |
 |--------|-------|-------------------|
-| Scope 2 location-based 2025 | 15,148,700 tCO2e | grid-average hourly emission factors |
-| Scope 2 market-based 2025 | 2,815,000 tCO2e | GHGP market-based, incl. PPAs and Granular Certificates |
-| Gap 2025 | 12,333,700 tCO2e (5.4x) | difference of the two methods |
-| Scope 2 location-based 2024 → 2025 | 11,067,100 → 15,148,700 (+36.9%) | grid-average factors |
-| Scope 2 market-based 2024 → 2025 | 2,898,600 → 2,815,000 (−2.9%) | GHGP market-based |
-| Scope 2 location-based 2019 → 2025 | 5,173,000 → 15,148,700 (+193%) | grid-average factors |
-| Operational emissions (S1 + S2 market-based) 2025 | 2,901,100 tCO2e (−2.3% YoY) | Google's headline metric |
-| Operational emissions vs 2019 | +240% | Google's own statement |
-| Claimed avoided emissions 2025 | >58,000,000 tCO2e | location-based minus market-based, plus supply-chain counterfactual |
-| Compute carbon intensity, market-based | reported basis | gCO2e/EFLOP |
-| Same CCI under location-based accounting | 793, 712, 195 gCO2e/EFLOP | Google's own restatement, endnote 48 |
+| Scope 2 location-based 2025 | 15,148,700 tCO2e | annual grid-average factors (EPA, eGRID, IEA, DESNZ, Climate Registry) |
+| Scope 2 market-based 2025 | 2,815,000 tCO2e | GHGP market-based, incl. EACs from clean energy agreements and Granular Certificates |
+| Gap 2025 | 12,333,700 tCO2e (5.4x) | this excerpt's arithmetic on the two reported figures |
+| Scope 2 location-based 2024 → 2025 | 11,067,100 → 15,148,700 (+36.9%) | percentage is this excerpt's arithmetic |
+| Scope 2 market-based 2024 → 2025 | 2,898,600 → 2,815,000 (−2.9%) | percentage is this excerpt's arithmetic |
+| Scope 2 location-based 2019 → 2025 | 5,173,000 → 15,148,700 (+193%) | percentage is this excerpt's arithmetic |
+| Operational emissions (S1 + S2 market-based) 2025 | 2,901,100 tCO2e (−2.3% YoY) | Google's headline metric; +240% vs 2019 per Google |
+| Avoided by operational clean energy, 2025 | ~12 Mt tCO2e | market-based vs location-based Scope 2 (endnote 144); 81% from long-term PPAs, 19% from retired Granular Certificates |
+| Avoided by operational clean energy, 2012-2025 | ~57 Mt tCO2e | same construct; "hasn't been independently verified" (endnote 142) |
+| Total avoided, 2025 | >58 Mt tCO2e | sum of seven estimates, below |
+| Machine hardware efficiencies | ~24.3 Mt | modelled counterfactual |
+| Software and computing efficiencies | ~14.1 Mt | modelled counterfactual |
+| PUE improvement | ~2.9 Mt | modelled counterfactual |
+| Data centre design and construction | ~2.6 Mt | modelled counterfactual |
+| Fleet Deployment Sustainability | ~1.5 Mt | modelled counterfactual |
+| Supply chain clean energy | ~1.2 Mt | value chain vs location-based baseline with no clean electricity procured (endnote 147) |
+| AI accelerator operational carbon intensity, location-based | 793, 712, 195 gCO2e/EFLOP | Google's restatement of its market-based compute carbon intensity (endnote 48) |
 
 ## Methodology
 
-Google reports Scope 2 under both GHGP methods. Location-based uses hourly grid emission factors; market-based applies environmental attribute certificates from PPAs, other clean energy agreements and Granular Certificates. Endnotes 142, 144 and 147 define avoided emissions as a comparison of market-based Scope 2 against location-based Scope 2 — "the emissions we would have reported if we didn't use any market-based interventions." The supply-chain portion compares value-chain emissions against "a location-based baseline scenario where no clean electricity was procured by Google or our suppliers."
+Google reports Scope 2 under both GHGP methods. Location-based applies average grid factors from the sources listed above; market-based applies factors for retired EACs and Granular Certificates plus residual-mix factors where available. Endnotes 142 and 144 define operational avoided emissions as market-based Scope 2 against location-based Scope 2, "the emissions we would have reported if we didn't use any market-based interventions," and describe the certificates as "accounting-based reductions." Endnote 144 states that the 2025 market-based and location-based figures were independently verified; endnote 142 states the 2012-2025 cumulative estimate was not. Endnote 147 says supplier-reported EAC data was verified "but other data and claims were not." Google states that without these interventions its 2025 ambition-based footprint "would have been five times larger."
 
-Google's 2025 Scope 2 market-based and location-based figures were subject to third-party limited assurance; the 2012-2025 cumulative avoided-emissions estimate was not (endnote 142). Google also discloses that reporting its AI accelerator carbon intensity on a location-based basis would raise the operational component to 793, 712 and 195 gCO2e/EFLOP for the three TPU generations shown, and would cut the embodied share of its Ironwood chip's total intensity from 23% to 8%.
+Endnote 48 gives the location-based version of Google's TPU compute carbon intensity and states that Ironwood's embodied share of total intensity would drop from 23% to 8% on that basis.
 
 ## Limitations and conflicts
 
-Self-reported. The avoided-emissions construct is not an emissions measurement: it is the arithmetic difference between two accounting conventions applied to the same physical electricity, so it rises automatically as the grid the company draws from gets dirtier or as consumption grows. Google does not claim otherwise in the endnotes, but the figure appears without that qualification in the report's highlights. Google's position is that its contracted clean energy (12 GW added) does displace grid generation; the consequential question of how much emission that displacement actually causes is not addressed by either GHGP method. Google publicly supported the GHG Protocol's proposed stricter Scope 2 rules, unlike several peers.
+Self-reported. The operational clean-energy component of avoided emissions is not an emissions measurement: it is the arithmetic difference between two accounting conventions, so it rises automatically as consumption grows or as the grids Google draws from get dirtier. Google's endnotes say so; the report's highlights present the 58 Mt total without that qualification. The efficiency components rest on counterfactual baselines Google defines, and the report gives no independent verification for them. Google's position is that its contracted clean energy (over 12 GW signed in 2025) displaces grid generation; neither GHGP method measures how much emission that displacement causes.
 
 ## Relation to existing corpus
 
-No direct overlap. Complements `research/washing/017-microsoft-2026-unbundled-rec-withdrawal.md`: Microsoft removed the certificate layer and its market-based number jumped; Google retained it and its market-based number fell while grid emissions rose 37%. Both document the same mechanism from opposite directions.
+The same report is read as an emissions inventory in `research/ghg/028-google-2026-environmental-report-accounting-gap.md`, for the ambition boundary in `research/washing/019-google-2026-ambition-boundary-exclusions.md`, for water replenishment in `research/washing/023-water-positive-pledge-accounting-2026.md`, for target framing in `research/washing/026-restated-climate-targets-2026.md`, and for enabled emissions and the PUE baseline in `research/narrative/022-google-2026-enabled-emissions-41mt.md` and `research/narrative/024-google-2026-frozen-2008-pue-baseline-and-deepmind-claim.md`; this file carries the avoided-emissions construct. Meta reports the same construct as "Operational emissions reduced: 7.8 M MT CO2e in 2025" (`research/washing/020-meta-2026-scope2-restatement-and-reduction-claim.md`). Microsoft removed its certificate layer and its market-based number rose (`research/washing/017-microsoft-2026-unbundled-rec-withdrawal.md`).
 
 ---
-Retrieved: 2026-09-19
-Search: Web search "Google 2026 Environmental Report location-based market-based Scope 2"; PDF text extracted from the full report
+Retrieved: 2026-12-10
+Search: Web search "Google 2026 Environmental Report location-based market-based Scope 2"; PDF text extracted from the full report (Avoided emissions section, environmental data tables, endnotes 48, 142, 144, 147)

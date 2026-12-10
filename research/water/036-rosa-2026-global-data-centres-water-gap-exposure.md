@@ -38,5 +38,5 @@ No funding statement appears in the text; the acknowledgement thanks Saoradh Ent
 Supplies the global siting layer the corpus lacked. Counts facilities, where `research/water/033-akinade-2026-water-consumption-impact-utility-burden.md` measures a single facility's peak-day demand against its utility and `research/water/034-crs-2026-data-centers-water-faq.md` gives the national consumptive share. The IEA's 34% figure in `research/water/039-iea-2026-powering-ai-wue-measures-water-stress.md` weights AI-dedicated capacity by Aqueduct baseline stress, which is a different indicator and population from facility counts by water gap.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: OpenAlex title_and_abstract.search "data centers water stress" from 2026-08-20; record confirmed against Crossref (authors, volume, pages); OA location from Unpaywall; ACS press release (acs.org/pressroom/presspacs/2026/october) read for the plain-language summary only

@@ -71,5 +71,5 @@ a 34% duty cycle. FlightLLM reports no duty cycle, so its 6.0x is an upper bound
 continuous full load.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1145/3626202.3637562; full text via arXiv:2401.03868

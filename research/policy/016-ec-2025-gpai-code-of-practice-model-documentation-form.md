@@ -36,5 +36,5 @@ The form was drafted through a multi-stakeholder process in which the largest GP
 Operationalises 015. Directly relevant to the boundary-definition problem flagged across the /ghg folder: even under a binding regime, per-model energy figures arriving at the AI Office will carry provider-chosen boundaries. No direct overlap with existing policy excerpts.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Serper "\"Model Documentation Form\" GPAI Code of Practice \"energy consumption\""; EC digital-strategy contents-code-gpai

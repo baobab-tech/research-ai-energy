@@ -29,7 +29,7 @@ happened.
 | Switching slope | below 10 mV/decade | Measured |
 | Dynamic range | over 10^3 | Measured current range |
 | Endurance | over 10 million cycles (180 nm, pulsed 10 us on / 60 us relax); >70,000 cycles (500 nm) | Measured |
-| Synaptic weight levels | at least 6 stable levels; up to 14 distinct levels over >700,000 potentiation/depression cycles | Measured |
+| Synaptic weight levels | up to 14 distinct levels over >700,000 potentiation/depression cycles; effective number of levels 14 over 200,000 cycles | Measured |
 | Firing time tuning range | 10 us to 2 ms for V_spike 3.5-4.5 V | Measured, V_G 0.35-0.45 V |
 | Neural network demonstrated | none | The paper reports device and circuit measurements only |
 
@@ -69,5 +69,5 @@ The duty-cycle test in /research/frugal/024 cannot even be applied here, because
 measure.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1038/s41586-025-08742-4, full text at nature.com

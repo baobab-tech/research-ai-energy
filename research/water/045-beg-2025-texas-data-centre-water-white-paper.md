@@ -39,5 +39,5 @@ Scenario estimates, not measurement; the authors say actual use "may vary signif
 An independent state-level estimate whose indirect share (60% to 61%) matches the 60% in `research/water/034-crs-2026-data-centers-water-faq.md` and is below the 75% in `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md`. The natural-gas intensities (0.2 to 1.1 gal/kWh consumed) are the plant-side water of on-site gas generation, relevant to `research/datacenters/029-uce-2026-stratos-onsite-gas-emissions-water-estimate.md`. The state-level figures can be set against the survey data in `research/water/041-twdb-2026-texas-data-centre-water-survey-compliance.md`.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: independent-source sweep for the electricity share of data-centre water (2026-10-25); PDF fetched via Jina Reader; Table 7 and Table 5 read in full, shares computed here

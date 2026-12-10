@@ -3,13 +3,13 @@
 **Topic:** Water-community conflict — who supplies the water, who sets the price, what is disclosed, and where municipalities have refused
 **Source:** Congressional Research Service (Folger, Humphreys, Carter, Clark, Gatz, Normand, Stern), 2026
 **Type:** agency report (non-partisan legislative branch)
-**URL:** https://www.congress.gov/crs_external_products/R/PDF/R49057/R49057.1.pdf
-**Source note:** product page: https://www.congress.gov/crs-product/R49057
+**URL:** https://www.congress.gov/crs_external_products/R/PDF/R49057/R49057.5.pdf
+**Source note:** product page: https://www.congress.gov/crs-product/R49057 ; version 5 is the current revision (all dated 31 July 2026); the passages used here are unchanged from version 1
 **Published:** 2026-07-31
 
 ## Finding
 
-CRS establishes the institutional structure behind data-centre water conflicts rather than new consumption estimates. As of 2025, US data centres met an estimated 97 percent of on-site water needs from municipal public water systems, meaning most disputes are contract disputes with a local utility, not water-rights disputes. The terms of those contracts are systematically opaque: rates charged by public water systems "are not generally publicly available," and water service agreements between a municipality and an operator "may include provisions that limit the disclosure of this information." CRS states flatly that "Comprehensive, publicly available information on data center water sources is not available," and that it could not identify any currently operating US commercial data centre self-sourcing from surface water. It documents one municipality that has refused supply outright: Marana, Arizona, whose Ordinance No. 2024.029 amended the town code so that "The Marana water department will not provide potable water to a data center... for its cooling system, humidity control, and other similar operations."
+CRS establishes the institutional structure behind data-centre water conflicts rather than new consumption estimates. As of 2025, US data centres met an estimated 97 percent of on-site water needs from municipal public water systems, meaning most disputes are contract disputes with a local utility, not water-rights disputes. The terms of those contracts are systematically opaque: rates charged by public water systems "are not generally publicly available," and water service agreements between a municipality and an operator "may include provisions that limit the disclosure of this information." CRS states flatly that "Comprehensive, publicly available information on data center water sources is not available," and CRS has not found sources identifying any operating US commercial data centre that self-sources from surface water. It documents one municipality that has refused supply outright: Marana, Arizona, whose Ordinance No. 2024.029 amended the town code so that "The Marana water department will not provide potable water to a data center... for its cooling system, humidity control, and other similar operations."
 
 ## Key Data
 
@@ -37,8 +37,8 @@ The disclosure finding is the substantive one and it has a consequence for the w
 
 ## Relation to existing corpus
 
-No direct overlap with the water folder's estimate-focused excerpts (e.g. /Users/olivier/DEV/research-ai-energy/research/water/, files on Li et al.). Those quantify consumption; this documents the contractual and disclosure structure that makes local conflict possible and makes verification impossible. First US federal-government source in the community folder.
+The same CRS report is held in /Users/olivier/DEV/research-ai-energy/research/water/034-crs-2026-data-centers-water-faq.md, which records a different finding: the IEA's 40/60 direct/indirect water split and the absence of any systematic federal assessment. This file covers municipal supply, contract disclosure and local refusal. The two are not duplicates. The water folder's estimate-focused excerpts quantify consumption; this documents the contractual and disclosure structure that makes local conflict possible and verification of cost-shifting impossible.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "2026 municipality water utility restricted denied data center water supply agreement renegotiated drought moratorium" -> congress.gov CRS R49057 (fetched via congress.gov external products PDF mirror)

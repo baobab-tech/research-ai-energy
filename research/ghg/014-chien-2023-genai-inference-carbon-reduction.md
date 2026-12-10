@@ -34,12 +34,12 @@ A workload model built from public ChatGPT usage figures, apportioned across eig
 
 ## Limitations and conflicts
 
-University of Chicago and Argonne National Laboratory; Electricity Maps provided data and is acknowledged. No commercial funding or conflict is declared. Every figure is modelled, none measured on a production service. Per-request compute is analytic and rests on an assumed five inferences per output word and 50% GPU efficiency; the true serving stack uses batching, KV caching and quantization that the model does not represent. Average carbon intensity attributes grid-average emissions to a marginal load, which overstates the benefit of shifting where the marginal generator is not the average one. Cooling, networking and non-GPU server power are outside the boundary, as is water. The 2035 scenario assumes 55x workload growth and 3x grid decarbonisation, both stipulated. Data-residency, latency-tier and regulatory limits on cross-border routing are not modelled beyond the capacity constraint. Seven pages, workshop-reviewed.
+University of Chicago and Argonne National Laboratory. Supported in part by NSF grants CMMI-1832230, OAC-2019506 and CNS-1901466 and by the VMware University Research Fund; Electricity Maps provided grid data and is acknowledged. No conflict is declared. Every figure is modelled, none measured on a production service. Per-request compute is analytic and rests on an assumed five inferences per output word and 50% GPU efficiency; the true serving stack uses batching, KV caching and quantization that the model does not represent. Average carbon intensity attributes grid-average emissions to a marginal load, which overstates the benefit of shifting where the marginal generator is not the average one. Cooling, networking and non-GPU server power are outside the boundary, as is water. The 2035 scenario assumes 55x workload growth and 3x grid decarbonisation, both stipulated. Data-residency, latency-tier and regulatory limits on cross-border routing are not modelled beyond the capacity constraint. Seven pages, workshop-reviewed.
 
 ## Relation to existing corpus
 
 The 25x inference-to-training ratio supports the direction of the service-phase argument in ghg/001, which reaches a comparable conclusion by a different route. The exploited spread in regional grid intensity matches the 0.071 to 0.992 tCO2/MWh range used in the Chinese siting model in datacenters/009.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: OpenAlex DOI lookup, then the HotCarbon 2023 proceedings PDF at hotcarbon.org

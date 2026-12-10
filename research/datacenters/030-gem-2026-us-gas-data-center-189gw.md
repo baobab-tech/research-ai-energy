@@ -4,7 +4,7 @@
 **Source:** Global Energy Monitor, Global Oil and Gas Plant Tracker analysis, 2026
 **Type:** dataset analysis (nonprofit tracker)
 **URL:** https://globalenergymonitor.org/research/us-gas-power-proposals-tied-data-centers-nearly-double-six-months
-**Published:** 2026-11
+**Published:** 2026-08 (page metadata 2026-08-22; first Wayback capture 2026-08-25)
 
 ## Finding
 
@@ -32,7 +32,7 @@ Project-level tracker counts of plants by status, assembled from public announce
 
 ## Limitations and conflicts
 
-- Funding is not stated on the page retrieved. GEM is a nonprofit tracker and the tracker's classification of a plant as "tied to data centers" is GEM's judgement of its main load.
+- Funding is not stated on the page retrieved. GEM is a nonprofit; one GEM staff member is listed among reviewers of the Earthjustice report in `032-earthjustice-bdcp-2026-ai-gas-rush-byop-177gw.md`. GEM is a nonprofit tracker and the tracker's classification of a plant as "tied to data centers" is GEM's judgement of its main load.
 - The 189 GW is a stock across three phases, mostly not under construction. Only 16.9 GW is under construction.
 - GEM warns that the pipeline "remains uncertain" because of turbine supply, financing, local moratoriums and opposition. Early-stage projects dominate.
 - The retrieved text gives the six-month comparison as "nearly double" without the January figure for data-centre-tied capacity.
@@ -41,8 +41,10 @@ Project-level tracker counts of plants by status, assembled from public announce
 
 ## Relation to existing corpus
 
-Adds the national tracker count to the site-level cases in `research/datacenters/025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md`, `026-gauld-2026-satellite-nox-colossus-2-southaven.md`, `027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`, `028-bloomberg-2026-oracle-trucked-gas-project-jupiter.md` and `029-uce-2026-stratos-onsite-gas-emissions-water-estimate.md`. Those are individual campuses; this is the aggregate pipeline. The behind-the-meter assumption in `research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md` (640 gCO2e/kWh) comes from the companion accounting document, which blends it across about 75 GW of binding behind-the-meter generation orders for US AI data centres as of Q3 2026 and cites Holbrook et al. 2026 for that mix. The Holbrook source was not retrieved here.
+Adds the national tracker count to the site-level cases in `research/datacenters/025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md`, `026-gauld-2026-satellite-nox-colossus-2-southaven.md`, `027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`, `028-bloomberg-2026-oracle-trucked-gas-project-jupiter.md` and `029-uce-2026-stratos-onsite-gas-emissions-water-estimate.md`. Those are individual campuses; this is the aggregate pipeline. The behind-the-meter assumption in `research/ghg/033-jegham-2026-cleer-per-session-energy-closed-models.md` (640 gCO2e/kWh) comes from the companion accounting document, which blends it across about 75 GW of binding behind-the-meter generation orders for US AI data centres as of Q3 2026 and cites Holbrook et al. 2026 for that mix; that source is `033-holbrook-2026-semianalysis-btm-75gw-orders.md`.
+
+Later counts on different definitions: Earthjustice and the Better Data Center Project count 177 GW of gas contracted to specific data-centre projects through August 2026 (`032-earthjustice-bdcp-2026-ai-gas-rush-byop-177gw.md`); SemiAnalysis counts 75 GW of firm equipment orders (033); the IEA, drawing on GEM and S&P Global, gives about 180 GW planned in the United States as of August 2026 (`031-iea-2026-weo-data-centre-electricity-capacity.md`). No GEM update after this August release was found.
 
 ---
-Retrieved: 2026-11-09
-Search: fetched the GEM page via Jina Reader (page timestamp 2026-11-09); located from a Bloomberg explainer (2026-11-08) that cites an earlier version
+Retrieved: 2026-12-10
+Search: GEM page re-fetched via Jina Reader (published-time metadata 2026-08-22); Wayback CDX for first capture; Serper "Global Energy Monitor gas data centers GW tracker update November 2026 OR December 2026" found no later release

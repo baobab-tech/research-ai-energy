@@ -58,5 +58,5 @@ Brackets from the modelling side what `012-lei-2025-us-small-midsize-dc-cbecs.md
 The 1.16–1.43 spread is a floor, not a ceiling, on how much of a reported PUE is attributable to siting rather than operation, because it holds IT load, equipment and management constant by construction. `023-verrus-2026-pue-critique-pux.md` makes the complementary point that PUE does not capture waste inside the IT envelope at all.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.3390/buildings14010299; open-access PDF via mdpi-res.com

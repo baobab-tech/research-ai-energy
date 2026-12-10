@@ -1957,3 +1957,343 @@ User pasted Bloomberg Green, "Which AI Chatbots Have the Highest Emissions?" (Ra
 - Vals: 66M × 10.5 Wh = 693 MWh; 46 mL × 66M = 3.0M L; energy per 1,000 tokens 26.5 / 4.1 / 1.5 Wh.
 - Kimi K3 : GLM-5.2 ratio 3.36x (Vals, 169.5 / 50.4) against 3.0x (CLEER chat typical, 2.25 / 0.75).
 
+
+---
+
+## 2026-12-10 — Full rescan
+
+Eight parallel agents, one per folder. Every held excerpt re-pulled against current text and checked
+for a newer version; search window 2026-09-01 onward; queue leads and README gaps chased.
+Manual-retrieval files, ghg/033 and ghg/034 skipped. Orchestrator deleted water/021 (duplicate of
+ghg/016, no water content).
+
+### ghg rescan log, 2026-12-10
+
+
+Audit (parent):
+- arXiv API id_list 2304.03271,2509.20241,2502.01671,2606.05420,2304.01433,2301.11047: version check; found 2606.05420 journal_ref Nat. Sustain. and 2509.20241 v2 / Joule.
+- Crossref: 11 held DOIs plus 10.1145/3724499, 10.1016/j.joule.2026.102430, 10.1038/s41893-026-01985-7. All titles and authors match.
+- Unpaywall: 9 held DOIs for OA copies.
+- Semantic Scholar: 10.1145/3604930.3605705 (no arXiv); arXiv:2502.01671 (no journal version).
+- Serper web "\"Reducing the Carbon Impact of Generative AI Inference\" Chien pdf" -> hotcarbon.org PDF.
+- Wayback availability: cacm.acm.org Berthelot (20250724) and Patterson CACM 2024 (20251007) captures.
+- GitHub API luiscruz/slr-green-ai data -> extraction CSV.
+- Jina: IEA energy-demand-from-ai page; IEA Key Questions executive summary; IEA Key Questions landing (Cloudflare 403); EIA TIE 67704 and press592; epoch.ai Grok 4 insight; epoch.ai/about, /funding, /faq (no funding text); epoch.ai/about/transparency; spectrum.ieee.org/state-of-ai-index-2026; PMC12827721.
+- Serper web "IEA \"Key Questions on Energy and AI\" data centres renewables nuclear share 2030 60%" -> full report PDF on iea.blob.core.windows.net.
+- Serper web "iea.blob.core.windows.net EnergyandAI.pdf" -> Energy and AI 2025 full PDF.
+- Serper web "AI Index 2026 Grok 4 72,816 OR 72,000 tons CO2 training emissions Perrault" -> AI Index 2026 PDF (IMT Lucca repository), HAI takeaways, Spectrum.
+- Serper web "site:epoch.ai funding \"Open Philanthropy\" OR \"Coefficient Giving\" Epoch AI is funded" -> epoch.ai/about/transparency.
+- nature.com s41893-026-01985-7 article page, SI (MOESM1) and Peer Review File (MOESM3).
+- EIA STEO archives sep26.pdf, nov26.pdf, dec26.pdf; steo_full.pdf (December 2026).
+- Google 2026 Environmental Report PDF searched for "0.24", "33x", "44x", "prompt", "Gemini".
+
+Fork A:
+- Serper web "Meta 2026 Environmental Data Index" -> 2026 Sustainability Report page and 2026-11-19 blog.
+- Serper web "Meta 2026 sustainability report emissions 2025 data centers" -> report PDF.
+- Serper web "Mistral AI lifecycle analysis Large 2 Carbone 4 ADEME" -> secondary only.
+- Serper web "mistral.ai our contribution to a global environmental standard for AI" -> Mistral page and Carbone 4 page.
+- Serper web "EPRI 3002028905 Powering Intelligence pdf" -> wpr.org PDF; EPRI 2026 edition.
+- Serper web "EPRI \"Powering Intelligence 2026\" pdf" -> EPRI product page 3002034696.
+- Crossref 10.1016/j.joule.2023.09.004 (de Vries 2023) confirmed; Unpaywall/Semantic Scholar: bronze OA, publisher and VU repository bot-blocked.
+- Serper web (past year) "Oracle 2026 sustainability report scope 2 emissions data centers" -> no Scope 1-3 disclosure.
+- Serper web (past year) "Equinix 2026 sustainability report scope 2 emissions" -> nothing after 2026-09-01.
+- Serper web (past year) "Digital Realty 2026 impact report emissions" -> May 2026 report, outside window.
+- Serper web (past year) "xAI emissions disclosure Colossus 2026 report" -> journalism, MIT satellite study; no xAI disclosure.
+- Serper web (past year) "OpenAI emissions disclosure 2026 scope 2" -> Watershed blog -> OpenAI page and PDF.
+- Serper web (past year) "Anthropic carbon emissions disclosure 2026" -> IPO-filing commentary only.
+
+Fork B:
+- Serper web "Sierra Club data centers emissions more than Mexico 2030 permits analysis" -> news only.
+- Serper web "Sierra Club \"Artificial Intelligence, Real Pollution\" report pdf" -> PDF and landing URLs, both blocked.
+- Serper web "RMI embodied carbon AI data centers cement steel emissions 2030"; "site:rmi.org data center embodied carbon concrete"; "RMI data center \"2 million metric tons of cement\""; "rmi.org data centers concrete cement demand 2030 analysis 2026"; "site:rmi.org data center cement" -> no RMI document; figure is an RMI associate quoted by Bloomberg (2026-01-26).
+- Serper web "Watershed AI emissions methodology PUE 1.45" -> LinkedIn/Scribd; white paper reached via CAIEC references.
+- Serper web "Holbrook 2026 behind-the-meter generation data centers 75 GW" -> Cleanview secondary; SemiAnalysis post (partly paywalled).
+- Serper web "NVIDIA product carbon footprint HGX H100 PCF pdf" -> nothing; "NVIDIA product carbon footprint Blackwell HGX B200 kgCO2e" -> B200 PCF and blog; "NVIDIA PCF summary GB300 OR GB200 OR \"Vera Rubin\" product carbon footprint 2026" -> none newer; "images.nvidia.com PCF-Summary.pdf" -> H100 and B200 only.
+- Serper web "TSMC 2025 sustainability report GHG emissions per 12-inch equivalent wafer mask layer"; "TSMC sustainability report 2025 pdf esg.tsmc.com" -> PDFs return 403.
+- Serper web "Samsung Electronics 2026 sustainability report semiconductor GHG emissions intensity per wafer" -> intensity per sales only.
+- Serper web "per-wafer carbon footprint advanced node 3nm kgCO2e per wafer imec 2026" -> imec article (042).
+- Serper web "marginal emissions of data center electricity demand induced generation study 2026" -> Guidi news, EPRI, CMU.
+- Serper web "energy per prompt disclosure 2026 OpenAI OR Anthropic OR Microsoft OR Meta \"Wh per\" median prompt measured production" -> Watershed blog, Hausfather blog.
+- Serper web "Altman average ChatGPT query 0.34 watt-hours \"The Gentle Singularity\"" -> blog; informal claim, not written.
+- Serper news "provider disclosed energy per query AI model 2026 methodology paper -Gemini" -> OpenAI page 2026-12-09.
+- Serper scholar "marginal emissions data center load growth capacity expansion model 2026 paper" -> escholarship (403), ACM.
+- arXiv API abs:"data center" AND abs:"marginal emissions" -> 2611.12056 (043), 2610.19374, 2601.17990, 2512.18819; ti:CO2ST AND au:Selvan -> 2025 calculator only.
+- OpenAlex from_publication_date:2026-09-01: "large language model inference energy carbon"; "AI carbon emissions data center" (-> 044); "embodied carbon GPU accelerator life cycle" (-> 045); "energy per token LLM measurement"; "agentic AI energy consumption".
+- Wayback check TSMC report: snapshots exist, download not completed. ACM via Jina (CO2ST paper): Cloudflare challenge.
+
+
+### water rescan log, 2026-12-10
+
+
+Audit forks:
+- arXiv API id_list 2304.03271, 2508.15734, 2307.05494, 2301.11047, 2607.02531, 2606.21760, 2610.04735, 2609.25437: no new versions.
+- Crossref: 10.1007/s00146-024-01922-2, 10.1145/3724499, 10.1145/3632775.3661938, 10.1002/widm.1507, 10.1016/j.enbuild.2025.115734, 10.3390/green1020008, 10.1021/acs.est.6c08088, Siddik ERL: all match.
+- Full text: KCL repository (Lehuede), crystal.uta.edu CACM author copy, OSTI 3398559 (Lei), mdpi-res (Sharma), ceres.org PDF, Microsoft Fact Sheet and report PDFs, Google 2026 report PDF, IEA Powering AI PDF, congress.gov R49057.1-.5, ITIF via Jina, PMC13648243 (Rosa), DRBC page, Texas Tribune, BEG PDFs, iopscience (Siddik 2021).
+- Jina on dl.acm.org and cacm.acm.org: Cloudflare. Jina with .env key: HTTP 401 (key invalid).
+- LBNL 2024 report: lbl.gov Cloudflare; OSTI API no record; Wayback and eScholarship refused by permission classifier. Serper `"2024 United States Data Center Energy Usage Report" escholarship OR osti.gov pdf` found the eScholarship copy.
+- Semantic Scholar arXiv:2607.02531: HTTP 429.
+- Serper `NREL renamed "National Laboratory of the Rockies"`: DOE release confirms.
+- Serper `site:texasattorneygeneral.gov data center water survey letters 156`; `Governor Abbott directs Texas Water Development Board data center water use survey enforce September 2026`; `gov.texas.gov Governor Abbott directs TCEQ halt permits data center projects ERCOT audit`: releases found and read.
+- OSTI API: "Managing Water Resources Around Data Centers [Slides]", OSTI 17273330, 2026-10-06 (not read).
+
+Leads and new search (this agent):
+- Serper web `Sam Altman "the gentle singularity" water "fifteenth of a teaspoon"` -> blog.samaltman.com (fetched) -> 047.
+- Serper web `Thames Water data centre water Global Action Plan report AI water litres` -> GAP "Not a drop to drink" PDF (fetched).
+- Thames Water WRMP24 overview PDF (GAP's cited source for 30 and 270 Ml/d): fetched; no data-centre content.
+- Serper web `Thames Water data centres "high growth" scenario water demand Ml/d WRMP`; `"Thames Water" data centres "3%" additional demand "high growth" scenario evidence committee`; `site:thameswater.co.uk data centres water demand`: no Thames primary for 30 / 270 Ml/d.
+- Serper web `Thames Water data centre "19 million litres" OR "19 Ml/d" business plan` -> Foxglove submission (parliament.uk, blocked).
+- Serper web `thameswater.co.uk data centres non-household demand forecast "data centre" Ml/d appendix` -> WRc Water Efficient Data Centres (fetched) -> 048; Commons Library CBP-10315 (Nov 2026; researchbriefings returned HTML, not read).
+- Thames PR24 business plan: live URL 404; Wayback 20250114223212 fetched; "four and 19 million litres of water per day" on p. 46, no method.
+- arXiv API id_list 2603.02705 (v2, 2026-03-18); PDF fetched -> 049; checked against 033.
+- Serper web `AWWA "Cooling the Cloud" data centers water`: 2025 white paper (form-gated page; direct PDF via mostpolicyinitiative link fetched). Compilation of LBNL and other secondary figures; contains no "2%" share of US water; no excerpt. Second report (Oct 2026, with Carollo) form-gated.
+- Serper web `University of Michigan data centers "14 billion gallons" off-site water electricity` -> Bloomberg 2026-10-12 (syndicated); figure = Alston 2026 (water/038) Scenario 2 indirect 53.41 million m3. arXiv 2609.25437 still v1.
+- Serper web `Meta 2026 sustainability report water withdrawal consumption 2025 data centers megaliters` -> Meta 2026 Sustainability Report PDF (fetched) and Meta 2025 Environmental Data Index (fetched) -> 050.
+- Serper web `sustainability.atmeta.com 2026 report water`: nothing further.
+- Serper web `Amazon AWS data centers water withdrawal 2025 "billion gallons" first time disclosed sustainability report`: 2.5 billion gal (9.4 billion L) in 2025; already held in washing/023.
+- Crossref query.bibliographic Siddik WRR -> 10.1029/2024WR038350 (Siddik, Shehabi, Rao, Marston, WRR Dec 2024, Water IMPACT tool). Unpaywall gold; Wiley PDF and eScholarship 403; Jina Cloudflare; Exa refused by permission classifier. Not written.
+- CLEER: GitHub data/v1/models.json (dataUpdated 2026-09-29) has no water field; dashboard via Jina still reads "Water soon".
+- Manual list: Albatayneh 10.1016/j.resconrec.2026.109144 (Crossref match; Unpaywall hybrid at ScienceDirect, 403); Wang 10.1016/j.jclepro.2026.149559 (closed); Kordani 10.1007/s43621-026-04733-1 (gold; link.springer.com bot check; Jina refused by permission classifier); Brahmbhatt SSRN 6722099 (403 "Content Blocked"). None written.
+- OpenAlex `search=data center water`, `data centre water consumption`, `AI water footprint`, filter from_publication_date:2026-09-01 (25 each) -> arXiv 2612.11647 (-> 051), ERC 10.1088/2515-7620/aebc1a (-> 052), UIC Illinois report (policy framework, secondary; not written), ESS Open Archive "Climatology of a Data Center" (403), JCP China spatiotemporal (closed), AWWA Journal (closed), Water Policy IWA review (not read), Zenodo self-posts (not used).
+- Serper web `independent verification Google Gemini 0.26 mL water per prompt audit`: nothing primary.
+- Serper web `independent assessment "water positive" pledges tech companies replenishment basin analysis report 2026`: nothing primary.
+- Serper web `measured water consumption immersion cooling OR direct-to-chip data center field measurement WUE 2026 study`: nothing primary; lead Cooper 2026 preprints.org 202607.1593 (WUE survey of 83 entries).
+- OpenAI white paper (cdn.openai.com/pdf/inference-energy-and-water-use.pdf), found via research/ghg/036: fetched -> 053.
+
+
+### datacenters rescan log, 2026-12-10
+
+
+Serper unless stated. "→" gives the outcome.
+
+1. [web] `IEA Energy and AI 2026 update data centre electricity` → Key Questions on Energy and AI (Apr 2026, already ghg/024); no new Energy and AI edition.
+2. [web, past month] `IEA Energy and AI Observatory data centre electricity 2025 estimate` → news of IEA Dec 10 convening; WEO 2026 coverage. No Observatory data release found.
+3. [news, past month] `IEA data centre electricity demand report` → WEO 2026 press coverage (+70% DC emissions by 2030) → led to 031.
+4. [web] `site:iea.org world energy outlook 2026 data centres electricity 2030` → WEO 2026 PDF → 031.
+5. [web] `site:iea.org news world energy outlook 2026 press release November 2026` → WEO 2026 pages, PDF URL.
+6. [web] `Holbrook 2026 behind-the-meter generation data centers 75 GW` → nothing primary.
+7. [web] `SemiAnalysis behind-the-meter gas turbines data center onsite power 75 GW Holbrook` → SemiAnalysis newsletter 2026-09-10 → 033.
+8. [web] `CLEER CAIEC accounting document behind-the-meter 640 gCO2e/kWh` → nothing; reference list read directly from reports.sustainableaigroup.com/ai-emissions (gave Holbrook and Bangsund et al.) → 032, 033.
+9. [web] `"The AI Gas Rush" Risks and Implications of Bring Your Own Power full report pdf` → Earthjustice/BDCP pages; full PDF via betterdatacenterproject.com/resources/BYOP-report → 032.
+10. [web] `Hugging Face "AI and the Environment" primer cooling "40%" data center energy Luccioni` → no results.
+11. [web] `"AI and the Environment" Hugging Face primer cooling 40% energy` → primer PDF on sashaluccioni.com → 035 (blog version also read).
+12. [web] `Delta Electronics power supply efficiency 0.5% 5 TWh 2 million tons CO2 data center` → Delta press releases without the claim.
+13. [web] `Delta "0.5%" power supply efficiency data centers TWh CO2 "every 0.5"` → nothing relevant.
+14. [web] `Delta Electronics "5 billion kWh" OR "5 TWh" power efficiency data center 0.5 percentage point` → Delta Americas article 2026-08-21 → 036.
+15. [web] `ERCOT large load interconnection status update November 2026 approved to energize MW` → older LLI status files; Batch Zero coverage.
+16. [web] `ERCOT batch zero results large load 2026 GW allocated` → Galaxy press release, trade press; ERCOT TAC/board pages.
+17. [web] `Dominion Energy data center contracted capacity GW connected 2026 third quarter` → Dominion Q3 2026 results (54.9 GW in contracting stages, per secondary pages); primary deck not retrieved. Open lead.
+18. [web] `"LLI Queue Status Update" 2026 ercot.com files` → March 2026 TAC report (format; year label in text reads "March 2025").
+19. [web] `ercot.com large load interconnection queue status "Approved to Energize" 2026 operational MW` → ERCOT Monthly Operational Overviews → 034.
+20. [web] `ERCOT "Loads Approved to Energize" "Observed Energized" 2026 large load status update` → same; June 2026 overview.
+21. [web] `ercot.com files docs 2026 "Large Load Interconnection Status Update" September OR October OR November` → no later standalone status update; data now in monthly overviews.
+22. Direct: ERCOT TAC 2026-10-28 and 2026-11-18, LLWG 2026-11-19, ROS 2026-11-05 and 2026-12-03 meeting pages, and System Planning monthly report (Oct 2026) → no energised-load figures there.
+23. [web] `site:ercot.com batch zero results September 2026 large load allocation MW` → ERCOT Board Item 14 Batch Zero Update (Sept 2026) → 034.
+24. [news, past year] `ERCOT Batch Zero results gigawatts allocated` → Galaxy, Texas Tribune (Abbott directive; audit of up to 300 projects).
+25. [news, past week] `ERCOT Batch Zero eligibility verification report December 2026` → RTO Insider "ERCOT Ready to Energize Batch Zero Loads" (Dec 8), Legal500 ("only half the freeze lifted"); primary not found.
+26. [news, past month] `ERCOT data center audit results community impact review report` → previews of Dec 10 filing; report itself not yet retrieved.
+27. [web] `site:ercot.com December 2026 batch zero energization pause lifted market notice` → August market notices only; no December notice found.
+28. [web] `Global Energy Monitor gas data centers GW tracker update November 2026 OR December 2026` → only the August 2026 release (030); no newer GEM data-centre count.
+29. [news, past month] `Global Energy Monitor data center gas capacity` → MIT Tech Review, CNN, BNEF (Nov 2026) secondary pieces; no new GEM figure.
+30. [web] `EIA data center electricity consumption estimate 2026 commercial buildings Today in Energy data centers` → EIA proposed DCECS survey (Dec), EIA pilot survey (Mar 2026), Today in Energy May 2026 (pre-window) → 037.
+31. [web] `Lawrence Berkeley National Laboratory data center 2026 report October OR November large load` → no LBNL update after June 2026 report; LBNL large-load literature review slides (OSTI 3018281) not pursued.
+32. [web] `federalregister.gov Energy Information Administration proposed data center energy consumption survey 2026 comment` → FR Doc 2026-24077 → 037.
+33. [web] `Google 2026 environmental report carbon-free energy percentage hourly CFE 2025 data centers 66%` → Google 2026 report PDF: ~65% CFE in 2025, 66% in 2024, ≥80% in 9 of 22 grid regions. Already held in ghg/028; no new file.
+34. [web] `Microsoft 2026 environmental sustainability report 24/7 carbon free energy hourly matching percentage` → no Microsoft hourly CFE % found.
+35. [web] `hyperscaler signed curtailable interruptible tariff data center mandatory curtailment agreement 2026 Google Microsoft Meta Amazon` → White House ratepayer pledge (Mar 2026) coverage; Duke settlement lead.
+36. [web] `Duke Energy data center settlement October 2026 Google Microsoft Amazon curtailment North Carolina Utilities Commission` → settlement filing PDF → 039.
+37. [web] `data center tariff interruptible curtailment hours per year signed Google OR Microsoft OR Meta OR Amazon utility commission approved 2026 demand response agreement` → PUCO curtailment proceeding (Dec 2026), EEI list; not pursued.
+38. [web] `NCUC order approving Duke Energy Carolinas large load tariff E-7 Sub 1329 November 2026` → NCUC order 2026-11-16 → 039.
+39. [news, past month] `Palisades nuclear restart grid synchronized` → fuel loaded, Mode 5 (Dec 2026) → 020 status line.
+40. [news, past month] `Crane Clean Energy Center restart 2027 NRC approval` → nothing new.
+41. [web] `Virginia DEQ Stationary Source Assessment Response to Health Impact Claims Vantage Data Centers VA2` → PEC report and press; DEQ document not located. Open lead.
+42. EDGAR full-text search `"useful lives of our servers"` (10-K/10-Q, 2026) and EDGAR submissions API for AMZN, GOOGL, META, MSFT, ORCL → 038.
+
+
+### community rescan log, 2026-12-10
+
+
+| Query | Engine | Result |
+|---|---|---|
+| arXiv id_list 2606.19777, 2412.06288 | arXiv API | v1 and v4 still current; no journal version |
+| "Pennsylvania PUC large load model tariff reconsideration Energy Association petition M-2025-3054271 order" | Serper | energychoicematters docket page → PA PUC docket → withdrawal and 16 Jul order |
+| "Pennsylvania PUC large load tariff reconsideration EAP petition" | Serper news | nothing |
+| "DELTa large-load tariffs database Q3 2026 update SEPA NCCETC"; "site:dsireinsight.com large-load tariffs 2026" | Serper | Q3 update announced (gated); DSIRE Q3-26 PowerDecarb exec summary (NY moratorium, TX audit leads) |
+| "datacenterwatch.org Q2 2026 report blocked delayed"; "Data Center Watch Q3 2026 report ..." | Serper | Q2 2026 page; no Q3 report found |
+| "xAI NAACP preliminary injunction Southaven turbines ruling judge" | Serper news | 30 Oct 2026 dismissal denial; DOJ intervention |
+| "NAACP v. xAI MZX Tech preliminary injunction ruling Southaven 2026" | Serper | Mitchell Williams summary (27-turbine figures); no PI ruling |
+| "Health-Informed Computing ..." / "The Unpaid Toll ..." | Crossref | no CACM DOI yet |
+| "Piedmont Environmental Council EmPower Analytics COBRA Vantage VA2 Sterling health" | Serper | PEC report PDF → 030 |
+| "EmPower Analytics xAI turbines health damages study SELC" | Serper | SELC release; Memphis council slides |
+| "EmPower Analytics Group MZX Tech health impact report pdf Southaven 41 turbines" | Serper | study PDF on EmPower site → 031 |
+| "EPA 2026 rule temporary turbines Federal Register monitoring stationary combustion turbines data centers" | Serper | FR 2026-00677; Trinity on nonroad proposal → 032 |
+| federalregister.gov API 2026-00677, 2026-19071 | FR API | turbine NSPS (used); 2026-19071 is the Carbon Pollution Standards repeal (not used) |
+| reginfo.gov rrid=1540963 | direct | RIN 2060-AX08 received 15 Oct 2026 |
+| "EDF analysis presidential exemption air pollution requests data centers 2026"; "grist February 2026 presidential exemption air pollution EDF analysis"; "EDF analysis Clean Air Act presidential exemptions section 112(i)(4) ..." | Serper | EDF analysis (Google Sheet, 500+ requests, ~1/3 granted) has no data-centre content; Grist 24 Feb 2026 FOIA letters (Novva, Thunderhead 23 GW) are journalism. Not written (rule 6). |
+| "Sierra Club analysis data center gas permits emissions tons NOx report 2026"; "\"Artificial Intelligence, Real Pollution\" Sierra Club report pdf" | Serper | report PDF located (sierraclub.org 2026-11); download blocked (302, then permission denied). Not written. |
+| "TCEQ permit Pecos County data center turbines January 2026 Amazon Pacifico" | Serper | Oil & Gas Watch alert → TCEQ permit docs → 033 |
+| "Ohio EPA air permit Bloom Energy fuel cells Hilliard data center"; "Ohio EPA permit to install AEP Ohio fuel cells Cosgray Hilliard P0 permit number Bloom" | Serper | city statement, Ramboll, Pinyon → 034; Ohio EPA PTIO not found |
+| "Oregon PUC Order 26-154 UM 2377" | Serper | order retrieved (apps.puc.state.or.us); already in policy/026 |
+| OpenAlex "data center siting census tract race income environmental justice" from 2025-01-01 | OpenAlex | no peer-reviewed tract-level study; Loubert 2026 (North American Business Press) PDF unparseable |
+| "data centers siting census tract demographics race income environmental justice 2026" | Serper scholar | Research Square rs-10695173 → 035; MIT thesis; SSRN 7188058 (not checked) |
+| "data center water service agreement city council approved rate per 1,000 gallons 2026 ..."; "data center water rates cost shifting residential customers study 2026 ..." | Serper | Harlingen, Temple TX agreements (news); UC "Small bottle, big pipe" (arXiv 2603.02705; water-folder lead); Warren Senate report Oct 2026. Not written. |
+| "Governor Hochul executive order data center moratorium 2026 ..."; "Governor Abbott directs PUCT ERCOT audit data centers ..." | Serper | NY EO 62 (14 Jul 2026) PDF behind Cloudflare; TX directive found via press only. Not written. |
+
+
+### policy rescan log, 2026-12-10
+
+
+- Crossref DOI 10.5089/9798400268588.001: Comunale & Manera, IMF WP 2024, match. imf.org PDF: 403.
+- Crossref DOI 10.1038/s41558-024-02236-3: Jiang, Kim, Lu, Nat. Clim. Change 2025, match; nature.com PDF 200.
+- EUR-Lex (AI Act, 2026/1744, DR 2024/1364): 202 empty bot challenge; energy.ec.europa.eu COM 500 page: same.
+- Federal Register API, SEC documents with term "climate", published ≥2026-06-04: 3 results, none a final climate rescission.
+- Serper "PUCT 25.194 large load interconnection rule adopted SB 6 project 58481": found the 18 Sept 2026 adoption (Interchange item 219; adoption order on ftp.puc.texas.gov).
+- Serper "CARB SB 253 scope 1 scope 2 reports filed August 10 2026": deadline deferred to 10 Nov 2026; CARB guidance 1 Sept 2026.
+- Serper "Ninth Circuit decision SB 261 SB 253 Chamber of Commerce v. Sanchez November 2026 opinion": opinion No. 25-5327, 9 Nov 2026.
+- Serper news "CARB SB 253 reports received November 10 2026 companies submitted": no CARB count of filings (negative).
+- Serper "Virginia 2026 Acts of Assembly chapter HB 1393 data center approved by governor"; "lis.virginia.gov 2026 HB 496 data center water chapter approved by Governor"; "Virginia SB 553 2026 water consumption estimate data center chapter acts of assembly". LIS is a JS app; LegiScan and VPAP 403; legacylis returns "document does not exist". Chapters read from law.lis.virginia.gov Code history lines.
+- Serper "State Corporation Commission report data center electric load water usage generators October 2026 Item 477": found RD637.
+- Serper "Oregon PUC UM 2377 rehearing Order 26-154 PGE Schedule 96 2026": found Order 26-309 and the AWEC appeal.
+- Serper "Oregon Public Utility Commission order 2026 PacifiCorp large load data center schedule POWER Act UM": found PacifiCorp approval and the POWER Act biennial report.
+- Serper "Oregon PUC order November 2026 PacifiCorp Schedule large load data center 20 MW stipulation Green Energy Institute UE": found Order 26-443.
+- Serper "Aarhus Convention Compliance Committee data centres Lighthouse Reports communication admissibility European Union ACCC/C/2026": communication posted by UNECE (2026-11); admissibility outcome not found; unece.org 403.
+- Serper "Commission delegated regulation data centre rating scheme 2026 energy efficiency directive Article 12 adopted Official Journal": found Council ST 13444/26 (C(2026) 3472). No OJ publication found.
+- Serper "European Commission data centre energy package 2026 minimum performance standards consultation data centres": found Council ST 13443/26 (COM(2026) 500) and the MPS consultation of 21 Sept 2026 (consultation not retrieved).
+- Serper "second reporting period European database data centres 2025 data assessment Commission report 2026": no assessment published. Commission page says the 2025-period report is "under preparation"; COM 500 notes ≥30% more facilities in preliminary data (negative for a published second-round assessment).
+- Serper "PJM compliance filing EL26-67 large load show cause August 2026"; "MISO compliance filing FERC show cause order large load EL26-70 August 17 2026"; news "FERC large load co-location final rule order RTO compliance filings November 2026": found PJM-hosted FERC orders of 18 June and 14 Aug 2026, PJM notice of 18 Nov, and the MISO fact sheet. No FERC order on the November filings found.
+- Serper "Warren Senate report October 2026 data centers electricity bills report": found the report PDF on warren.senate.gov (403).
+- Serper "CEEW Systemiq 2026 report India data centres energy water"; "ceew.in data centres India report 2026 Systemiq electricity water AI"; "site:ceew.in data centre": found the CEEW-Systemiq Feb 2026 paper PDF (403). Also a TERI-Grundfos white paper (Dec 2026), not fetched.
+- Serper "Environmental Law Institute data center law analysis 2026 report": ELR articles. Curtin (2026, Yale student essay, ELR vol. 56) was retrieved and not written up: secondary synthesis, no primary data or legal analysis of a specific instrument. "A Call for a National Data Center Moratorium" (ELR) and the ELI water fact sheet (Jan 2026) not fetched.
+- Serper "Amsterdam datacenterstrategie 2026 bestemmingsplan datacenters omgevingsplan regels gemeenteblad": found Gemeenteblad 2026, 433374.
+- Serper "IMDA Green Data Centre Roadmap Singapore DC-CFA2 call for application 2026 PUE requirement": found IMDA DC-CFA2 pages.
+- Serper "Chile Plan Nacional de Data Centers 2024 2030 decreto ministerio ciencia data centers agua": found the SEA criterion (Jan 2026) and the PDATA plan PDFs (plan not fetched). Also a Nov 2026 government data-centre "mesa" (press only).
+- Serper news "governor signs data center bill October 2026"; news "governor signs data center law November 2026 ratepayer water disclosure"; "New Jersey data center law signed 2026 large load tariff BPU energy water reporting". No state enactment after 1 Sept 2026 other than California (held). New Jersey P.L. 2026 c.32 (large-load tariff, signed 7 July 2026) confirmed by NJ DCA LFN 2026-13. NJ S3379, P.L. 2026 c.75 (semiannual energy and water reporting to BPU, signed August 2026 per law-firm alerts) is not confirmed: pub.njleg.gov and njleg.state.nj.us failed to connect.
+- Utah HB 76 (le.utah.gov), Florida SB 484 (flsenate.gov), Oklahoma SB 259 (oklegislature.gov): Florida enacted ch. 2026-65; Oklahoma approved 20 May 2026; Utah status not rendered.
+- Mayer Brown and Holland & Knight California alerts: 403 on re-fetch.
+
+
+### washing rescan log, 2026-12-10
+
+
+| Engine | Query | Result |
+|---|---|---|
+| Serper web | Meta 2026 sustainability report environmental data index 2025 | Meta 2026 Sustainability Report (FY2025), published 19 Nov 2026 → 020, 028 |
+| Serper web | sustainability.atmeta.com 2026 Environmental Data Index pdf | No separate 2026 Data Index; data tables are inside the report |
+| Serper web | Morningstar Sustainalytics report AI data center environmental disclosure technology companies 2026 | Nothing specific |
+| Serper web | Morningstar AI energy water disclosure hyperscalers report | Morningstar 14 Oct 2026 "ESG Risks Clouding the Magnificent Seven's AI Boom" → 033; Sustainalytics Apr 2026 blog "Data Centers and Water Scarcity" (not fetched) |
+| Serper web | Sustainalytics Magnificent Seven ESG risk report 2026 Low Carbon Transition Rating implied temperature Nvidia 2.5 | No underlying full report located |
+| Serper web | Watershed AI emissions accounting framework methodology PUE 1.45 | Watershed blog (22 Jul 2026) and white paper → 031 |
+| Serper web | letter GHG Protocol scope 2 hourly matching 66 signatories Amazon Apple 2026 | greenpowerhub (23 Apr 2026, 66 signatories), nossadata, 9to5mac, carboncredits; AECJ (Amazon employees) open letter to GHGP CEO 4 Dec 2026 (not fetched) |
+| Serper web | GHG Protocol scope 2 revision second public consultation 2026 hourly matching decision | GHGP status blog (16 Oct 2026) and consultation executive summary (29 Jul 2026) → 029 |
+| Serper web | "Scope 2" letter "Independent Standards Board" signatories Amazon Apple General Motors Patagonia hourly matching optional pdf | SR Inc signatory post (22 Apr 2026, 65 signatories) → 024; EnergyTag hourly feasibility memo (26 Nov 2026) |
+| Serper web | ASA ruling 2026 data centre AI advert environmental claim | No ruling against a technology company over AI/DC claims |
+| Serper web | greenwashing complaint data center carbon neutral claim 2026 Microsoft OR Google OR Amazon OR Meta regulator | 16-state AG letter (Sep 2025) → 032; Verfassungsblog "Contesting Big Tech's AI Greenwashing" (Jun 2026, commentary, not fetched) |
+| Serper web | FTC OR ACCC OR CMA greenwashing cloud provider carbon neutral claim 2026 | No action against a named technology company; Carbon Market Watch Aug 2026 enforcement review (not fetched) |
+| Serper web | Autorité OR Bundeskartellamt OR court greenwashing "carbon neutral" cloud data center 2026 ruling | Apple Watch carbon-neutral cases (German court Aug 2025; US dismissal Mar 2026), product claims, not AI/DC; EU ECGT generic-claim rules apply from 27 Sep 2026 |
+| Serper web | Green Claims Directive withdrawn 2026 status | Commission announced intent to withdraw (Jun 2025); status reported as on hold |
+| Serper web | lawsuit hyperscaler renewable energy claim misleading 2026 data center | NJ class action vs Microsoft/Nebius/DataOne (Dec 2026) over noise and generator emissions, not claims; NAACP weighing suits; nothing on environmental claims |
+| Serper web | Knudsen attorneys general renewable energy certificates tech companies response 2026 investigation | No follow-up, response or outcome found |
+| Serper web | Microsoft carbon removal portfolio quality assessment BeZero OR Calyx OR Sylvera OR CarbonPlan 2026 | BeZero (18 Aug 2026): 14 ex ante ratings of Microsoft-portfolio projects, commissioned by Microsoft, ratings behind platform login; Sylvera blog on Microsoft CDR pause (Apr 2026) |
+| Serper web | CarbonPlan Microsoft carbon removal analysis 2026 | Microsoft "CDR Lessons Learned 2026" PDF; Stand.earth critique (Jul 2026); no CarbonPlan 2026 analysis |
+| Serper web | Microsoft carbon removal contracts 2026 BECCS durability rating independent | Deal announcements only |
+| Serper web | hyperscaler carbon removal credits rating analysis report 2026 Microsoft Google Meta Amazon | Microsoft pause (Apr 2026), Bloomberg-reported 80% reduction (Aug 2026); no independent quality assessment |
+| Serper web | Microsoft 2026 Environmental Sustainability Report pdf carbon removal million metric tons contracted FY25 | Main report PDF not located |
+| OpenAlex (from 2026-08-01) | scope 2 market-based location-based data center | arXiv 2610.22022 → 030; SSRN "Cloud Capital's Hidden Thirst: Scope 2 Water" (Sep 2026, water lead) |
+| OpenAlex (from 2026-08-01) | greenwashing artificial intelligence sustainability claims | Generic AI-and-greenwashing econometrics (J. Cleaner Prod. Dec 2026 etc.); none on AI/DC environmental claims |
+| OpenAlex (from 2026-08-01) | renewable energy certificates hourly matching data centers | Energy (Oct 2026) hourly-matching procurement planning paper (not fetched); 2610.22022 again |
+| OpenAlex (from 2026-08-01) | water positive pledge corporate replenishment | Nothing on corporate water-positive accounting; "From Cloud to Fog" (STS, Sep 2026, narrative lead); "Extraterritorial Environmental Accountability of AI Data Centers" (Env. Management, Sep 2026, policy lead) |
+| arXiv API | hourly matching / market-based emissions / greenwashing AND AI, sorted by date | Empty response |
+| Wayback CDX | held corporate PDFs (Microsoft fact sheet, Google report, Amazon report and carbon methodology, Meta 2025 Data Index) | Captures exist; byte digests differ across CDN copies; text figures checked against current copies instead |
+| Wayback CDX + archived copies | sustainability.atmeta.com/climate/ ; /climate-and-energy/ | 2030 net-zero sentence present 31 Oct 2026, absent from current page → 028 |
+| Wayback CDX + archived copies | sustainability.aboutamazon.com/natural-resources/water | "24B+" (9 Oct 2026) → "40B+" (21 Oct 2026 on) → 023 |
+
+
+### narrative rescan log, 2026-12-10
+
+
+### Narrative rescan, 2026-12-10
+
+Audit re-pulls (full text): Cambridge repository (002), Oxford ORA (005), nature.com (007, Stern), AMULET (010), Frontiers (018), MDPI (020), IEA blob PDF (021), sustainability.google PDF (022, 024), Microsoft CDN fact sheet and report (022), DeepMind blog via Jina (024), NeurIPS proceedings (Lazic 2018, 024 check), arXiv PDFs (025-029; 028 v2 found via arXiv API).
+
+Failed routes:
+- 011, DOI 10.1016/j.esr.2024.101600: Unpaywall, OpenAlex and S2 give only the ScienceDirect URL. Jina on ScienceDirect: CAPTCHA. Exa: metadata and references only. Elsevier API: 400 without key. Serper "\"Integrating artificial intelligence in energy transition: A comprehensive review\" pdf" found only ResearchGate (not used).
+- 023, DOI 10.1016/j.jclepro.2026.147672: ScienceDirect and research.ed.ac.uk both serve Cloudflare challenges.
+- Crossref: confirmed all 9 held DOIs. Han 2025 author list differs from the excerpt (Dong is a first name).
+
+Searches for the new-work window (2026-09-01 onward):
+- arXiv API, submissions since 2026-09-01:
+  - `all:"avoided emissions"`: 2 hits; 2609.18029 (held, 029) and an unrelated Vietnam transport paper.
+  - `abs:"enabled emissions"`: 2 hits, both physics; nothing relevant.
+  - `abs:"artificial intelligence" AND abs:"rebound"`: 2 hits; 2610.19374 (data-centre grid integration review, policy or datacenters territory) and 2610.01231 (evaluation, irrelevant).
+  - `abs:"AI" AND abs:"net emissions"`: 0.
+  - `abs:"AI for climate" OR abs:"AI for sustainability"`: 6 hits, mostly weather and climate modelling; 2611.12106 (perils of AI for climate services) not used.
+  - `abs:"data center" AND abs:"electrification"`: 0.
+  - `abs:"data centre" AND abs:"electrification"`: 1 hit (offshore data centres; not relevant).
+  - `abs:"systematic review" AND abs:"artificial intelligence" AND abs:"emissions"`: 0.
+  - `abs:"net climate impact"`: 0.
+  - `abs:"handprint"`: 0.
+- OpenAlex `filter=from_publication_date:2026-09-01,title.search:<q>`:
+  - `artificial intelligence emissions reduction`: 5 hits, none used. Includes a single-reviewer review (Discover Sustainability) and CCUS reviews.
+  - `AI climate mitigation`: found Zhu & Deigo 2026, Front. Environ. Sci., doi 10.3389/fenvs.2026.1900922. It is a net-benefit framework demonstrated on 3 literature-derived cases with scenario inputs, and embodied emissions are not quantified. Read; not written (scenario demonstration, low evidentiary weight).
+  - `avoided emissions`: off-topic.
+  - `AI net zero`: found Devarakota/Shell 2026, written as 033.
+  - `artificial intelligence carbon neutrality`: nothing.
+  - `data center electrification`: 0.
+  - `AI decarbonization rebound`: 0.
+  - `enabled emissions`: photonics noise.
+  - `AI environmental impact systematic review`: OSF registration 10.17605/osf.io/nu2t9 (food-retail AI review protocol, no results).
+  - `artificial intelligence net environmental`: OSF registration 10.17605/osf.io/vapxh (scoping review of net-impact evaluability, protocol only).
+- Serper web:
+  - "BCG Google \"Accelerating Climate Action with AI\" 2023 report pdf 5-10% global emissions": BCG 2023 PDF and Stern 2025, written as 030 and 031.
+  - "BCG \"Reduce Carbon and Costs with the Power of AI\" 2021 2.6 to 5.3 gigatons": BCG 2021 PDF, written as 030.
+  - "iea.blob.core.windows.net EnergyandAI.pdf \"Widespread Adoption Case\"": the IEA full PDF, used for 021.
+  - "\"Green artificial intelligence initiatives: Potentials and challenges\" Alzoubi Mishra pdf": AMULET copy, used for 010.
+  - "Nvidia COP31 climate AI emissions blog November 2026" (qdr:m2): CAAD newsletter leading to Alpine 2026 (written as 032), UN news, Bloomberg Law on Nvidia's SBTi exit.
+  - "site:blogs.nvidia.com COP31": recycling blog only.
+  - "site:nvidia.com sustainability report fiscal year 2026 pdf": FY2026 report, created 2026-06-09, outside the window. Its grep shows no quantified avoided or enabled emissions claim.
+  - "COP31 presidency AI pledge text ...": ITU press release on the Antalya AI Pledge (2026-11-16), read. No quantified claim; left for the policy folder.
+  - "\"large-load electricity customers and spillovers\"": Scalera et al., CEPR DP21854 (household price spillovers, not displacement); not used.
+  - "data centers delay coal retirement electrification heat pump interconnection queue displaced renewable projects evidence 2026 working paper": Harvard Salata summary of Nature Communications doi 10.1038/s41467-026-72324-9 (flexibility-aware siting, +9-21% viable sites, simulated grid). Not displacement evidence; not used.
+- Serper news (qdr:m3):
+  - "Microsoft AI sustainability emissions reduction claim report COP31": no new Microsoft quantified claim. Results: COP31 AI pledge coverage; "Nvidia tiptoes into COP31 with bold climate claim" (The Australian, paywalled; no Nvidia primary found).
+  - "Google AI climate avoided emissions COP31 2026": no new Google quantified claim; Politico "Big Tech lays low at COP31".
+  - "Amazon AI sustainability emissions reduction customers 2026 report": no AI-for-climate claim; ESG Dive on a new Amazon interim carbon-intensity goal (washing lead).
+  - "Nvidia sustainability report fiscal 2026 AI energy efficiency emissions avoided": nothing relevant.
+  - "OpenAI climate sustainability emissions report 2026": 0.
+  - "\"enabled emissions\" AI 2026": parse failure; covered by the CAAD route above.
+- Serper scholar (as_ylo 2026):
+  - "data center load growth crowds out electrification heat pumps EV clean energy procurement displacement": ACEEE demand-side report, GW Law Review "Allocating Electricity", DTU large loads. None quantifies displacement.
+  - "systematic review net climate impact artificial intelligence footprint avoided emissions netted": T&F review of AI-in-climate-science footprints; MDPI lifecycle-footprint review. Neither nets AI's footprint against claimed benefits.
+- Serper web (qdr:m3), "\"net\" climate impact of AI review 2026 enabled avoided emissions data centre footprint study": blogs, the Shell DCE paper, a nature.com article (doi prefix s44458-026-00152-5, not opened) titled on AI data centres reaching one percent of global emissions; footprint only, per title.
+
+Duplicate checks run before writing: `grep -ril` for BCG, "Boston Consulting", Stern, s44168-025-00252, Alpine, Chepeliev, Geldner, s44168-026-00411, Devarakota, dce.2026, COP31, Antalya, SBTi, Nvidia sustainability report. All clear except SBTi (washing/019, washing/025; unrelated).
+
+
+### frugal rescan log, 2026-12-10
+
+
+- arXiv API, id_list for 13 held preprints (version check): 2509.20241 at v2 (2026-06-09, Joule); 2606.21428 v3; 2601.22076 v2; 2401.03868 v2; 2309.02065 v2; 2311.16863 v3; others v1. No new versions since 2026-09-19.
+- Crossref works/ lookups for 10 DOIs (001, 003, 006, 012, 013, 014, 016, 017 Joule, 026 CACM, 027): all titles and author lists match; funders recovered for 012 (SRC), 017 (Microsoft), 026 (Horizon Europe, DNRF, Wellcome).
+- Unpaywall 10.1109/access.2024.3360705 -> UniCatt green copy (used for 001).
+- nature.com PDFs for 006, 013, 014 (open, pdftotext); Jina Reader on mdpi.com for 016 (text + HTML Table 1).
+- arXiv `abs:agent* AND abs:energy AND (abs:LLM OR abs:"language model") AND (abs:measur* OR abs:joule*)`, sortBy=submittedDate, 30 results -> 2609.29707, 2610.32417, 2610.41672, 2611.10315, 2610.19345, 2610.39621, 2611.13802, 2611.11696 (agentic/energy); wrote 030, 031, 034.
+- arXiv `abs:rebound AND (abs:AI OR abs:LLM OR abs:"artificial intelligence")`, 20 results -> only 2607.04016 (He 2026, already held as narrative/026, modelled) and 2606.04214 (position paper on efficiency greenwashing); no empirical measurement of AI rebound.
+- arXiv `(abs:FP4 OR abs:NVFP4 OR abs:MXFP4) AND abs:energy`, 20 results -> 2611.20289 (DGX Spark; NVFP4 energy only in figures, not written), 2606.06527 (edge NVFP4 accuracy ablation, no energy measurement); no datacenter FP4 energy paper.
+- arXiv `(abs:B200 OR abs:Blackwell OR abs:GB200) AND abs:energy AND abs:inference`, 20 results -> 2609.29707 (written), 2605.23918 (idle power "parking tax", v2 2026-11-30; not written, lead), 2603.17280 (analytical).
+- arXiv `abs:MLPerf AND (abs:power OR abs:energy)`, 15 results -> nothing 2026 on MLPerf Power results.
+- arXiv `all:"AI Energy Score"`, 15 results -> only 2507.19559 (sustainability model cards); no 2026 AI Energy Score paper.
+- arXiv `au:Luccioni`, 15 results -> 2605.13981 (written as 033), 2612.15475 CLEER-Text (ghg folder territory; ghg/033 holds CLEER), 2607.04553 (video generation scaling), 2611.16942 (data-centre governance), 2601.22357 (energy cost of thanking AI; not written).
+- arXiv classical-vs-LLM query (see 032 Search line), 30 results -> 2508.14170 (written as 032), 2608.26844 (5G intrusion detection; CPU time proxy only, not joules; not written).
+- arXiv `abs:"small language model*" AND abs:energy AND abs:measur*`, 20 results -> 2609.00665 (SLM vs quantised LLM HSS score; not written), 2604.02776, 2512.09543.
+- arXiv `abs:frugal AND (abs:AI OR abs:LLM)`, 20 results -> 2611.27189 (IIT Madras CeRAI Responsible Frugal AI white paper, 2026-11; framework, not written, lead).
+- GitHub API huggingface/AIEnergyScore commits: last commit 2025-12-02; no 2026 leaderboard update.
+- Serper "AI Energy Score leaderboard 2026 update Hugging Face" -> v2 blog 2025-12-04 only.
+- Serper "MLPerf Inference v6.1 power results energy" -> v6.1 announcement 2026-09-16 (no power mention), supplemental PDF.
+- GitHub raw mlcommons/inference_results_v5.0, v5.1, v6.0, v6.1 summary files -> has_power counts 337 / 24 / 0 / 0 (written as 028).
+- mlcommons/inference_policies power_measurement.adoc and inference_rules.adoc -> wall-power boundary, accuracy targets.
+- Serper "AFNOR Spec 2314 frugal AI 2026", "AFNOR Spec 2314 révision 2026" -> only the 2024 publication page; no 2026 revision found.
+- Serper "ISO/IEC TR 20226 environmental sustainability artificial intelligence" -> ISO/IEC TR 20226:2025 catalogue and sample only.
+- Serper "ITU-T recommendation energy efficiency AI model inference measurement 2026" -> L.1802 (07/2026, written as 035), L.1801 (02/2026, LCA guidelines, read, not written here).
+- Serper "CEN-CENELEC JTC 21 energy efficiency AI standard work item 2026", "JTC 21 environmental sustainability AI work item" -> CEN/CLC/TR 18145:2025 (catalogue only), EN 18286 (QMS, not energy); no 2026 European energy-efficiency AI standard.
+- Serper "AI Act standardisation request energy consumption general-purpose AI models measurement methodology 2026" -> Commission targeted consultation on measuring energy and emissions of AI models (2026-04); not retrieved.
+- Serper "IEEE P7100 ..." -> working group pages only; no published standard.
+

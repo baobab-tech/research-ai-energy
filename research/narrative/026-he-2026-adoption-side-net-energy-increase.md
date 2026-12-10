@@ -34,12 +34,12 @@ Geographic result: industrial- and freight-heavy states (Texas, Louisiana, India
 
 ## Limitations and conflicts
 
-Preprint, not peer reviewed. The chain — occupational AI-exposure index → task shift → sector energy → elasticity-driven rebound — has several joints where an assumption substitutes for an observation, and the authors' own remedy ("requiring end-use energy surveys to track AI deployment") concedes that the data to test it does not exist. The "rebound anchors" are parameters imported from the efficiency-rebound literature rather than estimated from AI deployments, and the spread between the headline +2.16 Q and the conservative +1.1 Q is a direct measure of how much rests on that choice. The 90% MC range spans nearly an order of magnitude at the low end. No funding statement is present in the preprint metadata. Treat the sign and the order-of-magnitude comparison with data-centre load as the finding; treat the point estimate as soft.
+Preprint, not peer reviewed. The chain — occupational AI-exposure index → task shift → sector energy → elasticity-driven rebound — has several joints where an assumption substitutes for an observation, and the authors' own remedy ("requiring end-use energy surveys to track AI deployment") concedes that the data to test it does not exist. The "rebound anchors" are parameters imported from the efficiency-rebound literature rather than estimated from AI deployments, and the spread between the headline +2.16 Q and the conservative +1.1 Q is a direct measure of how much rests on that choice. The 90% MC range spans nearly an order of magnitude at the low end. Authors are at King's College London (engineering, geography, informatics) and the University of Warwick. The preprint carries no funding statement. Treat the sign and the order-of-magnitude comparison with data-centre load as the finding; treat the point estimate as soft.
 
 ## Relation to existing corpus
 
-No direct overlap with the narrative folder. Supplies quantitative rebound evidence of the kind that `ghg/013-tomlinson-2024-ai-vs-human-emissions-comparison.md` flags as a caveat but does not quantify, and contradicts the direction of `narrative/007-wang-2024-ai-ecological-footprints-67-countries.md` and `narrative/011-wang-2025-ai-energy-transition-catalyst.md`.
+No direct overlap with the narrative folder. Supplies quantitative rebound evidence of the kind that `ghg/013-tomlinson-2024-ai-vs-human-emissions-comparison.md` flags as a caveat but does not quantify, and contradicts the direction of `narrative/007-wang-2024-ai-ecological-footprints-67-countries.md`. It is the adoption-side, rebound-inclusive counterpart to the IEA's rebound-excluded 1.4 Gt case in `narrative/021-iea-2025-energy-and-ai-avoided-emissions-scenario.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "IEA Energy and AI avoided emissions"; followed to arXiv 2607.04016, metadata confirmed via arXiv API

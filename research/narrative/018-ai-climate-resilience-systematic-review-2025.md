@@ -54,8 +54,8 @@ The middle block of the search string is the binding constraint on the headline 
 
 ## Relation to existing corpus
 
-Confirms at the level of research topic what `narrative/028-carmeno-2026-systematic-review-83-percent-positive.md` finds at the level of reported valence across a larger corpus of 1,291 studies: the AI-and-environment literature is narrow in what it examines. The 11.95% share for energy and industry here is consistent with that review's finding that assessments concentrate on application-level effects. The under-population of mitigation work bears on the adoption-rate silence in `narrative/021-iea-2025-energy-and-ai-avoided-emissions-scenario.md`, whose 1,400 Mt scenario rests on mechanisms the IEA itself says have no momentum toward widespread adoption.
+Confirms at the level of research topic what `narrative/028-carmeno-2026-systematic-review-82-percent-positive.md` finds at the level of reported valence across a larger corpus of 1,291 studies: the AI-and-environment literature is narrow in what it examines. The 11.95% share for energy and industry here is consistent with that review's finding that assessments concentrate on application-level effects. The under-population of mitigation work bears on `narrative/021-iea-2025-energy-and-ai-avoided-emissions-scenario.md`, whose 1.4 Gt case assumes adoption barriers are overcome and which the IEA says has no momentum behind it.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.3389/fclim.2025.1585331; Frontiers open-access PDF extracted locally

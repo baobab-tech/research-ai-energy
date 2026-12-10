@@ -4,13 +4,12 @@
 **Source:** Wright, Igel & Selvan (University of Copenhagen) and Samuel (King's College London), 2023 preprint / 2025 CACM
 **Type:** peer-reviewed (Communications of the ACM) — read here from the author preprint
 **URL:** https://arxiv.org/abs/2309.02065
-**Source note:** full text retrieved); journal version https://doi.org/10.1145/3724500
-**Published:** arXiv v1 2023-09-05, v2 2025-03-22; CACM 2025
+**Source note:** journal version https://doi.org/10.1145/3724500 (Communications of the ACM 68, 62–69)
+**Published:** arXiv v1 2023-09-05, v2 2025-03-22; CACM 2025-06
 
 ## Finding
 
-The paper's argument is not that scale overwhelms efficiency — that is what the existing corpus entries
-claim it says. It is that efficiency is measured against the wrong quantity at three separate points.
+The paper argues that efficiency is measured against the wrong quantity at three separate points.
 First, compute efficiency does not imply energy efficiency, which does not imply carbon efficiency:
 parameter count and runtime are poor predictors of energy, and operational emissions depend on when and
 where a job runs. Second, efficiency changes behaviour across the model life cycle, where deployment can
@@ -29,7 +28,7 @@ alternative is systems thinking, not a rejection of efficiency work.
 | BLOOM (176B) embodied emissions | 22% of total, 11.2 t CO2eq | Luccioni et al., cited |
 | GPT-3 (175B) training water | 700,000 L clean fresh water | Li et al. 2023, cited |
 | Carbon intensity variability | Denmark, London and Edinburgh 2019–2023 show vastly different distributions, all high-variance with peaks | ElectricityMaps hourly data, plotted by the authors |
-| Compute-vs-energy relationship | Parameter count and training time each fail to predict energy | Authors' own plots over the EC-NAS CNN dataset |
+| Compute-vs-energy relationship | Parameter count and training time each fail to predict energy | Authors' own plots over 423,624 CNN models in the EC-NAS benchmark |
 
 ## Methodology
 
@@ -46,7 +45,9 @@ argument, not a measurement.
 
 ## Limitations and conflicts
 
-Academic authors (Copenhagen, KCL); no industry funding disclosed. The paper is normative in intent and
+Academic authors (Copenhagen, KCL). Wright, Igel and Selvan are partly funded by the EU Horizon Europe
+programme (grants 101070284 and 101070408), Igel by the Pioneer Centre for AI (DNRF grant P1), and Samuel
+by the Wellcome Foundation (222180/Z/20/Z); no industry funding is disclosed. The paper is normative in intent and
 selects supporting evidence accordingly. The 88x Strubell/Patterson disagreement is presented as
 illustrating a transparency problem, which it does, but it is also a case where a large published
 estimate was argued down by an author at the company whose model was being estimated. The paper does not
@@ -61,9 +62,11 @@ confirmed empirically by the sign reversals measured in
 `023-alfarizy-2026-moe-sparsity-edge-energy.md`, where INT8, speculative decoding and MoE sparsity
 each reduced a proxy metric while raising joules. Its second discrepancy, energy against carbon,
 is the same accounting gap documented in `../washing/018-google-2026-market-vs-location-based-gap.md`.
-The rebound argument is asserted in this paper without measurement; no empirical 2026 study of AI
-rebound effects exists.
+The rebound argument is asserted in this paper without measurement. The nearest quantitative 2026 work
+in the corpus is a model, not a measurement:
+`../narrative/026-he-2026-adoption-side-net-energy-increase.md` decomposes AI adoption into sector energy
+changes and finds a net increase in US industry and freight.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "Wright Igel Samuel Efficiency Is Not Enough sustainable AI arXiv full text"; full PDF retrieved from arxiv.org/pdf/2309.02065 and read in full

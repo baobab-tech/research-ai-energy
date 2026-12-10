@@ -19,7 +19,7 @@ Eight months after the AI Act's GPAI energy-documentation duty became applicable
 | Legal anchor cited | AI Act Annex XI energy documentation for GPAI providers |
 | Scope of the measurement framework | Development and training, plus operational use and inference |
 | Second deliverable | Design of a potential EU AI energy and emissions label |
-| Binding output as of 2026-09-19 | None published |
+| Binding output as of 2026-12-10 | None published; the page states the AI Office will publish a summary of results, and none is linked |
 
 ## Methodology
 
@@ -27,12 +27,12 @@ The consultation is an input-gathering exercise feeding a contractor study; it p
 
 ## Limitations and conflicts
 
-The respondent pool is restricted to industry — model developers, deployers, and component and service suppliers — with no stated seat for academic measurement groups, grid operators or civil society, so the resulting framework will reflect what providers say is measurable. The sequencing is the substantive point: the obligation to report energy preceded any agreed definition of what to report by at least a year, and no framework or label had been published as of September 2026. A label is described as "potential" throughout.
+The respondent pool is restricted to industry — model developers, deployers, and component and service suppliers — with no stated seat for academic measurement groups, grid operators or civil society, so the resulting framework will reflect what providers say is measurable. The sequencing is the substantive point: the obligation to report energy preceded any agreed definition of what to report by at least a year, and no framework, label or summary of results had been published on the consultation page as of 10 December 2026. A label is described as "potential" throughout.
 
 ## Relation to existing corpus
 
 Explains why the 015/016 obligations produce no comparable numbers yet. No direct overlap with existing policy excerpts.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "GPAI Code of Practice ... energy consumption reporting Annex XI 2026"; direct fetch of the EC consultation page
+Retrieved: 2026-12-10
+Search: direct fetch of the EC consultation page (HTTP 200, last updated 19 May 2026)

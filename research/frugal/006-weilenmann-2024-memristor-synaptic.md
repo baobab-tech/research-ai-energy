@@ -54,12 +54,15 @@ device is a planar single-crystal laboratory structure, not a CMOS-integrated pr
 list the moves still required for hardware realisation: conversion to vertical structures, improved
 long-term retention, and reduced device-to-device variability. Peripheral circuitry, analogue-to-digital
 conversion and array parasitics are excluded. The workload is Atari Pong, not any deployed AI service.
-Funding is ETH Zurich and Swiss public sources; one author is affiliated with Noemon AG, and no
-commercial device interest is disclosed in the record retrieved.
+Funding acknowledged in the paper: the Werner Siemens Foundation, the Swiss National Science
+Foundation (Strategic Japanese-Swiss programme project metacross, Sinergia project ALMOND, Advanced
+Grant QuaTrEx), with computing time from the Swiss National Supercomputing Centre. One author is
+affiliated with Noemon AG, and the acknowledgements state that Moraitis was with Huawei Technologies'
+Zurich Research Center when the collaboration began. The authors declare no competing interests.
 
 ## Relation to existing corpus
 
-Confirms the pattern documented in file 016 (Kachris 2025), where 27 accelerator efficiency multipliers
+Confirms the pattern documented in file 016 (Kachris 2025), where 15 accelerator efficiency multipliers
 spanning 3.1x to 10,000x each rest on a different baseline. Here both baselines are in the same paper and
 differ by a factor of 10 purely through GPU utilisation, which makes the mechanism explicit. The
 utilisation dependence matches file 024 (Golden 2026), where accelerator advantage is conditional on
@@ -67,5 +70,5 @@ duty cycle, and the memory-traffic share above 98% matches the memory-bound deco
 (Delavande 2026) that defeats precision reduction on a GPU.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Crossref DOI lookup, then full text PDF from nature.com (open access, pdftotext)

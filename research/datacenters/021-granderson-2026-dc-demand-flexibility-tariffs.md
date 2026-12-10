@@ -39,8 +39,10 @@ Supported by DOE's Office of Critical Minerals and Energy Innovation under Contr
 
 ## Relation to existing corpus
 
-No direct overlap — the folder had no demand-flexibility or tariff material. The one-in-five completion rate is the general-case version of the ERCOT-specific attrition in `017-ercot-2026-large-load-queue-474gw.md`. Contrasts with `013-rollinson-2025-offgrid-hyperscale-feasibility.md`, which argues for leaving the grid entirely; this paper argues the grid is served better by staying on it flexibly.
+The one-in-five completion rate is the general-case version of the ERCOT-specific attrition in `017-ercot-2026-large-load-queue-474gw.md`. Contrasts with `013-rollinson-2025-offgrid-hyperscale-feasibility.md`, which argues for leaving the grid entirely; this paper argues the grid is served better by staying on it flexibly.
+
+A data-centre-specific mandatory curtailment requirement, approved by North Carolina's commission in November 2026 with Amazon, Google and Microsoft party to the settlement behind it, is in `039-ncuc-2026-duke-data-centre-mandatory-curtailment.md`.
 
 ---
-Retrieved: 2026-09-19
-Search: Serper "data center flexible load curtailment 2026 study Norris Duke Nicholas Institute" → LBNL ETA publications PDF, text extracted locally
+Retrieved: 2026-12-10
+Search: LBNL ETA publications PDF re-fetched and extracted with pdftotext; figures re-checked

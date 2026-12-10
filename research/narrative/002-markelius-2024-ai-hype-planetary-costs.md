@@ -32,12 +32,12 @@ Argumentative review. The authors compare the current AI boom with the AI winter
 
 ## Limitations and conflicts
 
-Authors are affiliated with the Leverhulme Centre for the Future of Intelligence, University of Cambridge. Open access under Springer's agreement; no industry funding is declared and no conflict is apparent. The environmental figures are third-hand and several are weak: the 626 billion litre global figure comes from a 2014 newspaper blog post and predates generative AI; the Danish-household comparison and the "100 times an email" ratio are trade-press claims with no stated boundary. The comparison of a per-day US sectoral withdrawal against a per-year global data-centre figure is not like-for-like, and the paper does not correct for that when drawing its comparison. The central claim that the hype is historically unmatched in planetary cost is asserted rather than quantified against the earlier AI periods it invokes.
+Authors are affiliated with the Leverhulme Centre for the Future of Intelligence, University of Cambridge. The authors state that they received no funding for the work and declare no conflicts of interest. Published open access under CC BY. The environmental figures are third-hand and several are weak: the 626 billion litre global figure comes from a 2014 newspaper blog post and predates generative AI; the Danish-household comparison and the "100 times an email" ratio are trade-press claims with no stated boundary. The comparison of a per-day US sectoral withdrawal against a per-year global data-centre figure is not like-for-like, and the paper does not correct for that when drawing its comparison. The central claim that the hype is historically unmatched in planetary cost is asserted rather than quantified against the earlier AI periods it invokes.
 
 ## Relation to existing corpus
 
 No direct overlap with any measurement in the corpus. The paper's own caveat that data-centre water is small beside agriculture and thermoelectric power sits against the site-level and watershed-level water findings held elsewhere in the corpus, which locate the problem in where and when water is drawn.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: OpenAlex DOI lookup, then the University of Cambridge repository copy of the Springer version of record

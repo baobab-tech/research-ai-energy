@@ -45,8 +45,8 @@ Note on what the paper does and does not claim about aggregate fine-tuning. The 
 
 ## Relation to existing corpus
 
-Shares instrument (CodeCarbon) and two authors with the inference measurements in community/001, and covers the training-side phase that study leaves out. The 368 kWh pre-training figure is for a 110M-parameter 2018 model and is three orders of magnitude below the BLOOM-scale training energy cited in community/001 (51,686 kWh for a 7B model), which bounds how far BERT-era figures can be carried forward.
+Shares instrument (CodeCarbon) and two authors (Luccioni, Strubell) with the inference measurements in `research/frugal/027-luccioni-2024-power-hungry-processing.md`, and covers the training-side phase that study leaves out. The 368 kWh pre-training figure is for a 110M-parameter 2018 model and is two orders of magnitude below the BLOOMz-7B training energy cited there (51,686 kWh), which bounds how far BERT-era figures can be carried forward.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: ACL Anthology PDF for 2023.findings-emnlp.607, text-extracted locally

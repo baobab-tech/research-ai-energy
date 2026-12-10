@@ -27,6 +27,12 @@ capital-constrained.
 | Energy spread from GPU utilisation | 3–5x | Utilisation as a latent variable |
 | Causal chain proposed | algorithm / software / hardware → memory and utilisation → time and energy | Framework, not a single number |
 | Derived metric | throughput per watt | For power-constrained datacenters |
+| Problem Solving (reasoning) vs Text Conversation, energy per response | mean 4,625 J vs 184 J (25x) | Across LLMs, GPU energy at each model's minimum-energy configuration |
+| Qwen 3 32B, Problem Solving (reasoning mode) vs Text Conversation (non-reasoning), same model | 2,192 J vs 95 J per response (23x); 0.312 vs 0.151 J per token at each task's maximum batch (2.1x); 7,035 vs 627 mean output tokens | 1x B200; tasks differ as well as mode |
+| FP8 vs BF16 energy per token, batch 8–16 | FP8 wins 0/7 comparisons; +13% to +56%, median +30% | Native FP8 checkpoints, H100 and B200 |
+| FP8 vs BF16 energy per token, batch 17–64 | FP8 wins 6/13; −12% to +32%, median +1% | Same |
+| FP8 vs BF16 energy per token, batch 65–256 | FP8 wins 11/12; −29% to 0%, median −11% | Same |
+| B200 vs H100 at matched latency constraints | B200 lower energy in 79–88% of comparisons | Text to Image median 15% less; Text to Video median 4% less |
 
 ## Methodology
 
@@ -37,11 +43,16 @@ numbers is the attribution framework: rather than reporting that configuration A
 it identifies memory and utilisation as the mediating variables, which is what makes a result transfer
 to a configuration that was not measured.
 
-Boundary is GPU energy on the serving node. No PUE, no full-datacenter overhead.
+Boundary is GPU energy on the serving node, measured with Zeus. No PUE, no full-datacenter overhead.
+
+The precision result is the measured counterpart to the INT8 penalty in /research/frugal/021: lower
+precision on hardware with native FP8 tensor cores still costs more energy at small batch, because of
+unfused quantisation operations and GPU underutilisation, and saves energy only once the batch saturates
+the GPU. No FP4 configuration is measured.
 
 ## Limitations and conflicts
 
-Academic (University of Michigan); ML.ENERGY publishes a public leaderboard, which is both the credential
+Academic (University of Michigan); the preprint carries no funding statement. ML.ENERGY publishes a public leaderboard, which is both the credential
 and the interest — its figures are cited by other parties in a live dispute over whether public inference
 energy estimates are too high (see /research/frugal/017, where Microsoft authors use ML.ENERGY
 measurements as their validation set while arguing that benchmark-derived numbers overstate production
@@ -58,11 +69,11 @@ match. Very few published figures state all four.
 
 No direct overlap. It supplies the comparability caveat that every per-query number elsewhere in the
 corpus needs, including /research/frugal/017 (Oviedo et al.), /research/frugal/019 (Manya et al.),
-/research/frugal/021 (Delavande et al.) and /research/frugal/027-luccioni-2024-power-hungry-processing.md. The
-repo has no MLPerf Power excerpt; MLPerf Inference v6.0 (April 2026) and v6.1 (September 2026) both
-carry an optional power category, but MLCommons does not normalise energy to service units such as joules
-per generated token, which is the gap this measurement line addresses.
+/research/frugal/021 (Delavande et al.) and /research/frugal/027-luccioni-2024-power-hungry-processing.md. MLPerf
+Inference v6.0 and v6.1 contain no power results at all
+(/research/frugal/028-mlcommons-2025-mlperf-inference-power-fp4-b200.md), so this measurement line is the
+main public source of measured per-token GPU energy on B200.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv abs:"H100" AND abs:"energy" AND (abs:"B200" OR abs:"Blackwell"); MLCommons v6.0/v6.1 results pages

@@ -1,4 +1,4 @@
-# Microsoft FY2025 emissions rose 26% to 21.1 MtCO2e; Scope 2 market-based jumped 10x after it stopped buying non-additional RECs
+# Microsoft FY2025 emissions rose 26% to 21.1 MtCO2e; Scope 2 market-based jumped 10x after it stopped buying unbundled RECs
 
 **Topic:** GHG emissions — corporate primary disclosure; effect of tightening renewable-energy accounting
 **Source:** Microsoft Corporation, *2026 Environmental Sustainability Report* and Environmental Data Fact Sheet (FY2025 data), 2026
@@ -8,7 +8,7 @@
 
 ## Finding
 
-Microsoft's total FY2025 emissions were 21,121,000 mtCO2e on a market-based basis, up 26.5% from 16,693,000 in FY2024. Two distinct things drove it. Scope 3 rose 12% to 18.24 Mt on data-centre construction. Scope 2 market-based rose 10.4x, from 259,090 to 2,707,428 mtCO2e — almost entirely a methodology change, because Microsoft stopped crediting itself with unbundled renewable energy certificates it judged "non-additional." The FY2024 figure of 259,090 t was therefore an artefact of REC purchasing, not of clean supply: location-based Scope 2 in the same year was 9,955,368 t, 38x higher.
+Microsoft's total FY2025 emissions were 21,121,000 mtCO2e on a market-based basis, up 26.5% from 16,693,000 in FY2024. Two distinct things drove it. Scope 3 rose 12% to 18.24 Mt on data-centre construction. Scope 2 market-based rose 10.4x, from 259,090 to 2,707,428 mtCO2e — almost entirely a methodology change: starting in FY25 Microsoft discontinued purchasing "spot EACs", which it defines as unbundled certificates from existing projects bought under short-term agreements, so their impact no longer reduces Scope 2 market-based emissions. The FY2024 figure of 259,090 t was therefore an artefact of REC purchasing, not of clean supply: location-based Scope 2 in the same year was 9,955,368 t, 38x higher.
 
 ## Key Data
 
@@ -22,11 +22,11 @@ Microsoft's total FY2025 emissions were 21,121,000 mtCO2e on a market-based basi
 | Implied total if location-based Scope 2 used | — | — | ~30.4 Mt | Author's arithmetic from Microsoft's own table |
 | Total electricity consumed | 23,567,502 MWh | 29,829,540 MWh | 37,026,353 MWh | +24.1% YoY |
 | Electricity, FY2020 -> FY2025 | 10,770,714 MWh -> 37,026,353 MWh | | | 3.4x in five years |
-| Gross Scope 2 without renewable electricity | — | 1,966,000 t | 1,845,000 t | Microsoft's own stated counterfactual |
+| Scope 3 Cat. 11 (use of sold products), reported | — | 1,966,000 t | 826,000 t | Net of renewable electricity; gross without it is 1,845,000 t in FY25 (footnote 5) |
 
 ## Methodology
 
-Self-reported under the GHG Protocol, with a parallel "management's criteria" table (Table 1B) reporting a different set of figures alongside the GHGP table (Table 1A) — two headline totals in one document. Market-based Scope 2 is the reported basis for the total. The FY2025 jump reflects Microsoft's own decision to exclude unbundled RECs that do not cause new clean generation; this makes FY2025 more honest and makes the prior-year series non-comparable.
+Self-reported under the GHG Protocol, with a parallel "management's criteria" table (Table 1B) reporting a different set of figures alongside the GHGP table (Table 1A) — two headline totals in one document. Market-based Scope 2 is the reported basis for the total. The FY2025 jump reflects Microsoft's decision to stop buying spot EACs from existing projects; prior-year Scope 2 market-based values still include them, so the series is not comparable across FY2024 and FY2025. Deloitte & Touche performed a review engagement on management's assertion.
 
 ## Limitations and conflicts
 
@@ -37,5 +37,5 @@ Self-reported by the emitter. The FY2024-to-FY2025 comparison mixes a real incre
 First Microsoft primary disclosure in `research/ghg/`. Directly comparable to 028 (Google FY2025): both show electricity growth in the 24-37% range and a market-vs-location Scope 2 gap of 9-12 Mt. Microsoft's REC decision is examined as a disclosure-practice question at `research/washing/017-microsoft-2026-unbundled-rec-withdrawal.md`; this file is the emissions-inventory reading of it.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "Microsoft 2026 Environmental Sustainability Report FY2025 Scope 3"; data fact sheet PDF extracted locally

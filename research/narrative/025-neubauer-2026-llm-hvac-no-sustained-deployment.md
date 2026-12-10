@@ -8,7 +8,7 @@
 
 ## Finding
 
-Buildings HVAC optimisation is one of the five mechanisms the IEA counts toward its 1 400 Mt avoided-emissions scenario, at an assumed ~10% energy saving. This systematic review of 66 peer-reviewed studies on large language models for HVAC operations, published 2023 to March 2026, finds the underlying evidence base does not support deployment claims: only four studies reach pilot-level evidence, none reports sustained operational deployment, and no study was classified as ready for industry adoption. Sixty-three of 66 were classified research-only and three near-term. The authors' conclusion is that current evidence supports LLMs "primarily as semantic and workflow layers rather than autonomous HVAC controllers."
+Buildings management, mainly HVAC optimisation, is one of the three end-use sectors in the IEA's 1.4 Gt Widespread Adoption Case; the IEA cites around 10% energy saving for optimised HVAC control. This systematic review of 66 peer-reviewed studies on large language models for HVAC operations, published 2023 to March 2026, finds the underlying evidence base does not support deployment claims: only four studies reach pilot-level evidence, none reports sustained operational deployment, and no study was classified as ready for industry adoption. Sixty-three of 66 were classified research-only and three near-term. The authors' conclusion is that current evidence supports LLMs "primarily as semantic and workflow layers rather than autonomous HVAC controllers."
 
 ## Key Data
 
@@ -28,12 +28,12 @@ Scope caveat that matters for how this is used: the review covers **large langua
 
 ## Limitations and conflicts
 
-Preprint, not yet through peer review. Author affiliations span Lawrence Berkeley National Laboratory (Hong, Li, Yu) and TU Berlin (Neubauer, Darbandi, Fürst, Kriegel); no funding conflict is evident, and LBNL's building-technologies group has no commercial stake in the result. Publication bias runs against the finding rather than for it — the literature reviewed is written by researchers with an incentive to report successes, and it still contains no sustained deployment, which strengthens the negative result. The review cannot rule out unpublished proprietary deployments inside vendors or operators; it establishes only that none is documented in the peer-reviewed record.
+Preprint, not yet through peer review. Author affiliations span Lawrence Berkeley National Laboratory (Hong, Li, Yu) and TU Berlin (Neubauer, Darbandi, Fürst, Kriegel); the work is funded by the German Federal Ministry for Economic Affairs and Energy (BMWE) under the EnOB research programme (03EN1109), and the first author prepared the manuscript during a research stay at LBNL. No vendor funding is declared. Publication bias runs against the finding rather than for it — the literature reviewed is written by researchers with an incentive to report successes, and it still contains no sustained deployment, which strengthens the negative result. The review cannot rule out unpublished proprietary deployments inside vendors or operators; it establishes only that none is documented in the peer-reviewed record.
 
 ## Relation to existing corpus
 
 No direct overlap. Supplies the deployment-evidence test for one of the five IEA mechanisms in `narrative/021-iea-2025-energy-and-ai-avoided-emissions-scenario.md`. Related in spirit to `narrative/010-alzoubi-2024-green-ai-initiatives-validation-gap.md` (55 green-AI initiatives, most lacking empirical validation) and `narrative/020-ai-wastewater-treatment-limits-2025.md` (AI in wastewater mostly predictive studies, real deployments limited), but this is a newer, harder-coded instance in a sector the avoided-emissions scenarios depend on.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv `abs:"reinforcement learning" AND abs:"HVAC" AND abs:"deployment"`, submissions since 2025-09

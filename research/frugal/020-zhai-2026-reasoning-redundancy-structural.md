@@ -20,7 +20,7 @@ trained rather than from a defect in any particular model, RL algorithm, base mo
 
 | Metric | Value | Boundary / method |
 |--------|-------|-------------------|
-| Step-level redundancy, all conditions | 61–93% | 4 frontier reasoning models x 2 maths benchmarks |
+| Step-level redundancy, all conditions | 61–93% | DeepSeek-R1, QwQ-32B, R1-Distill-Qwen-7B, Qwen3-30B-A3B-Thinking x GSM8K (60 sampled problems) and MATH-500 |
 | Median critical prefix | 1 segmented step, in 6 of 8 conditions | The trace can usually be cut to its first step |
 | Redundancy on hardest problems (MATH-500 Level-5) | 46–85% | Difficulty reduces but does not remove it |
 | Theoretical result | Under length-agnostic outcome rewards, no finite expected stopping time is optimal | Proof, not measurement |
@@ -40,7 +40,9 @@ policy never stops. The result is stated to hold whether the policy comes from R
 
 **No energy or power figures appear in this paper.** The cost is expressed in latency, GPU time and
 tokens. Converting redundancy to joules requires a separate energy-per-token measurement (see
-/research/frugal/021 or 025).
+/research/frugal/021 or 025). /research/frugal/030-luo-2026-agent-energy-full-system-blackwell.md measures a
+related lever: switching thinking off cut the energy of SWE-bench Verified agent tasks 74% at an unchanged
+resolve rate.
 
 ## Limitations and conflicts
 
@@ -48,7 +50,10 @@ Mathematical reasoning benchmarks only; whether the same redundancy holds for ag
 open-ended tasks is untested, and those are the workloads where token counts are highest in practice.
 Truncation is applied to traces already known to be correct, so the measure says how much of a *successful*
 trace was surplus, not what fraction of all generated tokens could be saved in deployment — a router
-cannot know in advance which prefix suffices. The academic-affiliation authors declare no industry funding.
+cannot know in advance which prefix suffices. The authors are at Fudan University and the Chinese University
+of Hong Kong; the paper's "Acknowledgments and Disclosure of Funding" section is empty. The four models are
+open-weight models reached through the DeepSeek API and Alibaba's DashScope, which the authors call frontier
+reasoning models.
 
 The practical implication is bounded by that last point: the measurement establishes headroom, not a
 deployable saving.
@@ -62,5 +67,5 @@ efficiency. If over-thinking is structural in the reward design, the efficiency 
 017 counts toward its 8–20x headroom are addressing a symptom.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv all:"reasoning models" AND all:"energy", sortBy=submittedDate

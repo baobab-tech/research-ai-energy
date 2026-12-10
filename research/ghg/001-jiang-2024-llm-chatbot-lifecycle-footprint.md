@@ -38,5 +38,5 @@ Peng Jiang was supported by the National Natural Science Foundation of China (72
 The claim that service-phase electricity can exceed the training run agrees in direction with Chien et al. in ghg/014, who model inference at 25 times the training emissions of GPT-3 for a ChatGPT-scale workload. The eight-phase boundary is wider than the LCA in ghg/006, which covers training, inference, web hosting, storage, networks and user terminals but excludes logistics and end-of-life.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: OpenAlex DOI lookup, then the University of Glasgow Enlighten copy of the open access version of record

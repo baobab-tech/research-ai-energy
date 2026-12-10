@@ -34,5 +34,5 @@ Both authors are at a single Italian university department. IEEE Access is autho
 Provides a route into the primary efficiency literature that the frugal folder covers. It contradicts nothing and confirms nothing, since it measures nothing.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: OpenAlex DOI lookup, then the Università Cattolica institutional copy of the IEEE version of record

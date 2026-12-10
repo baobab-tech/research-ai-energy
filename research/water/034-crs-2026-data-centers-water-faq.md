@@ -1,21 +1,21 @@
-# CRS: Direct Data-Centre Water Is ~2% of US Water Consumption; IEA Puts the Direct:Indirect Split at 40:60; No Federal Agency Has Ever Measured It
+# CRS: IEA Puts Data-Centre Water at 40% Direct, 60% Indirect; No Federal Agency Has Systematically Assessed Data-Centre Water Use
 
 **Topic:** Water — US federal framing of withdrawal vs consumption, WUE boundary, cooling-technology water/energy trade-off, and the measurement gap
 **Source:** Congressional Research Service — Folger, Humphreys, Carter, Clark, Gatz, Normand, Stern, 2026
 **Type:** agency report (CRS Report R49057)
-**URL:** https://www.congress.gov/crs_external_products/R/PDF/R49057/R49057.1.pdf
-**Source note:** landing page https://www.congress.gov/crs-product/R49057 blocks automated requests
-**Published:** 2026-07-31
+**URL:** https://www.congress.gov/crs_external_products/R/PDF/R49057/R49057.5.pdf
+**Source note:** version 5; the cover is dated 31 July 2026 and the PDF was generated 21 October 2026. Landing page https://www.congress.gov/crs-product/R49057 blocks automated requests
+**Published:** 2026-07-31 (version 5, 2026-10)
 
 ## Finding
 
-CRS states that direct data-centre water consumption is approximately 2% of total US water consumption, and that the IEA's *Energy and AI* splits total data-centre water 60% indirect (at power plants) and 40% direct. On the same IEA basis, a 100 MW US data centre consumes the water of roughly 6,500 households in total and 2,600 households directly. CRS also states that no federal agency has ever systematically assessed data-centre water use: USGS classified data centres under "commercial" until 1995 and has published no separate commercial-sector withdrawal estimate since. The report is explicit that WUE as normally reported measures only direct facility water and excludes the water consumed generating the electricity, and that a comprehensive WUE covering both "may be more appropriate."
+CRS describes direct data-centre water consumption as "a relatively small proportion" of total US water consumption, giving no percentage, and reports that the IEA's *Energy and AI* splits total data-centre water 60% indirect (at power plants) and 40% direct. On the same IEA basis, a 100 MW US data centre consumes the water of roughly 6,500 households in total and 2,600 households directly. CRS also states that no federal agency has ever systematically assessed data-centre water use: USGS classified data centres under "commercial" until 1995 and has published no separate commercial-sector withdrawal estimate since. The report is explicit that WUE as normally reported measures only direct facility water and excludes the water consumed generating the electricity, and that a comprehensive WUE covering both "may be more appropriate."
 
 ## Key Data
 
 | Metric | Value | Boundary / source |
 |---|---|---|
-| Direct DC water as share of US water consumption | ~2% | Direct only; AWWA, *Cooling the Cloud*, Oct 2025 |
+| Direct DC water as share of US water consumption | "relatively small proportion", no figure | Direct only |
 | IEA direct : indirect split | 40% : 60% | IEA *Energy and AI*, April 2025, p. 242 |
 | 100 MW US data centre, total water | ≈ 6,500 households' consumption | IEA; averaged across cooling strategies |
 | 100 MW US data centre, direct water | ≈ 2,600 households' consumption | IEA |
@@ -53,15 +53,15 @@ A synthesis, not new measurement. CRS compiles published estimates (LBNL 2024, I
 
 CRS is non-partisan and produces reports at congressional request; no funding conflict. The constraint is that it inherits the weaknesses of what it cites:
 
-- The ~2% figure comes from AWWA, a water-utility trade association, and covers direct consumption only. Against the 40:60 IEA split, the total-water share would be about 5%.
+- Versions 1 to 4 (31 July to 4 August 2026) put direct consumption at "approximately 2%" of US water consumption, citing AWWA's *Cooling the Cloud* (October 2025). Version 5 (October 2026) removes the percentage and the citation and states no replacement figure.
 - The IEA 40:60 split is an average "across the various cooling strategies" with no distribution given, and IEA does not publish the underlying facility data.
 - The 97% public-water-supply figure is from a commercial research firm's press release.
 - The cooling-technology comparison is qualitative throughout: CRS names the direction of every trade-off but quantifies none of them. No L/kWh values, no energy penalty percentages.
 
 ## Relation to existing corpus
 
-**Same document, different findings from** `research/community/026-crs-2026-data-centers-water-municipal-supply.md`, which takes the institutional material from this CRS report — 97% municipal supply, non-public rates and service agreements, the Marana AZ refusal ordinance. This excerpt takes the quantitative and boundary material: the ~2% share, the IEA 40:60 split, the WUE definition, the cooling trade-offs and the federal measurement gap. No overlapping numbers except the 17 billion gallon LBNL direct-use figure and the 97% supply share. Brings the IEA *Energy and AI* water numbers into the corpus for the first time (the shared brief lists IEA as a missing foundational source), and supplies the US federal definitional framing. The IEA 40:60 direct:indirect split sits between the competing ratios in the corpus: `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md` gives 1:12 for all US data centres on a consumption basis, `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md` gives 1:3 for hyperscale, and IEA gives 1:1.5. Three credible sources, three answers — the indirect multiplier is the largest open quantitative question in this literature. CRS's "~2% of US water consumption, locally material" framing is the national-aggregate counterpart to the utility-scale burden argument in `research/water/033-akinade-2026-water-consumption-impact-utility-burden.md`, which puts the national figure at 0.6-1.1% of public withdrawals by 2030.
+**Same document, different findings from** `research/community/026-crs-2026-data-centers-water-municipal-supply.md`, which takes the institutional material from this CRS report — 97% municipal supply, non-public rates and service agreements, the Marana AZ refusal ordinance. This excerpt takes the quantitative and boundary material: the IEA 40:60 split, the WUE definition, the cooling trade-offs and the federal measurement gap. No overlapping numbers except the 17 billion gallon LBNL direct-use figure and the 97% supply share. Brings the IEA *Energy and AI* water numbers into the corpus for the first time (the shared brief lists IEA as a missing foundational source), and supplies the US federal definitional framing. The IEA 40:60 direct:indirect split sits between the competing ratios in the corpus: `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md` gives 1:12 for all US data centres on a consumption basis, `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md` gives 1:3 for hyperscale, and IEA gives 1:1.5. Three credible sources, three answers — the indirect multiplier is the largest open quantitative question in this literature. CRS's "relatively small proportion" nationally, with local supply concerns, is the national-aggregate counterpart to the utility-scale burden argument in `research/water/033-akinade-2026-water-consumption-impact-utility-burden.md`, which puts the national figure at 0.6-1.1% of public withdrawals by 2030.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "AGU Advances 2026 data center water use" → congress.gov R49057; PDF via congress.gov crs_external_products (crsreports.congress.gov returns 403)
+Retrieved: 2026-12-10
+Search: congress.gov crs_external_products R49057.1.pdf to R49057.5.pdf, compared by pdftotext word diff (landing page returns 403)

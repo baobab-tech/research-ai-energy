@@ -5,7 +5,7 @@
 **Type:** journalism (anonymous-source report) with permit documents (a regulator's public notice, applicant filings quoted by newsrooms)
 **URL:** https://www.ttnews.com/articles/oracle-moves-gas-trucks
 **Source note:** the Bloomberg original (bloomberg.com/news/articles/2026-10-08/oracle-moves-gas-by-trucks-to-avoid-data-center-power-delays) is paywalled; read from the TT News copy. NMED notice: https://www.donaana.gov/Documents/Departments/Administration/Economic%20Development/Project%20Jupiter%20Compliance/Revised%20Preliminary%20for%20Air%20Quality%20Permit.pdf ; Source NM: https://sourcenm.com/2025/12/05/data-center-project-jupiters-greenhouse-gas-emissions-could-rival-nms-largest-cities/ ; Searchlight NM: https://searchlightnm.org/environment-department-emails-raise-questions-about-project-jupiter-emissions/
-**Published:** 2026-10-08
+**Published:** 2026-10-08 (Bloomberg); TT News copy dated 2026-10-09
 
 ## Finding
 
@@ -16,7 +16,7 @@ Bloomberg reports, from people familiar with the work, that Oracle trucked compr
 | Metric | Value | Source |
 |--------|-------|--------|
 | Delivered cost of trucked CNG | About four times the pipeline-hub gas price | East Daley Analytics, quoted by Bloomberg |
-| Scale at Project Jupiter | 100 MW on CNG is about 4% of a 2.45 GW footprint; each large trailer gives about 40 minutes of electricity; "dozens of truck deliveries a day" | SemiAnalysis analyst, quoted by Bloomberg (estimate, not a filing) |
+| Scale at Project Jupiter | 100 MW on CNG is about 4% of a 2.45 GW footprint; each large trailer gives about 40 minutes of electricity; "dozens of truck deliveries a day" | Ellie Holbrook, SemiAnalysis, quoted by Bloomberg (estimate, not a filing) |
 | Utah site | Gas deliveries by Certarus for more than a year | Anonymous sources, Bloomberg |
 | Texas site | Deliveries by VoltaGrid | Anonymous sources; Oracle's post |
 | Project Jupiter original filings (Dec 2025) | Two microgrid applications at 249.97 and 248.9 tons NOx a year, just under the 250-ton major-source threshold; over 14 million tons of greenhouse gases a year; 41 turbines | Applications as reported by Source NM |
@@ -36,6 +36,8 @@ Bloomberg's account was read second-hand and none of Oracle, VoltaGrid or Certar
 
 The delivered-gas and permit routes are the on-site generation context of `research/datacenters/013-rollinson-2025-offgrid-hyperscale-feasibility.md` and the xAI cases in `research/datacenters/027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`. The plants proposed for data centres are tallied in `research/community/024-environmental-integrity-2026-gas-plants-for-data-centers.md`; whether it includes Project Jupiter was not checked.
 
+The SemiAnalysis analyst quoted on trucking scale is the lead author of the behind-the-meter tracker report in `033-holbrook-2026-semianalysis-btm-75gw-orders.md`.
+
 ---
-Retrieved: 2026-10-25
-Search: Serper web search "trucked natural gas data center on-site generation LNG CNG trucks virtual pipeline" (2026-10); TT News, NMED notice, Source NM and Searchlight NM pages fetched via Jina Reader
+Retrieved: 2026-12-10
+Search: TT News, NMED notice, Source NM and Searchlight NM pages re-fetched via Jina Reader; figures re-checked

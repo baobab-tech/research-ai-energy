@@ -1,64 +1,49 @@
-# xAI built roughly 1.2 GW of on-site gas generation for its Memphis AI campus and ran dozens of turbines without air permits; DOJ intervened on national-security grounds in June 2026
+# xAI ran unpermitted gas turbines at both Memphis-area campuses; in October 2026 a federal court rejected the DOJ's and xAI's attempts to dismiss the Clean Air Act suit and held the Southaven plant is not a mobile source
 
 **Topic:** Data-centre infrastructure — power sourcing, behind-the-meter gas for AI campuses
-**Source:** Southern Environmental Law Center; Earthjustice (litigation record, NAACP v. xAI and related proceedings), 2025–2026
+**Source:** Southern Environmental Law Center; Earthjustice (counsel for the NAACP in NAACP v. xAI, N.D. Miss.), 2026; SELC attorney interview with Tech Policy Press, 2026-06-28
 **Type:** litigation record / NGO case documentation (advocacy parties — see conflicts)
 **URL:** https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus
-**Source note:** and https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-data-center/ (SELC page serves in a browser but returns HTTP 403 to plain automated requests). Additional background: https://techpolicy.press/inside-selcs-clean-air-case-against-xai-in-memphis
-**Published:** case pages created 2026-04-14, updated through 2026-06
+**Source note:** also https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-data-center/ (read through the Exa contents API; plain requests are refused), https://earthjustice.org/press/2026/judge-throws-out-u-s-doj-attempt-to-deny-communities-day-in-court-against-musks-company-xai, https://earthjustice.org/press/2026/court-denies-xais-motion-to-dismiss-air-pollution-lawsuit-against-elon-musks-company, and https://techpolicy.press/inside-selcs-clean-air-case-against-xai-in-memphis
+**Published:** case page created 2026-04-14; press releases 2026-10-20 and 2026-10-30
 
 ## Finding
 
-xAI's Memphis-area AI campuses are powered substantially by on-site methane gas turbines installed ahead of, and in place of, grid interconnection. The litigation record describes 35 turbines at Colossus 1 — 33 observed operating by thermal imaging — installed and run without Clean Air Act permits, later replaced by 15 permanent turbines for which permits were obtained after a notice of intent to sue; and 27 turbines at the Southaven, Mississippi, power plant that serves Colossus 2 (the data centre itself is in Whitehaven, Tennessee), at least 495 MW as of February 2026, operating without permits. By July 2026 the Mississippi regulator's order counted 69 temporary turbines at 1,775.7 MW nameplate and treated them as mobile sources (`027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`). Planned permanent generation at Southaven is 41 turbines, about 1.2 GW. Potential annual emissions from the unpermitted Colossus 2 turbines are stated as more than 1,700 tons of NOx, up to 180 tons of fine particulate matter, 500 tons of carbon monoxide, and 19 tons of formaldehyde.
+xAI's Memphis-area AI campuses were powered by gas turbines installed ahead of grid interconnection and run without air permits. At Colossus 1, which began operating in June 2024, xAI used as many as 35 unpermitted turbines, removed them after SELC sent a notice of intent to sue on behalf of the NAACP, and obtained permits for its remaining 15. For Colossus 2, which began operating late in 2025, xAI installed 27 turbines of up to 495 MW at a former power-plant site in Southaven, Mississippi; the NAACP sued over them in April 2026. By July 2026 Mississippi's own order counted 69 temporary turbines there (`027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`).
 
-The regulatory sequence is the substantive finding. In August 2024 the Shelby County Health Department declined jurisdiction over the operating turbines and referred the matter to EPA. EPA subsequently ruled that such turbines require permits before they may run. In June 2026 the US Department of Justice filed a brief supporting xAI's continued operation, citing national security. Permitting exposure was resolved by exemption and intervention, not by the plant stopping.
+The regulatory sequence, as SELC tells it: in August 2024 the Shelby County Health Department declined to require permits for the Colossus 1 turbines and referred the question to EPA; EPA later issued a rule stating that it has always treated temporary turbines as stationary sources requiring permits; on 15 June 2026 the Department of Justice filed to intervene and dismiss the citizen suit, citing national security. In October 2026 the US District Court for the Northern District of Mississippi denied the DOJ's attempt to dismiss the suit (while allowing it to intervene) and then denied xAI's motion to dismiss, holding that "the Plant is not a 'mobile source'" and is not exempt from Clean Air Act permitting. The preliminary-injunction motion was still undecided at 30 October 2026.
 
 ## Key Data
 
 | Metric | Value | Source in record |
 |--------|-------|------------------|
-| Colossus 1 turbines installed without permits | 35 (33 observed operating) | SELC aerial survey and thermal camera |
-| Colossus 1 permanent replacement turbines | 15, permitted, with pollution controls | After 60-day notice on behalf of NAACP |
-| Colossus 2 turbines | 27, unpermitted at time of filing | Earthjustice case page |
-| Colossus 2 turbine capacity | up to 495 MW | |
-| Southaven site on-site generation | ~1.2 GW, incl. refurbished jet engines | |
-| Colossus 1 planned grid connection | 300 MW | |
-| Planned permanent Southaven plant | 41 stationary turbines, about 1.2 GW | PSD permit issued 2026-03-11 (per the Mississippi Agreed Order) |
-| Temporary Southaven fleet, July 2026 | 69 turbines, 1,775.7 MW nameplate; 14 with SCR | Mississippi Agreed Order 7739-26 (see 027) |
-| NOx, potential annual | >1,700 tons | Colossus 2 turbines |
-| Fine particulate matter | up to 180 tons/yr | |
-| Carbon monoxide | 500 tons/yr | |
-| Formaldehyde | 19 tons/yr | |
-| Colossus 1 operations began | June 2024 | |
-| Colossus 2 operations began | late 2024 | |
-| Notice of intent to sue | February 2026 | |
-| DOJ brief supporting continued operation | 2026-06-15 | National-security rationale |
-| Legal basis | Clean Air Act citizen suit, 42 U.S.C. § 7604 | N.D. Miss. |
+| Colossus 1 unpermitted turbines | as many as 35 | SELC, April 2026 |
+| Colossus 1 turbines permitted after notice of intent | 15 | SELC |
+| Colossus 1 data-centre size | 300 MW, to be served from the grid with turbines as backup | SELC attorney, Tech Policy Press interview |
+| Colossus 2 data-centre size | 1,200 MW | Same interview |
+| Colossus 2 turbines named in the April 2026 suit | 27, up to 495 MW | SELC; Earthjustice case page |
+| Potential to emit, 27 turbines (April 2026) | NOx >1,700 t/yr; PM2.5 up to 180 t/yr; CO 500 t/yr; formaldehyde 19 t/yr | SELC and Earthjustice case pages |
+| Potential to emit, plant as described in October 2026 | NOx >5,000 t/yr; PM2.5 >400 t/yr; formaldehyde >47 t/yr | Earthjustice press releases, 2026-10-20 and 2026-10-30 |
+| Shelby County Health Department referral to EPA | August 2024 | SELC attorney interview |
+| DOJ motion to intervene and dismiss | filed 2026-06-15 | Tech Policy Press note, linking the filing |
+| DOJ dismissal attempt denied | October 2026 (press release 2026-10-20); Fifth Circuit had denied a stay | Earthjustice |
+| xAI motion to dismiss denied | October 2026 (press release 2026-10-30) | Earthjustice, quoting the order |
+| Legal basis | Clean Air Act citizen suit | N.D. Miss. |
 
 ## Methodology
 
-Facts are drawn from litigation filings, agency correspondence and SELC's own aerial and thermal-imaging surveys of the sites. Emissions figures are *potential to emit* — the regulatory construct of maximum permissible annual emissions at design capacity — not measured stack emissions. Actual emissions depend on run hours and are not reported.
+Facts are drawn from the litigants' own case pages and press releases, an SELC attorney's account in a recorded interview, and SELC's aerial and thermal imaging of the sites. Emissions figures are *potential to emit*, the regulatory maximum at design capacity, not measured stack emissions. The October 2026 figures are larger than the April ones because the plant grew; the press releases do not state the turbine count behind them.
 
 ## Limitations and conflicts
 
-Both sources are litigants or allied advocacy organisations arguing the case; every figure here is an adversarial party's characterisation. The underlying permits, the Shelby County Health Department permit numbers and conditions, the EPA rule text, and the DOJ brief were not retrieved directly — epw.senate.gov, Reuters and selc.org all refused automated retrieval, and the permits are not posted in machine-readable form. Turbine counts are inconsistent across sources (SELC describes 62 turbines across both campuses; a separate report claims 59 unpermitted turbines at Colossus 2 against the 27 in the Earthjustice filing), and no count here is independently confirmed. xAI's own position is not represented because the company has not published one. Treat capacity figures as indicative and emissions figures as regulatory potential-to-emit, and source any quantitative claim to the permit documents before publication.
+Both organisations are counsel for the plaintiffs; every figure here is an adversarial party's characterisation. The court orders were read only as quoted in Earthjustice's releases; the orders, the DOJ brief, the EPA rule text and the Shelby County permits were not retrieved. The 300 MW and 1,200 MW data-centre sizes come from an attorney speaking in an interview, not from a filing. xAI's position is not represented. Turbine counts differ across sources and dates (27 in the April 2026 complaint, 69 in the July 2026 state order), because the fleet grew.
 
 ## Relation to existing corpus
 
-On-site generating capacity at the Memphis campus is about 1.2 GW. The sequence at Colossus 1 ran
-35 unpermitted temporary turbines, later replaced by 15 permitted permanent units. Planned grid
-connection covers 300 MW against 1,200 MW of on-site generation. The DOJ intervened on xAI's side
-in June 2026 on national-security grounds.
+A satellite measurement of the Southaven plant's NOx is in `026-gauld-2026-satellite-nox-colossus-2-southaven.md`, and the regulator's turbine list in `027-mdeq-spacex-2026-southaven-69-turbines-agreed-order-s1.md`. The complaint and injunction brief are covered in `../community/022-naacp-xai-2026-memphis-turbines-clean-air-act.md`, and Reuters' analysis of the turbines in `../community/029-reuters-2026-xai-turbines-unpermitted-analysis.md`. The court's October 2026 holding that the plant is not a mobile source runs against the premise of Mississippi's July order in 027, which treated the temporary units as mobile sources.
 
-A satellite measurement of the Southaven plant's NOx is in `026-gauld-2026-satellite-nox-colossus-2-southaven.md`. Emissions and air-quality figures for this dispute are in
-`../community/022-naacp-xai-2026-memphis-turbines-clean-air-act.md`, which draws on the complaint
-(N.D. Miss. 3:26-cv-00074-MPM-JMV) and the preliminary-injunction brief.
-
-This is the concrete counter-case to `013-rollinson-2025-offgrid-hyperscale-feasibility.md`, which
-models off-grid hybrid renewables as beating the grid on cost and emissions. The largest off-grid
-AI campus built to date chose unabated gas, sited in a community with pre-existing air-quality
-burden, and the binding constraint proved to be permitting rather than economics.
+This is the built counter-case to `013-rollinson-2025-offgrid-hyperscale-feasibility.md`, which models off-grid hybrid renewables beating the grid on cost and emissions. The off-grid AI campus actually built chose unabated gas, and the dispute that followed turned on air permitting rather than on cost.
 
 ---
-Retrieved: 2026-09-19
-Search: Serper "xAI Memphis gas turbines permit Title V emissions 2026 Shelby County"; "SELC xAI Memphis turbines Clean Air Act appeal 2026 permit megawatts"
+Retrieved: 2026-12-10
+Search: Earthjustice case page and two October 2026 press releases via Jina Reader; SELC page via Exa /contents; Tech Policy Press interview via Jina Reader

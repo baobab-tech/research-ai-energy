@@ -43,8 +43,9 @@ and CADF after rejecting cross-sectional independence.
 
 ## Limitations and conflicts
 
-Authors are at Chinese universities; no funding statement or conflict is apparent in the article. No
-industry involvement is declared.
+Authors are at China University of Petroleum (Qingdao) and Xinjiang University. The work is funded by the Shandong Provincial
+Department of Education Youth Innovation Team Project (2023RW015) and the National Natural Science Foundation of China
+(71874203). No industry involvement is declared.
 
 The identification is internal-instrument GMM on a macro panel, which does not establish causality. Robot
 density and environmental performance are both outcomes of national income and industrial composition, and
@@ -72,5 +73,5 @@ which is why the size of these coefficients matters when the paper is cited as c
 data-centre demand growth.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1057/s41599-024-03520-5, open-access PDF at nature.com

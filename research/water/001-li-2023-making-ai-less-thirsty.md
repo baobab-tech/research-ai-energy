@@ -41,7 +41,7 @@ Scope-2 numbers are location-based, not market-based: renewable purchase agreeme
 
 ## Limitations and conflicts
 
-Funded by NSF (CCF-2324916 to Li and Ren; ECCS-2152357 and CCF-2324915 to Islam). All authors are academic; no industry funding or affiliation is declared.
+Funded by NSF (CCF-2324916 to Li and Ren; ECCS-2152357 and CCF-2324915 to Islam), as stated in the CACM version; the arXiv v5 text carries no funding statement. All authors are academic; no industry funding or affiliation is declared.
 
 Nothing here is measured. The chain runs from a third-party training-energy estimate, through self-reported and in several cases projected corporate PUE and WUE values, to a literature EWIF. The 0.004 kWh per-request assumption is the weakest link and is acknowledged as such. The 700,000 L figure attaches to Microsoft's US fleet average, which the authors state is among the lowest on-site WUE in the industry, so a colocation deployment would be several times higher. The US EWIF used (3.142 L/kWh) is lower than the 4.35 L/kWh in the 2024 LBNL data centre report and lower than Meta's self-reported 3.70 L/kWh, biasing the scope-2 term downward. Water discharged and returned is not consumption, so withdrawal figures are substantially larger than the consumption figures reported here.
 
@@ -51,6 +51,8 @@ The peer-reviewed version of this work is `research/water/018-li-2025-cacm-ai-wa
 
 The 2.2 mL on-site figure is the like-for-like comparison against Google's 0.26 mL per median Gemini prompt in `research/water/017-google-2025-gemini-water-measurements.md`, since both are scope-1 cooling water. The 16.9 mL total is not comparable to 0.26 mL. `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md` quantifies this: putting Google's figure on a boundary-complete basis gives 0.725 mL, and a long Gemini prompt reaches 28 mL, inside the range implied here.
 
+`research/ghg/012-li-2023-making-ai-less-thirsty-water-numbers.md` writes up the same paper for a different finding: the conflict between carbon-optimal and water-optimal training schedules and the location-based recomputation of LaMDA's emissions. This file covers the water quantities.
+
 ---
-Retrieved: 2026-09-19
-Search: arXiv PDF https://arxiv.org/pdf/2304.03271v5 (and v1 for the original wording), full text via pdftotext
+Retrieved: 2026-12-10
+Search: arXiv API id_list=2304.03271 (latest v5, 2025-03-26); arXiv PDF https://arxiv.org/pdf/2304.03271v5 (and v1, v4 for earlier wording), full text via pdftotext; CACM author copy https://crystal.uta.edu/~mislam/pdfs/2025_CACM.pdf for funding

@@ -1,7 +1,7 @@
 # Water Withdrawn to Generate Data-Centre Electricity in Seven US States: 3.4 Trillion Gallons in 2024, Projected 4.1-7.6 Trillion by 2030
 
 **Topic:** Water — off-site (scope-2-equivalent) water embedded in purchased electricity; siting relative to water stress
-**Source:** Ceres, 2026
+**Source:** Ceres (lead authors Kirsten James, Joelle Young Patil, Benjamin Jacobson, Shama Perveen), 2026
 **Type:** NGO/investor-network report
 **URL:** https://www.ceres.org/resources/reports/water-behind-the-watts-the-hidden-risk-of-powering-data-centers
 **PDF:** https://www.ceres.org/download/6489292d-d4a5-476c-874f-72e0c8c49c22
@@ -42,7 +42,7 @@ Explicitly out of scope: consumption (as opposed to withdrawal), water source, s
 
 ## Limitations and conflicts
 
-Ceres is an investor-advocacy non-profit; the report is written to move corporate and utility disclosure practice, and the framing ("hidden risk") is advocacy framing. Three methodological caveats matter more than the framing:
+Ceres is an investor-advocacy non-profit. The report was funded by Omidyar Network, the Park Foundation, the Sobecki Family Foundation, the Swiss Agency for Development and Cooperation and the Walton Family Foundation, and reviewed by Bluerisk; no industry funding is declared. The report is written to move corporate and utility disclosure practice, and the framing ("hidden risk") is advocacy framing. Three methodological caveats matter more than the framing:
 
 1. **Withdrawal ≠ consumption.** The 3.4 trillion gallon headline is withdrawal. With hydropower at ~78% of study-area withdrawals and once-through thermal cooling returning most of what it takes, the consumptive figure is smaller by a large and unstated factor. The 12x-LA-Phoenix-DC comparison sets a withdrawal number against municipal *use* figures, which is not like-for-like.
 2. **State-boundary attribution.** Assuming data centres draw from their own state's generation mix ignores interstate transmission and contracted generation.
@@ -52,8 +52,8 @@ The report gives no separate quantification of on-site cooling water for the sam
 
 ## Relation to existing corpus
 
-No direct overlap — the corpus has no source on off-site/scope-2-equivalent water at all. Complements `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md`, which makes the same boundary argument at per-query scale on a consumption basis. Supplies the siting evidence the index lists as absent. Names the only two operators found disclosing embedded generation water: Meta (discloses embedded water consumption in purchased electricity, including contracted renewables, and reports avoided consumption) and CyrusOne (reports WUE Site plus WUE Source; WUE Source down 67% since 2018, driven by renewable procurement).
+`research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md` gives the consumption-basis national figure behind the 176 TWh and 211-billion-gallon indirect estimate Ceres cites. Complements `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md`, which makes the same boundary argument at per-query scale on a consumption basis. Names the only two operators found disclosing embedded generation water: Meta (discloses embedded water consumption in purchased electricity, including contracted renewables, and reports avoided consumption) and CyrusOne (reports WUE Site plus WUE Source; WUE Source down 67% since 2018, driven by renewable procurement).
 
 ---
-Retrieved: 2026-09-19
-Search: direct fetch of Ceres report named in task brief; PDF text extracted with pdftotext
+Retrieved: 2026-12-10
+Search: direct fetch of PDF https://www.ceres.org/download/6489292d-d4a5-476c-874f-72e0c8c49c22 (dated August 2026); text extracted with pdftotext -layout

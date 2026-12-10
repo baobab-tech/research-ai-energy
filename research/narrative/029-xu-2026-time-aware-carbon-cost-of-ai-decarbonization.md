@@ -36,5 +36,5 @@ Preprint of an 8-page conference paper; the contribution is a framework plus dec
 No direct overlap. Complements `narrative/023-okeeffe-brander-2026-avoided-emissions-methodology-comparison.md`: that paper shows existing protocols disagree on what to calculate; this one adds a component — the temporal profile of AI-induced emissions — that none of them includes.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv `all:"avoided emissions"`, submissions since 2025-09; full PDF retrieved and text-extracted

@@ -57,5 +57,5 @@ The comparison assumes AI output substitutes for human output at equal quality a
 The 0.382 gCO2e operational term used here for a ChatGPT query is about 2.5x the 0.15 gCO2e that the 0.31 Wh median per-query energy of `research/ghg/026-oviedo-2026-per-query-inference-energy.md` implies at 480 gCO2e/kWh, despite that later figure being full-node and PUE-inclusive while this one is an informal estimate. The remaining 1.84 g of the 2.2 g total is the assumed monthly-retraining term, not inference. The 150 kgCO2e embodied-GPU placeholder used here is the same figure `research/ghg/027-schneider-2025-tpu-lifecycle-embodied-emissions.md` identifies as 1.5-4x too low for measured AI accelerators, which does not change this paper's conclusion that embodied emissions are minor per query. Its per-task framing is the position `research/frugal/026-wright-2025-compute-energy-carbon-efficiency.md` argues against, on the ground that per-task gains do not constrain system-level totals.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1038/s41598-024-54271-x; PDF from nature.com extracted locally

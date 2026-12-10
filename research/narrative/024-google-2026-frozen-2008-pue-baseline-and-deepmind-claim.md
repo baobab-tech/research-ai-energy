@@ -1,4 +1,4 @@
-# Google's operational avoided-emissions counterfactual freezes its 2008 PUE for seventeen years; the DeepMind 40% cooling claim has never been published or verified
+# Google's operational avoided-emissions counterfactual freezes its 2008 PUE for seventeen years; the DeepMind 40% cooling claim rests on a 2016 blog post and has not been independently verified
 
 **Topic:** narrative — counterfactual construction in operational efficiency claims; status of the canonical AI-cooling deployment
 **Source:** Google, 2026 (*Google 2026 Environmental Report*); Google DeepMind, 2016 (blog post)
@@ -11,7 +11,7 @@
 
 Google's claim that data centre energy efficiency avoided approximately 2.9 million tCO2e in 2025 rests on a counterfactual in which its fleet-wide PUE stays at the 2008 value of 1.21 for seventeen years. The footnote states the assumption explicitly: "This baseline assumes that our PUE would have remained the same without our efficiency improvements," and adds "We assume additional energy consumption in the baseline scenario would not have been matched with additional clean energy procurement" — a second assumption that inflates the result by applying a dirtier grid factor to the counterfactual than to the actual.
 
-Separately, the canonical AI-for-climate deployment case — DeepMind's 2016 claim of "a 40 percent reduction in the amount of energy used for cooling" and "a 15 percent reduction in overall PUE overhead" — was announced on a corporate blog, on one live data centre, with results shown for "a typical day of testing." The post promised "an upcoming publication" that describes the rollout. Ten years on, Google's 2026 Environmental Report does not mention DeepMind, does not attribute any part of its PUE performance to machine-learning cooling control, and does not restate the 40% figure. No independent verification of the claim was located.
+Separately, the canonical AI-for-climate deployment case — DeepMind's 2016 claim of "a 40 percent reduction in the amount of energy used for cooling" and "a 15 percent reduction in overall PUE overhead" — was announced on a corporate blog, on one live data centre, with results shown for "a typical day of testing." The post promised "an upcoming publication" that describes the rollout. Ten years on, Google's 2026 Environmental Report mentions DeepMind once, for its cyclone forecasting model; it does not attribute any part of its PUE performance to machine-learning cooling control, and does not restate the 40% figure. No independent verification of the claim was located.
 
 ## Key Data
 
@@ -44,8 +44,8 @@ Note also what is absent: the 2026 report's single case where AI's own compute c
 
 ## Relation to existing corpus
 
-Complements `narrative/022-google-2026-enabled-emissions-41mt.md`, which covers the separate product-enabled 41 Mt claim from the same report. No other overlap; the DeepMind cooling claim was not present anywhere in the repository.
+Complements `narrative/022-google-2026-enabled-emissions-41mt.md`, which covers the separate product-enabled 41 Mt claim from the same report. `washing/018-google-2026-market-vs-location-based-gap.md` treats the >58 Mt operational avoided-emissions total as a whole against the Scope 2 method gap; this file covers the PUE line inside it and its frozen baseline. The DeepMind cooling claim is held nowhere else in the repository.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "DeepMind data centre cooling 40% claim independently verified"; full text extraction of the Google 2026 Environmental Report PDF, endnotes 148–153

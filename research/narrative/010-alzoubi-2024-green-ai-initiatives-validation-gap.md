@@ -35,8 +35,8 @@ The reliance on vendor material is stated by the authors, not inferred, and it d
 
 ## Relation to existing corpus
 
-The catalogue's reliance on vendor-stated efficiency percentages is the pattern `narrative/024-google-2026-frozen-2008-pue-baseline-and-deepmind-claim.md` documents in detail for the DeepMind 40% cooling claim, which was never independently verified and which Google's 2026 report does not restate. The authors' finding that most green AI tools await empirical evaluation is the tool-level counterpart to the study-level result in `narrative/028-carmeno-2026-systematic-review-83-percent-positive.md`, where 83% of environmental studies portray AI's impact as positive and 11% consider systemic effects. The same source is written up from a different angle in `narrative/010-alzoubi-2024-green-ai-initiatives-validation-gap.md`.
+The catalogue's reliance on vendor-stated efficiency percentages is the pattern `narrative/024-google-2026-frozen-2008-pue-baseline-and-deepmind-claim.md` documents in detail for the DeepMind 40% cooling claim, which has not been independently verified and which Google's 2026 report does not restate. The authors' finding that most green AI tools await empirical evaluation is the tool-level counterpart to the study-level result in `narrative/028-carmeno-2026-systematic-review-82-percent-positive.md`, where 82% of environmental studies portray AI's impact as positive and 11% consider systemic effects.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1016/j.jclepro.2024.143090; ScienceDirect blocked, full text obtained from the AMULET project repository copy and extracted locally

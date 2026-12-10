@@ -5,10 +5,11 @@
 **Type:** government releases (primary for the orders) and journalism (secondary for the survey records)
 **URL:** https://www.texastribune.org/2026/10/14/texas-data-centers-water-use-penalties-enforcement/
 **Published:** 2026-10-14
+**Source note:** TWDB, *How the TWDB Tracks and Plans for Digital Infrastructure Facility Water Use in Texas* (October 2026), https://www.twdb.texas.gov/waterplanning/rwp/education/Planning_and_Tracking_Digital_Infrastructure_Water_Use.pdf; TWDB survey page https://www.twdb.texas.gov/waterplanning/waterusesurvey/digitalinfrastructure.asp
 
 ## Finding
 
-The TWDB's annual water-use survey is the state's only systematic record of data-centre water use, and most data centres have not returned it. Records obtained by the Tribune identify 334 facilities for 2020-2025, of which 101 submitted at least once and 233 never did. In 2025, 329 facilities were surveyed and about 30% responded; the 97 that completed it reported 1.4 billion gallons combined. The board said it lacked sufficient data to include data-centre use in its 2027 state water plan. Between 14 September and 15 October 2026 the Governor and Attorney General ordered enforcement, a permitting halt and 156 demand letters.
+The TWDB's annual water-use survey is the state's only systematic record of data-centre water use, and most data centres have not returned it. Records obtained by the Tribune identify 334 facilities for 2020-2025, of which 101 submitted at least once and 233 never did. In 2025, 329 facilities were surveyed and about 30% responded; the 97 that completed it reported 1.4 billion gallons combined. The board states in its own October 2026 note that facility data were insufficient to include digital-infrastructure water use in the 2026 regional plans and 2027 State Water Plan demand projections. Between 14 September and 15 October 2026 the Governor and Attorney General ordered enforcement, a permitting halt and 156 demand letters.
 
 ## Key Data
 
@@ -36,7 +37,7 @@ The TWDB's annual water-use survey is the state's only systematic record of data
 
 ## Methodology
 
-The survey figures are the Tribune's reading of TWDB records for 2020-2025; the records themselves were not retrieved here. The orders were read from the Governor's and Attorney General's own releases. The Tribune states that the survey is mailed to thousands of public water systems and industrial facilities and that data centres have said some did not receive it.
+The survey figures are the Tribune's reading of TWDB records for 2020-2025; the records themselves were not retrieved here. The orders were read from the Governor's and Attorney General's own releases. The TWDB note states how the survey records this use: facilities buying from public water systems are reported by the utility as municipal commercial use, self-supplied facilities report directly and are counted as manufacturing, and from the 2025 survey (2024 water use) the board tracks data-centre direct use separately within manufacturing where available. Indirect water sits in the power-generation sector. The survey goes to about 8,000 water systems and industrial facilities. The Tribune states that the survey is mailed to thousands of public water systems and industrial facilities and that data centres have said some did not receive it.
 
 ## Limitations and conflicts
 
@@ -47,5 +48,5 @@ The compliance counts rest on one newsroom's records request and are not publish
 A state-level counterpart to `research/water/034-crs-2026-data-centers-water-faq.md`, which finds no federal agency has measured data-centre water: here a state does measure it by survey and receives responses from under a third of facilities. Shows the regulator-visibility gap also recorded for the Delaware basin in `research/water/040-drbc-2026-delaware-basin-data-centre-tracking.md`. Texas SB 6 is covered in `research/policy/021-texas-2025-sb6-large-load-curtailment.md`; this file holds only the water-reporting instruments.
 
 ---
-Retrieved: 2026-10-25
-Search: Serper web search "Texas data center water use penalties enforcement" (2026-10); Tribune article and the four primary releases (gov.texas.gov and texasattorneygeneral.gov) fetched via Jina Reader
+Retrieved: 2026-12-10
+Search: Serper web search "Texas data center water use penalties enforcement" (2026-10); Tribune article and the four primary releases (gov.texas.gov and texasattorneygeneral.gov) fetched via Jina Reader; 2026-12-10 re-pull added the TWDB digital-infrastructure survey page and October 2026 planning note (Serper "Governor Abbott directs Texas Water Development Board data center water use survey enforce September 2026")

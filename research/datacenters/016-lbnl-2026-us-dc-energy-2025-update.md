@@ -4,12 +4,12 @@
 **Source:** Smith, S.J., Hubbard, A., Newkirk, A., Ganeshalingam, M., Holecek, B., Sartor, D., Mills, M., Shehabi, A. — Lawrence Berkeley National Laboratory, 2026 (LBNL-2001758)
 **Type:** agency report (peer reviewed, DOE national laboratory)
 **URL:** https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update
-**Source note:** DOE landing page, verified 200). Full PDF retrieved and text-extracted from https://www.rtoinsider.com/wp-content/uploads/2026/06/data-center-energy-usage-2025-update.pdf (verified 200). Canonical identifiers printed on the report's own cover page: eScholarship permalink https://escholarship.org/uc/item/33m6w3x0 and DOI https://doi.org/10.71468/P1RP4F — both return HTTP 403 to automated retrieval.
+**Source note:** DOE landing page. Full PDF retrieved and text-extracted from https://www.rtoinsider.com/wp-content/uploads/2026/06/data-center-energy-usage-2025-update.pdf (verified 200). Canonical identifiers printed on the report's own cover page: eScholarship permalink https://escholarship.org/uc/item/33m6w3x0 and DOI https://doi.org/10.71468/P1RP4F — both return HTTP 403 to automated retrieval.
 **Published:** 2026-06-18
 
 ## Finding
 
-The successor to the 2024 Shehabi et al. report revises the 2024 US data-centre total *down* to 192 TWh (4.7% of US electricity) while revising the forward path *up*: a Reference Case of 649 TWh in 2030, 11.8% of forecast US electricity. The downward revision of history comes from lower reported 2023-2024 GPU shipments and reduced AI-inference server power assumptions. The report also does the conversion most buildout reporting skips: applying an assumed 50% average interconnection-capacity utilisation, the 2030 Reference Case corresponds to 148 GW of grid interconnection capacity, i.e. 17.4 GW/year of new capacity from 2024. That figure is roughly one-third of the large-load interconnection requests sitting in ERCOT's queue alone (see 017), which quantifies how far requested capacity exceeds modelled need.
+The successor to the 2024 Shehabi et al. report revises the 2024 US data-centre total *down* to 192 TWh (4.7% of US electricity) while revising the forward path *up*: a Reference Case of 649 TWh in 2030, 11.8% of forecast US electricity. The downward revision of history comes from lower reported 2023-2024 GPU shipments and reduced AI-inference server power assumptions. The report also does the conversion most buildout reporting skips: applying an assumed 50% average interconnection-capacity utilisation, the 2030 Reference Case corresponds to 148 GW of grid interconnection capacity, i.e. 17.4 GW/year of new capacity from 2024. By the excerpt author's arithmetic, that is roughly one-third of the ~474 GW of large-load requests in ERCOT's queue alone (017), which shows how far requested capacity exceeds modelled need.
 
 ## Key Data
 
@@ -39,12 +39,16 @@ The PUE treatment is where the metric's blind spot shows in the authors' own num
 
 ## Limitations and conflicts
 
-Funded by the DOE Industrial Technologies Office under Contract DE-AC02-05CH11231. Input shipment data are purchased from commercial analysts (Omdia, S&P Global, IDC) and are not independently auditable. Manufacturer and data-centre-operator experts reviewed the assumptions, which imports industry judgement into a government estimate. Crypto mining is excluded, so this is not a total-facility number. The 50% interconnection utilisation assumption is explicitly acknowledged as poorly documented ("Current utilization of interconnection capacity is not well documented but is estimated to be around 50%") and it drives the entire 148 GW figure linearly — at 70% utilisation the same energy implies ~106 GW. The authors state that uncertainty in PUE values, included in the 2024 Report, is *not* carried into this update's uncertainty range.
+Funded by the DOE Industrial Technologies Office under Contract DE-AC02-05CH11231. Input shipment data are purchased from commercial analysts (Omdia, S&P Global, IDC) and are not independently auditable. Manufacturer and data-centre-operator experts reviewed the assumptions, which imports industry judgement into a government estimate. Crypto mining is excluded, so this is not a total-facility number. The 50% interconnection utilisation assumption is explicitly acknowledged as poorly documented ("Current utilization of interconnection capacity is not well documented but is estimated to be around 50%") and it drives the entire 148 GW figure linearly — at 70% utilisation the same energy implies ~106 GW (excerpt author's arithmetic). The authors state that uncertainty in PUE values, included in the 2024 Report, is *not* carried into this update's uncertainty range.
 
 ## Relation to existing corpus
 
-**Supersedes `../water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`** (LBNL-2001637, the 2024 Report). This is its official successor by the same group. Where they differ, cite this one: the 2023 figure of 176 TWh is revised down (2024 is now 192 TWh, and the report states revised historical values fall slightly below the 2024 Report), the 2028 range of 325-580 TWh is replaced by a 464 TWh Reference Case, and the horizon extends to 2030. Keep the 2024 Report for the historical 2014-2018 series and for the fact that the inflection was identified in 2024. Directly contradicts `015-setyo-2025-dc-energy-efficiency-thermal-review.md`, which reports an average PUE of 2.23 "much worse than hyperscaler claims"; LBNL's US fleet-weighted figure is 1.45 for 2024. The two are not measuring the same population (Setyo et al. average across published studies including small legacy facilities; LBNL weights by energy, so hyperscale dominates). Provides the national denominator missing from `012-lei-2025-us-small-midsize-dc-cbecs.md`.
+Successor to the 2024 LBNL report by the same group, held as `../water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`. This report states that its revised historical values fall slightly below the 2024 Report's estimates, that 2024 now sits at the low end of the earlier range, and that its 2028 Reference Case of 464 TWh falls in the middle of that range; the 2024 Report gave 6.7% to 12.0% of US electricity by 2028. The 2024 Report remains the source for the 2014-2018 historical series and for its water estimates.
+
+Not comparable with `015-setyo-2025-dc-energy-efficiency-thermal-review.md`, whose PUE of 2.23 is the reciprocal of a mean of six undated power breakdowns; LBNL's 1.45 for 2024 is a modelled national figure weighted by energy, so hyperscale dominates it. Provides the national context missing from `012-lei-2025-us-small-midsize-dc-cbecs.md`.
+
+The same report's 50% interconnection-utilisation estimate is cited in `023-verrus-2026-pue-critique-pux.md`, and its High Inference Energy sensitivity is the corpus's clearest case of energy rising with PUE unchanged.
 
 ---
-Retrieved: 2026-09-19
-Search: Serper "LBNL 2024 United States Data Center Energy Usage Report PUE" → full PDF text extraction
+Retrieved: 2026-12-10
+Search: full PDF from the RTO Insider-hosted copy, extracted with pdftotext; numbers checked against the text

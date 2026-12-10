@@ -4,6 +4,7 @@
 **Source:** Public Utility Commission of Oregon, Order No. 26-154, Docket UM 2377 (Investigation into Marginal Cost Study Treatment of Costs for Large Customers and Further Modifications to Portland General Electric Company's Rule C and Rule I)
 **Type:** regulatory decision / primary legal document
 **URL:** https://apps.puc.state.or.us/orders/2026ords/26-154.pdf
+**Source note:** reconsideration order: https://apps.puc.state.or.us/orders/2026ords/26-309.pdf ; docket record: https://apps.puc.state.or.us/edockets/DocketNoLayout.asp?DocketID=24470 ; PUC biennial POWER Act report (September 2026): https://www.oregon.gov/puc/forms/Forms%20and%20Reports/2026%20POWER%20Act%20Legislative%20Report.pdf
 **Published:** 2026-05 (entered 7 May 2026; 77 pages)
 
 ## Finding
@@ -36,6 +37,10 @@ Oregon is a partial exception to the pattern that US data-centre instruments are
 | Cost-allocation mechanism | Peak Growth Modifier, allocating growth-related fixed generation and transmission by class contribution to system peak growth, with allocations indefinite; plus direct assignment of any transmission asset built to serve a single customer | PGE's proposed 3-to-10-year sunset rejected; weather normalised to 1-in-20-year conditions in base and growth years |
 | Reporting | Annual PGE report on Schedule 96, aggregated public and anonymised disaggregated: customer count, location, type, capacity, total energy usage, peak demand, flexibility actions | Water usage excluded |
 | Dates | Tariffs filed by 3 June 2026, effective 10 June 2026; first annual report 1 June 2027; rehearing within 60 days | |
+| Reconsideration, Order 26-309 (31 August 2026) | Queue, 1 cent/kWh surcharge, 90 percent minimum demand, exceedance penalty and reporting upheld; Amazon's application denied; exit fee to be adjusted where, as applied, it recovers more than stranded costs; Schedule 89 and 90 minimum demand and exceedance penalties sent to PGE's rate case UE 473; new tariffs due 15 September 2026 | Applications by Amazon Data Services, Data Center Coalition, AWEC and Verrus |
+| Judicial review | AWEC petitioned the Oregon Court of Appeals for review of Orders 26-309, 26-154 and 26-239 | UM 2377 docket listing |
+| Rate effect reported by the PUC | Data centres on PGE's system: average rate increase of 29 percent; residential −1.3, commercial −2.1, industrial −1.4 percent | PUC biennial POWER Act report, after compliance Order 26-239 (10 July 2026); PUC statement, method not given |
+| Data-centre share of IOU load | Roughly 15 percent now, 25 percent by 2030 | PUC estimate, biennial report |
 | Utility bound | Portland General Electric only | Schedule 96, Schedules 89 and 90, and Rules C and I are PGE's |
 
 ## Methodology
@@ -48,7 +53,7 @@ The 90 percent minimum demand level was derived from a record figure, not from p
 
 ## Limitations and conflicts
 
-This is one utility's tariff. It binds PGE, not PacifiCorp or Idaho Power, and the POWER Act's Commission-to-Legislature reporting duty under § 7 remains the only statewide instrument. Existing PGE data-centre contracts are not reopened by the order.
+The reconsideration order answers Amazon's argument that FERC's June 2026 show cause orders conflict with the queue: PGE is not covered by those orders, and FERC "has not yet established any new rules or standards" to harmonise with. This is one utility's tariff. It binds PGE, not PacifiCorp or Idaho Power, and the POWER Act's Commission-to-Legislature reporting duty under § 7 remains the only statewide instrument. Existing PGE data-centre contracts are not reopened by the order.
 
 The queue's force is untested. It has no published scoring rule, no defined evidentiary standard for a "reliable plan of service", and no stated timeline; the Commission left tailored, case-by-case solutions to PGE, having been told at hearing that this was feasible. The Commission also recorded the leakage argument without resolving it: CUB agreed data centres could locate elsewhere in Oregon, raising regional costs for PGE customers without paying PGE, and the Commission answered that the risk "does not obviate our duty to see HB 2021's mandates fulfilled". No emissions accounting accompanies the queue, so whether it reduces emissions anywhere depends on siting behaviour the order does not model.
 
@@ -64,10 +69,12 @@ Figures not confirmable from the order text: the dollar value of the system capa
 
 Qualifies the finding in /Users/olivier/DEV/research-ai-energy/research/policy/024-us-states-2026-data-centre-legislation.md that enacted 2026 US state instruments allocate cost and condition tax benefit without touching emissions, water or efficiency. Oregon's implementation adds a clean-energy condition on grid access while leaving facility-level emissions, efficiency and water untouched, and 024's one-line description of HB 3546 as a rate class plus 10-year minimum contracts understates the implemented terms.
 
+PacifiCorp's Oregon tariff under the same statute, `research/policy/034-or-puc-2026-pacificorp-large-load-tariff.md`, adopts the 1 cent/kWh surcharge and goes further on emissions: incremental resources serving a new large data centre must be non-emitting.
+
 Contrasts with /Users/olivier/DEV/research-ai-energy/research/community/019-pa-puc-2026-large-load-but-for-tariff.md on cost-allocation method. Pennsylvania adopted a strict but-for causation test for network upgrades and rejected a majority-of-benefit test; Oregon rejected a but-for analysis in IRP proceedings and adopted a peak-growth allocator for shared assets, reserving direct assignment for transmission built to serve a single customer. Both attach a long minimum term, minimum demand, collateral and exit fees, and both were contested by the utility: PGE lost on the minimum demand level, the exit fee, the distribution charge and the queue, where Pennsylvania's utilities lost on the allocation test and petitioned for reconsideration.
 
 Places a named order inside the distribution in /Users/olivier/DEV/research-ai-energy/research/community/020-sepa-nccetc-2026-delta-large-load-tariffs.md. Oregon's 20 MW threshold sits below the ~50 MW median, its 10-to-30-year term at the long end of the 10-to-20-year band, and its 90 percent minimum take above the ~80 percent average; the interconnection queue is a form of the concrete flexibility or curtailment pathway that database records in only a quarter of tariffs.
 
 ---
-Retrieved: 2026-09-19
-Search: Order No. 26-154 known as a gap in research/_log.md (PDF exceeds the direct fetch size limit); full text extracted via Jina Reader, https://r.jina.ai/https://apps.puc.state.or.us/orders/2026ords/26-154.pdf; source URL confirmed HTTP 200
+Retrieved: 2026-12-10
+Search: direct download of Order 26-154 (77 pages) and Order 26-309 (35 pages) from apps.puc.state.or.us, text extracted with pdftotext -layout; Serper "Oregon PUC UM 2377 rehearing Order 26-154 PGE Schedule 96 2026"; UM 2377 docket page; PUC biennial POWER Act report PDF

@@ -37,12 +37,12 @@ The paper also traces the GPU lineage: NVIDIA's CUDA release in 2006 and the ado
 
 ## Limitations and conflicts
 
-Preprint, not peer reviewed. The case-study emissions figures are the authors' own extrapolations from vendor marketing claims and press reporting, not from audited production data; if the vendor claims are inflated, so are the derived emissions. The 431.87 kgCO2/barrel EPA factor is for conventional oil applied to Permian shale, which the authors acknowledge understates. The Wood Mackenzie translation (7.8–16.6 GtCO2e/yr) is explicitly presented by the authors as a reductio, not an estimate, and should not be cited as one. IOA cannot attribute causation. Roussilhe is an independent researcher working on ICT environmental footprints with a consistently critical prior; Mitra is at the University of Edinburgh. No funding statement is present.
+Preprint, not peer reviewed. The case-study emissions figures are the authors' own extrapolations from vendor marketing claims and press reporting, not from audited production data; if the vendor claims are inflated, so are the derived emissions. The 431.87 kgCO2/barrel EPA factor is for conventional oil applied to Permian shale, which the authors acknowledge understates. The Wood Mackenzie translation (7.8–16.6 GtCO2e/yr) is explicitly presented by the authors as a reductio, not an estimate, and should not be cited as one. IOA cannot attribute causation. Roussilhe and Dromard are at Hubblo, a Paris consultancy working on ICT environmental footprints; Roussilhe has a consistently critical prior. Mitra is at the University of Edinburgh. The authors declare no conflict of interest; no funding statement is present.
 
 ## Relation to existing corpus
 
 No direct overlap — the repository contained nothing on AI applied to fossil-fuel extraction. Provides the quantitative counterpart to the conceptual category "AI against sustainability" set out by Kunkel et al., 2026 (https://arxiv.org/abs/2606.23192), which distinguishes AI's own footprint, AI for sustainability, and the environmental harm of AI's applications.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv `all:"avoided emissions"`, submissions since 2025-09; full PDF retrieved and text-extracted

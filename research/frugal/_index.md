@@ -1,6 +1,6 @@
 # Frugal AI Index
 
-18 excerpts, every one verified against its source. Summary in [README.md](README.md).
+26 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -10,15 +10,23 @@
 | 012 | [Stojkovic et al., 2025](012-stojkovic-2025-dynamollm-energy-efficient-inference.md) | Reconfiguring an H100 serving cluster cut measured LLM inference energy 42% over a fixed-configuration baseline, with headline savings of 53% reported from simulation |
 | 013 | [Hua et al., 2025](013-hua-2025-photonic-accelerator-ultralow-latency.md) | A 16,000-component photonic accelerator measures 2.38 TOPS/W including lasers, which is no better than a contemporary GPU; its demonstrated advantage is latency, not energy |
 | 014 | [Pazos et al., 2025](014-pazos-2025-silicon-transistor-neuromorphic.md) | Two standard 180 nm transistors reproduce neuron and synapse behaviour where CMOS circuits need 24, at a firing energy of 415 pJ per micrometre and with no neural network built |
-| 016 | [Kachris, 2025](016-kachris-2025-hardware-accelerators-llm-survey.md) | A survey of 27 transformer accelerators finds energy-efficiency claims spanning 3.1x to 10,000x, each against a different baseline, and none of the ASIC results measured on fabricated silicon |
+| 016 | [Kachris, 2025](016-kachris-2025-hardware-accelerators-llm-survey.md) | A survey of 26 transformer accelerators finds energy-efficiency claims spanning 3.1x to 10,000x, each against a different baseline, and none of the ASIC results measured on fabricated silicon |
 | 017 | [Oviedo et al., 2026](017-oviedo-2026-production-inference-energy-test-time-scaling.md) | Production-scale LLM inference modelled at 0.31 Wh median per query, rising 13x under test-time scaling |
 | 018 | [Morrison et al., 2026](018-morrison-2026-olmo3-reasoning-posttraining-17x.md) | Post-training a reasoning model cost 17x the datacenter energy of its instruction-tuned twin; 82% of total compute was never-released development |
-| 019 | [Manya et al., 2026](019-manya-2026-reasoning-vs-nonreasoning-consumer-energy.md) | Reasoning modes estimated at 15–20x the per-query energy of non-reasoning modes for tasks where the non-reasoning answer was judged sufficient |
+| 019 | [Manya et al., 2026](019-manya-2026-reasoning-vs-nonreasoning-consumer-energy.md) | Reasoning modes of ten commercial models estimated at 15–20x the per-query energy of non-reasoning modes, from response time multiplied by an assumed power factor per model |
 | 020 | [Zhai et al., 2026](020-zhai-2026-reasoning-redundancy-structural.md) | 61–93% of reasoning steps in frontier chain-of-thought traces can be truncated without changing the answer, and the paper proves this is structural |
-| 021 | [Delavande et al., 2026](021-delavande-2026-quantization-batching-serving-energy.md) | INT8 quantisation raised decode energy 2–3x over FP32 on an H100; request arrival shaping cut per-request energy up to 100x |
+| 021 | [Delavande et al., 2026](021-delavande-2026-quantization-batching-serving-energy.md) | INT8 quantisation raised decode energy 2–3x over FP32 on an H100; a batching server plus fixed request spacing cut per-request energy up to 100x against a sequential baseline |
 | 022 | [Dutta et al., 2026](022-dutta-2026-speculative-decoding-energy.md) | Speculative decoding saved 2.51x energy in the best case and cost 1.6x more in the worst; the sign depends on the dataset |
 | 023 | [Alfarizy et al., 2026](023-alfarizy-2026-moe-sparsity-edge-energy.md) | MoE sparsity did not deliver its FLOP advantage in energy: an MoE with 1.3B active parameters used 2.1x the energy per token of a dense 1B model on edge hardware |
 | 024 | [Golden et al., 2026](024-golden-2026-accelerator-competition-idle-power.md) | Measured across seven accelerator families, no platform wins on energy across all workloads, and specialised silicon idles at 30–80% of TDP |
 | 025 | [Chung et al., 2026](025-chung-2026-inference-energy-diagnosis-variance.md) | Across 46 models and 1,858 configurations on H100 and B200, task type alone changes inference energy 25x and GPU utilisation another 3–5x |
 | 026 | [Wright et al., 2025](026-wright-2025-compute-energy-carbon-efficiency.md) | Compute efficiency does not imply energy efficiency, and neither implies carbon efficiency |
 | 027 | [Luccioni et al., 2024](027-luccioni-2024-power-hungry-processing.md) | Image generation draws 2.907 kWh per 1,000 inferences against 0.002 kWh for text classification, a spread of more than 1,450x across ML tasks |
+| 028 | [MLCommons, 2025–2026](028-mlcommons-2025-mlperf-inference-power-fp4-b200.md) | MLPerf Inference power results fell from 337 in v5.0 to none in v6.0 and v6.1; the last LLM submissions, FP4 on 8x B200, imply 0.06–7.7 J per token at the wall |
+| 029 | [Luccioni & Gamazaychikov, 2025](029-hf-2025-ai-energy-score-v2-reasoning.md) | AI Energy Score v2: switching reasoning on raised H100 GPU energy 154–697x for the same model, and 8 of 14 newer non-reasoning models used as much or more energy than similar-sized predecessors |
+| 030 | [Luo et al., 2026](030-luo-2026-agent-energy-full-system-blackwell.md) | LLM coding agents on a two-GPU Blackwell server used 126–1,376 kJ per task; GPU telemetry missed 48–80% of system energy, and switching thinking off cut energy 74% at the same resolve rate |
+| 031 | [Abkin et al., 2026](031-abkin-2026-quantized-agents-energy-per-task.md) | A 4-bit model used 6–16% less energy per token than 8-bit but up to 3.5x more energy per completed agent task, because it needed more tokens and more attempts |
+| 032 | [Zschache & Hartwig, 2026](032-zschache-2026-classical-vs-llm-text-classification.md) | A linear classifier on sentence embeddings beat every zero-shot LLM on a public-administration text task at 0.12 Wh per 189 documents, against 48.66 Wh for the most accurate LLM |
+| 033 | [Lambert & Luccioni, 2026](033-lambert-2026-distillation-end-to-end-energy.md) | Counting teacher-side work, distilling OLMo-2 students from a 32B teacher used 1.2–2.4x the end-to-end energy of plain fine-tuning, and plain fine-tuning dominated at 7B and 13B |
+| 034 | [Siraj & Barbati, 2026](034-siraj-2026-right-sizing-agent-models.md) | Smaller agent models used a tenth of a 27B model's energy per completed 20-step task but up to four times an 8B model's at 100 steps, because failed tasks are repeated |
+| 035 | [ITU-T, 2026](035-itu-2026-l1802-energy-saving-deep-learning.md) | ITU-T L.1802 (07/2026) sets requirements for energy-saving practice in deep learning computing, with no measurement method, metric threshold or reporting obligation |

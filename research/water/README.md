@@ -1,187 +1,74 @@
 # Water
 
-27 excerpts, every one verified against its source. Excerpts 042, 043 and 046 were read from copies the user supplied.
+Water withdrawn and consumed by AI and data centres, on site and at power plants: per-query figures, national totals, basin and utility stress, and corporate and regulatory disclosure. 33 excerpts. Excerpts 042, 043 and 046 were read from copies the user supplied. Excerpt 029 (LBNL 2024) could not be re-retrieved in the December 2026 pass; its figures are as last verified.
 
 [Full index](_index.md)
 
-## Boundaries decide the arguments
+## Established figures
 
-Almost every apparent conflict in this literature is a boundary mismatch:
+| Figure | Boundary | Status | Excerpt |
+|---|---|---|---|
+| 0.26 mL per median Gemini text prompt | On-site consumption only (measured IT energy × fleet WUE 1.15 L/kWh, "ISO WUE Category 2"); May 2025 | Measurement of energy, water derived | [017](017-google-2025-gemini-water-measurements.md) |
+| 0.725 mL for the same prompt | On site plus generation water | Estimate | [027](027-sharma-2026-water-cost-of-intelligence-boundary.md) |
+| 0.002 mL median, 0.97 mL mean per ChatGPT or Codex query, direct | On-site consumption; July 2026; 76% of WUE inputs are regional averages | First-party estimate from metered energy | [053](053-openai-2026-chatgpt-query-direct-indirect-water.md) |
+| 0.91 mL median, 11 mL mean, indirect; 0.55 and 5.7 mL with hydropower at zero | US power plants only | First-party estimate | [053](053-openai-2026-chatgpt-query-direct-indirect-water.md) |
+| About 0.32 mL per "average" ChatGPT query | Not stated | Unsupported executive statement | [047](047-altman-2025-chatgpt-query-water-claim.md) |
+| 2.200 mL scope 1; 14.704 mL scope 2; 16.904 mL total per request | US average; Ireland 7.107 to Washington 47.506 | Model | [001](001-li-2023-making-ai-less-thirsty.md) |
+| GPT-3 training: 5.439 million L, of which 0.708 million on site | Consumption; scope 1+2 | Estimate | [001](001-li-2023-making-ai-less-thirsty.md) |
+| Global AI 2027: 4.2 to 6.6 billion m³ withdrawn, 0.38 to 0.60 billion m³ consumed | About 97% of withdrawal is off-site generation; US-average factors applied globally | Projection | [018](018-li-2025-cacm-ai-water-projections.md) |
+| US data centres 2023: 66 billion L on site, about 800 billion L off site | Consumption; reservoir evaporation counted | Estimate | [029](029-shehabi-2024-lbnl-direct-vs-indirect-water.md) |
+| 1,451 US data centres 2024: 15.17 billion gal on site, 22.77 off site | Consumption; hydropower excluded; 128.1 TWh | Estimate | [051](051-han-2026-every-liter-zip-code-subwatershed.md) |
+| Same facilities: 0.12% of US freshwater consumption (0.49% counting hydropower); on-site 0.95% of public-supply consumption | Freshwater | Estimate | [051](051-han-2026-every-liter-zip-code-subwatershed.md) |
+| Electricity-related water is 75% of operational consumption across 472 hyperscale facilities | Consumption | Estimate | [032](032-guidi-dominici-2026-scope1-scope2-water-geography.md) |
+| English data centres 2024: 1,066,000 m³ metered across 208 connections; 1,879,000 m³ scaled to England, 0.2% of non-household potable use | Mains water only | Measurement (sample); estimate (England) | [048](048-wrc-mosl-2026-english-data-centre-metered-water.md) |
+| Microsoft FY25: 13,266 ML withdrawn, 8,170 ML consumed, 14.2 million m³ replenished | Company-wide; replenishment delivered at 7 of 29 data-centre locations | Corporate self-report | [030](030-microsoft-2026-fy25-site-level-water.md) |
+| Google 2025: 10,869 million gal consumed (+34%); replenishment 78% of freshwater, 71% of total consumption | Company-wide | Corporate self-report | [031](031-google-2026-fy2025-water-disclosure.md) |
+| Meta 2025: data centres withdrew 1,145 and consumed 753 million gal; 26,101 million gal "embedded" in purchased electricity | On site; embedded figure has no stated method | Corporate self-report | [050](050-meta-2026-fy2025-water-and-embedded-electricity-water.md) |
+| 697 to 1,451 MGD of new US peak public-water capacity, 2024-2030 | On site only; average peaking factor 4.5 | Projection | [049](049-han-2026-small-bottle-big-pipe-public-water-capacity.md) |
+| Ceres: 3.4 trillion gal **withdrawn** for data-centre electricity in seven states, 2024 | Withdrawal; about 78% hydropower pass-through | Estimate | [028](028-ceres-2026-water-behind-the-watts.md) |
 
-- **Withdrawal** is water taken from a source and may return to the basin. **Consumption** is
-  water removed from it. For electricity generation the two differ by about an order of magnitude.
-- **Scope 1** is water evaporated in the facility's own cooling. **Scope 2** is water consumed
-  generating its electricity, and it is the larger term.
-- **WUE** has no single numerator. Google's counts consumption. Microsoft, AWS and Meta count
-  withdrawal, and AWS converts an industry consumption WUE of 0.56 L/kWh to a withdrawal value of
-  0.84, a 50% increase for the same system
-  ([IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md)). The EU database reports
-  water input ([Commission 2026](../policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md)).
+## How to read the numbers
 
-## Per-request figures, like for like
+**Withdrawal against consumption.** Withdrawal may return to the basin; consumption does not. Within one source the ratio runs from about 1.3x (Google and Meta on-site reporting) to about 63x (one scope 2 case) ([052](052-davis-2026-data-centre-water-estimates-methodological-divergence.md)). The Ceres trillions are withdrawal and mostly hydropower pass-through; the LBNL and Han billions are consumption.
 
-| Source | Value | Scope |
-|---|---|---|
-| [Google 2025](017-google-2025-gemini-water-measurements.md) | 0.26 mL | 1 |
-| [Li et al. 2023](001-li-2023-making-ai-less-thirsty.md) | 2.200 mL | 1 |
-| Li et al. 2023 | 14.704 mL | 2 |
-| Li et al. 2023 | 16.904 mL | 1+2, US average; 7.107 (Ireland) to 47.506 (Washington) |
-| [Sharma et al. 2026](027-sharma-2026-water-cost-of-intelligence-boundary.md) | 0.725 mL | 1+2, Google's prompt |
+**WUE has no single numerator.** Google's counts consumption. The IEA classes Microsoft, AWS and Meta as withdrawal-based, and gives AWS's conversion of an industry consumption WUE of 0.56 L/kWh to a withdrawal value of 0.84 ([039](039-iea-2026-powering-ai-wue-measures-water-stress.md)). Meta's 2026 report defines WUE as consumption per kWh while printing the same 2021-2024 values its 2025 index defined as withdrawal ([050](050-meta-2026-fy2025-water-and-embedded-electricity-water.md)).
 
-**The like-for-like comparison is 0.26 mL against 2.200 mL, a factor of about 8.5.** The 40x to
-100x gap quoted elsewhere sets a scope-1 figure against a scope 1+2 total.
+**Per-query figures, like for like.** Google's 0.26 mL is scope 1 at the median; Li's 2.200 mL is scope 1 from a model, a factor of about 8.5. The 40x to 100x gap quoted elsewhere sets a scope 1 figure against a scope 1+2 total. OpenAI's direct median of 0.002 mL comes from a query the authors suspect ran at a site without evaporative cooling; its mean is 0.97 mL. OpenAI's indirect figures are US only while its direct figures cover all sampled sites. The "10 to 25 mL per query" figure appears in no version of Li et al. Altman's 0.32 mL states no boundary and cannot be placed against any of these.
 
-The figure "10 to 25 mL per query" appears in no version of Li et al. It was back-computed from
-April 2023 preprint wording that the authors replaced with "10 to 50 medium-length responses".
-
-Google's 0.26 mL is not metered per prompt. It is measured IT energy multiplied by a fleet-average
-WUE of 1.15 L/kWh under ISO/IEC 30134-9 Category 2, which counts on-site freshwater only and
-excludes generation water, embodied water and all training water.
-
-## Training
-
-GPT-3 training consumed **5.439 million litres**: 0.708 million on-site and 4.731 million
-generating the electricity, which is 87% of the total
-([001](001-li-2023-making-ai-less-thirsty.md)). The quoted "700,000 litres" is the scope-1 term.
-
-## Projections
-
-Global AI is projected to **withdraw** 4.2 to 6.6 billion m³ in 2027 and to **consume** 0.38 to
-0.60 billion m³ ([018](018-li-2025-cacm-ai-water-projections.md)). About 97% of the withdrawal
-is off-site power-plant cooling. The derivation applies US-average intensity factors to a global
-electricity projection at an assumed PUE of 1.1, with no geographic distribution.
-
-## The indirect multiplier is unsettled
-
-Scope 2 water against scope 1:
+**The off-site multiplier is unsettled.** Off-site (scope 2) water against on-site:
 
 | Source | Ratio | Basis |
 |---|---|---|
-| [LBNL 2024](029-shehabi-2024-lbnl-direct-vs-indirect-water.md) | 12:1 | 66 GL direct, ~800 GL indirect |
-| [Guidi & Dominici 2026](032-guidi-dominici-2026-scope1-scope2-water-geography.md) | 3:1 | 472 facilities; 1.7:1 without hydro allocation |
-| [Siddik et al. 2021](044-siddik-2021-environmental-footprint-us-data-centers.md) | About 3:1 | US 2018; direct assumed at 1.8 m³/MWh; indirect 3.83 × 10⁸ m³ against 1.30 × 10⁸ m³ |
-| [UT Austin BEG 2025](045-beg-2025-texas-data-centre-water-white-paper.md) | About 1.5:1 | Texas scenarios; indirect 60% to 61% of total |
-| [CRS / IEA 2026](034-crs-2026-data-centers-water-faq.md) | 1.5:1 | 40:60 direct to indirect |
-| [IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | About 2.7:1 | About two-thirds electricity and primary energy, one-quarter direct cooling, remainder chip manufacturing; no method stated |
+| [LBNL 2024](029-shehabi-2024-lbnl-direct-vs-indirect-water.md) | About 12:1 | 2023; reservoir evaporation counted |
+| [Guidi & Dominici 2026](032-guidi-dominici-2026-scope1-scope2-water-geography.md) | 3:1; 1.7:1 without hydropower | 472 hyperscale facilities |
+| [Siddik et al. 2021](044-siddik-2021-environmental-footprint-us-data-centers.md) | About 3:1 | 2018; reservoir evaporation assigned by dam primary purpose |
+| [Han et al. 2026](051-han-2026-every-liter-zip-code-subwatershed.md) | About 1.5:1 | 2024, 1,451 facilities; hydropower excluded |
+| [UT Austin BEG 2025](045-beg-2025-texas-data-centre-water-white-paper.md) | About 1.5:1 | Texas scenarios; indirect 60% to 61% |
+| [CRS / IEA 2026](034-crs-2026-data-centers-water-faq.md) | 1.5:1 | 40% direct, 60% indirect |
+| [IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | About 2.7:1 | Two-thirds electricity and primary energy, one-quarter direct, remainder chip manufacturing |
+| [Meta 2026](050-meta-2026-fy2025-water-and-embedded-electricity-water.md) | About 33:1 | Company embedded water against company on-site consumption; method not stated |
 
-The spread turns on whether reservoir evaporation is allocated to hydropower. Three independent
-sources converge on 1.78 to 1.80 L/kWh for thermoelectric generation excluding hydro. The choice
-can reverse regional rankings 94-fold. Of 31 published estimation studies rated by Masanet, 85%
-of those with indirect estimates do not state their hydropower accounting
-([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)).
+Across six sources that report both, scope 2 runs 2 to 12 times scope 1 ([052](052-davis-2026-data-centre-water-estimates-methodological-divergence.md)). The spread turns largely on hydropower: of 31 studies rated by Masanet, 85% of those with indirect estimates do not state their hydropower accounting ([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)). OpenAI reports both treatments and puts the true value between them ([053](053-openai-2026-chatgpt-query-direct-indirect-water.md)). Every independent estimate puts off-site water at or above on-site by volume. Weighted by scarcity, on-site water is over 40% of the 2018 national footprint though a quarter of the volume ([044](044-siddik-2021-environmental-footprint-us-data-centers.md)).
 
-Independent academic and agency estimates, none with company authors and with funding from DOE, NSF,
-NIH or a university grant where one is stated, all put the electricity share at 60% or more by volume. Hydropower allocation moves the multiple but not the
-direction: with hydro at zero Guidi still gives 1.7:1 and the Michigan model 41% to 96.6%. Weighted
-by local scarcity the picture shifts, because on-site water sits in more stressed subbasins:
-direct use is over 40% of the scarcity-weighted national footprint in 2018 even though it is a
-quarter of the volume ([044](044-siddik-2021-environmental-footprint-us-data-centers.md)).
-Google reports only direct water; ITIF, which argues indirect water is overstated, is funded by
-Alphabet, Amazon, Meta, Microsoft and others ([035](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md)).
+**Totals diverge by construction.** Combining the highest and lowest published inputs for one US 2030 scenario gives a 24-fold span ([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)). Published annual values span about six orders of magnitude and intensities 0.12 to 7.1 L/kWh; 1 of 28 self-reported estimates states it was metered ([052](052-davis-2026-data-centre-water-estimates-methodological-divergence.md)).
 
-## Why totals diverge
+**National share is small; local load is not.** The 1,451 facilities consume 0.12% of US freshwater, drawn from 857 of 86,733 subwatersheds, with 55 supplying half; consumption peaks in August, and under August 2011 drought flows it would reach 10% of streamflow in 21 downstream subwatersheds ([051](051-han-2026-every-liter-zip-code-subwatershed.md)). Peak days set the constraint: one Meta campus's modelled peak demand is 134% of its host utility's capacity, and burden across ten sites spans 0.002 to 1.34 ([033](033-akinade-2026-water-consumption-impact-utility-burden.md)); consumptive ratios are about 0.77 against 12% for public supply ([049](049-han-2026-small-bottle-big-pipe-public-water-capacity.md)). In England two-thirds of metered sites use under 1,000 m³ a year and six take 65% of the total ([048](048-wrc-mosl-2026-english-data-centre-metered-water.md)). Thames Water's statement that a large site "might use" 4 to 19 million litres a day gives no method; the largest English metered site averages about 0.75 million litres a day (excerpt author's arithmetic, in 048).
 
-Combining the highest and lowest published inputs for one US 2030 scenario gives a 24-fold span in
-total consumption: IT electricity 295 or 612 TWh, WUE 0.22 or 2.5 L/kWh, PUE 1.04 or 1.75, and
-electricity-water factor 1.11 or 7.6 L/kWh
-([037](037-masanet-2026-estimating-data-center-water-use-best-practices.md)). The span combines
-extremes; it is not the difference between two actual studies. Only 29% of the 31 studies avoid
-imprecise terms such as "footprint" and "usage", and none counts water used to fill cooling loops.
+**Exposure is not consumption.** 25% of 9,347 mapped facilities sit where demand exceeded supply at least one month a year, 33% at +3 °C ([036](036-rosa-2026-global-data-centres-water-gap-exposure.md)). The IEA puts 34% of AI-dedicated capacity in high or extremely high baseline stress; its summary says nearly 40% ([039](039-iea-2026-powering-ai-wue-measures-water-stress.md)). Water-minimising load balancing still leaves the worst site at 1.62x the fleet average and is worst for carbon at 2.18x ([019](019-li-2023-environmental-equity-regional-water.md)).
 
-## Scale depends on where it is measured
+**Cooling moves water; it does not remove it.** In a Michigan grid model an air-cooled chiller cut a 200 MW site's total water 44% and direct water 97%, raised generator water 32%, and left 96.6% of the footprint off site; a 4,625 MW build-out puts 53.41 million m³ a year at generators ([038](038-alston-2026-cooling-choices-shift-water-across-grid.md)). Midsize US data centres raised WUE from 0.52-0.86 to 0.56-0.96 L/kWh while PUE fell, by adopting water-cooled chillers; both figures are modelled ([022](022-lei-2025-us-midsize-data-centers-wue.md)). At power plants dry cooling cuts water by more than 90% for a 1 to 1.5% output penalty ([035](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md)); ITIF, which argues indirect water is overstated, is funded by Alphabet, Amazon, Meta, Microsoft and others.
 
-Direct data-centre water is about 2% of US consumptive use
-([034](034-crs-2026-data-centers-water-faq.md)). Peak-day demand at one Meta campus reaches 134%
-of its host utility's entire delivery capacity, with burden across ten US sites spanning 0.002 to
-1.34 ([033](033-akinade-2026-water-consumption-impact-utility-burden.md)).
+**Pledges are global sums.** Microsoft's replenishment exceeds withdrawal company-wide but is delivered at 7 of 29 locations, concentrated where withdrawal is small ([030](030-microsoft-2026-fy25-site-level-water.md)). Google's replenishment denominator excludes reclaimed water ([031](031-google-2026-fy2025-water-disclosure.md)). Meta labels 22,605 million gal of its embedded electricity water "avoided" because it is not attributed to contracted renewables, a market-based treatment with no stated method ([050](050-meta-2026-fy2025-water-and-embedded-electricity-water.md)).
 
-Of 9,347 mapped facilities worldwide, 25% sit in cells where water demand exceeded supply for at
-least one month a year under 2001-2010 hydrology, rising to 33% at +3 °C. That counts exposure; it
-estimates no consumption ([036](036-rosa-2026-global-data-centres-water-gap-exposure.md)). The IEA
-puts about 34% of AI-dedicated capacity in high or extremely high baseline stress, and its
-executive summary says nearly 40% ([039](039-iea-2026-powering-ai-wue-measures-water-stress.md)).
+**Regulators see little.** Texas surveyed 329 data centres for 2025 and about 30% responded; 233 of 334 identified for 2020-2025 never returned a survey ([041](041-twdb-2026-texas-data-centre-water-survey-compliance.md)). The Delaware River Basin Commission counts about 65 operating data centres and has an application from none, because all buy public supply ([040](040-drbc-2026-delaware-basin-data-centre-tracking.md)). CRS states no federal agency has systematically assessed data-centre water use and gives no percentage for its share of US consumption ([034](034-crs-2026-data-centers-water-faq.md)). Fewer than one-third of operators track WUE ([046](046-privette-2026-data-centers-water-footprint-transparency.md)). Central Asia has no mandatory reporting ([043](043-unece-2026-sustainable-data-centres-central-asia.md)). The EU dashboard for 2025 shows 773 facilities reporting 8,752,919 m³ of water input and a weighted WUE of 0.51 ([policy 030](../policy/030-ec-2026-eed-dashboard-2025-reporting-period.md)); California's new statutes are in [policy 027](../policy/027-ncsl-california-2026-state-data-centre-water-laws.md).
 
-Load balancing redistributes the burden without removing it. Water-minimising placement still
-leaves the worst-hit site at 1.62x the fleet average, and it is the worst strategy for carbon at
-2.18x ([019](019-li-2023-environmental-equity-regional-water.md)).
-
-Ceres reports 3.4 trillion gallons **withdrawn** across seven states in 2024, about 78% of it
-hydropower pass-through ([028](028-ceres-2026-water-behind-the-watts.md)).
-
-## Disclosure
-
-Microsoft reports 13,266 ML withdrawn and 8,170 ML consumed in FY25 against 14.2 million m³
-replenished, reaching "water positive" as a global aggregate. Its own site table shows
-replenishment delivered at 7 of 28 locations, concentrated where withdrawal is small
-([030](030-microsoft-2026-fy25-site-level-water.md)). Google's consumption rose 34% to 10,869
-million gallons, with replenishment covering 78% of **freshwater** consumption and 71% of total
-([031](031-google-2026-fy2025-water-disclosure.md)).
-
-Electricity-related water is 75% of operational water consumption across 472 US hyperscale
-facilities, and it lands in different basins from the facilities themselves
-([032](032-guidi-dominici-2026-scope1-scope2-water-geography.md)).
-
-A peer-reviewed commentary reports the same gap from the facility side: WUE is tracked by fewer than
-one-third of operators, utilities redact records, and cited local shares include 21% of Council Bluffs
-water use and 29% of The Dalles demand, none independently derived
-([046](046-privette-2026-data-centers-water-footprint-transparency.md)).
-
-State and basin regulators see little of it. Texas's water board surveyed 329 data centres for
-2025 and about 30% responded; 233 of 334 facilities identified for 2020 to 2025 never returned a
-survey, and the 97 responders reported 1.4 billion gallons
-([041](041-twdb-2026-texas-data-centre-water-survey-compliance.md)). The Delaware River Basin
-Commission counts about 65 operating data centres and has no application from any, because all
-buy public supply ([040](040-drbc-2026-delaware-basin-data-centre-tracking.md)). New statutes:
-California AB 2619 and AB 2469
-([policy 027](../policy/027-ncsl-california-2026-state-data-centre-water-laws.md)). The EU
-reporting scheme and the access dispute around it are in
-[policy 028](../policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md) and
-[policy 029](../policy/029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md). The Commission's
-dashboard for the 2025 period shows 773 facilities in 11 countries reporting 8,752,919 m³ of water
-input and a weighted WUE of 0.51
-([policy 030](../policy/030-ec-2026-eed-dashboard-2025-reporting-period.md)).
-
-## Cooling
-
-At power plants, dry cooling cuts water by more than 90% for a 1 to 1.5% output penalty; hybrid
-cuts evaporation 75%; zero-liquid-discharge reverse osmosis costs under 0.1% of output
-([035](035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md)). For data-centre
-cooling the same source gives near-zero water for closed-loop direct-to-chip with dry coolers as
-an announcement, not a measurement.
-
-In a Michigan grid model, replacing a water-cooled with an air-cooled chiller cut a 200 MW
-facility's total water 44% and direct water 97%, raised generator water 32%, and moved 96.6% of the
-remaining footprint off-site; the model assigns hydropower zero
-([038](038-alston-2026-cooling-choices-shift-water-across-grid.md)). The IEA likewise states that
-liquid cooling with a dry cooler limits on-site water, and that a closed server loop feeding an
-evaporative tower still consumes it (modelled, not measured). LBNL projects national site WUE
-rising to 0.45 to 0.48 L/kWh.
-
-US midsize data centres improved PUE from 1.46-1.83 to 1.43-1.76 while WUE **rose** from
-0.52-0.86 to 0.56-0.96 L/kWh, by adopting water-cooled chillers
-([022](022-lei-2025-us-midsize-data-centers-wue.md)). Neither figure is measured; both weight
-published per-cooling-system values by modelled county server counts.
-
-## Siting conflict
-
-Google's Cerrillos facility was permitted for 169 L/s in a drought-stricken Santiago district. A
-non-binding referendum returned 38% approve and 49% reject, and a 2019 environmental tribunal
-found scientific uncertainty on aquifer availability
-([002](002-lehuede-2024-elemental-ethics.md)).
+**Siting conflict.** Google's Cerrillos facility was permitted for 169 L/s in a drought-stricken Santiago district; a non-binding referendum returned 38% approve and 49% reject ([002](002-lehuede-2024-elemental-ethics.md)).
 
 ## Gaps
 
-- No independent verification of Google's 0.26 mL beyond reconstruction from Google's own inputs.
-- No independent assessment of water-positive pledge delivery. Corporate self-report only.
-- Meta has published no FY2025 water data; its latest covers calendar 2024.
-- No measurement of water consumption at liquid-cooled or immersion-cooled sites. The IEA and
-  Gaster state that liquid cooling with dry coolers limits on-site water; both are modelled or
-  announced. A 103-source review states that the direct-liquid-cooling figures derive largely
-  from simulation and vendor data ([042](042-alobid-2026-ai-water-energy-footprint-review.md)),
-  and Masanet notes closed loops still need fill water and humidification.
-- No facility-level water consumption for most data centres. Texas's survey reached about 30% of
-  facilities, the Delaware basin regulator sees none, and the EU database is not public at
-  facility level.
-- Meta's calendar-2025 water data is not held. Central Asia has no mandatory water reporting for
-  data centres, and UNECE's own analysis is unpublished
-  ([043](043-unece-2026-sustainable-data-centres-central-asia.md)).
+- No independent verification of any per-query water figure. Google's 0.26 mL and OpenAI's 0.002 mL and 0.91 mL are first-party estimates; OpenAI's external reviewer saw no data.
+- No independent assessment of water-positive delivery at watershed level. Microsoft, Google and Meta report global sums; Meta's 2024 restoration volume was revised after publication.
+- No published method for Meta's embedded electricity water or its "avoided" figure.
+- No measured water consumption at a liquid- or immersion-cooled site. Meta states its AI design uses no operational cooling water but publishes no site figure; the review in 042 finds the direct-liquid-cooling evidence rests on simulation and vendor data.
+- No facility-level consumption for most US data centres. England has anonymised metered mains data (048) and Meta reports by campus (050); Texas's survey reached about 30% of facilities, and the Delaware basin regulator sees none.
+- No published primary for Thames Water's 30 and 270 million litres a day data-centre demand scenarios quoted by Global Action Plan.

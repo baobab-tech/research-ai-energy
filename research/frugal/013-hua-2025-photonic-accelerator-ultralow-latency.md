@@ -1,7 +1,7 @@
 # A 16,000-component photonic accelerator measures 2.38 TOPS/W including lasers, which is no better than a contemporary GPU; its demonstrated advantage is latency, not energy
 
 **Topic:** Frugal AI — whether photonic computing delivers measured energy savings over electronic accelerators
-**Source:** Hua, Divita, Yu, Peng, Su, Chen, Meng, Steinman & Shen et al. (Lightelligence Pte. Ltd., with Stanford University), 2025
+**Source:** Hua, Divita, Yu, Peng, Roques-Carmes, Su, Chen et al., 26 authors ending Meng, Steinman & Shen (Lightelligence Pte. Ltd.; Roques-Carmes at the Ginzton Laboratory, Stanford University), 2025
 **Type:** peer-reviewed
 **URL:** https://doi.org/10.1038/s41586-025-08786-6
 **Published:** 2025-04
@@ -46,7 +46,7 @@ computes energy in a dedicated parallel circuit.
 
 ## Limitations and conflicts
 
-Every author except the Stanford co-authors is employed by Lightelligence Pte. Ltd., a photonic computing
+Every author except Roques-Carmes (Stanford) is listed at Lightelligence Pte. Ltd., a photonic computing
 company commercialising this technology, and the competing interests statement discloses two granted US
 patents (11,734,555 B2 and 11,907,832 B2) covering related work. The paper is a demonstration of a
 company's own product.
@@ -72,5 +72,5 @@ drawn overhead of the same kind, and the paper reports no duty cycle. The corpus
 energy figure for photonic computing.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.1038/s41586-025-08786-6, full text at nature.com

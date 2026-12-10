@@ -59,5 +59,5 @@ The reconstruction is arithmetic on Google's published inputs, so it verifies th
 This reconstructs Google's 0.26 mL in `research/water/017-google-2025-gemini-water-measurements.md` from Google's own inputs and adds the generation term; it does not measure anything independently. Google's figure counts on-site evaporative loss only and excludes the water behind the electricity. The paper does not cite Li et al.; the comparison with `research/water/001-li-2023-making-ai-less-thirsty.md` (16.904 mL per medium request on a US-average scope 1+2 boundary, prompt defined by word count) is made in the folder README. Prompt definitions differ: this paper tiers by token count (400, 2,000, 11,500) following Jegham et al.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "2026 critique Google Gemini per-prompt water excludes water embedded in electricity generation" → DOI 10.3390/green1020008; full text via mdpi-res.com PDF (www.mdpi.com returns 403)

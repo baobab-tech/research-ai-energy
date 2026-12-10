@@ -27,6 +27,10 @@ The hybrid case ran in economizer mode for 25% of the year and had the lowest el
 
 | Metric | Value |
 |---|---|
+| Facility electricity | 36.22 TWh/yr |
+| Direct water consumption | 70.71 million m³/yr |
+| Indirect (generator) water consumption | 53.41 million m³/yr; about 14.1 billion US gallons (unit conversion, not stated in the paper) |
+| Total water consumption | 124.11 million m³/yr (124.13 with relocated siting) |
 | Share of the footprint at the facility sites (direct) | 57% |
 | Share at generators elsewhere in the state (indirect) | 43% |
 | Peak subbasin depletion increase, concentrated siting | 6.74% and 2.58% (two Southeast Michigan subbasins) |
@@ -47,5 +51,5 @@ Preprint, one US state, not validated against metered data. The grid has four bu
 Demonstrates for data-centre cooling the direction `research/water/035-gaster-itif-2026-cooling-technology-water-energy-tradeoff.md` describes for power-plant cooling: lower on-site water costs electricity, and the electricity carries water. Agrees with `research/water/022-lei-2025-us-midsize-data-centers-wue.md` that water-cooled chillers raise WUE. Shows at generator-subbasin resolution, for one grid, the pattern in `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md` that electricity-related water lands in different places from cooling water. Its hydropower convention differs from the net-evaporation allocations discussed in `research/water/037-masanet-2026-estimating-data-center-water-use-best-practices.md`.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: arXiv API search "all:data center AND all:water" sorted by submission date; record confirmed by id_list (title, authors, date); PDF downloaded and extracted with pdftotext

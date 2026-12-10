@@ -25,7 +25,7 @@ loses that position when real inter-chip communication is counted.
 | Decode power as share of prefill power | NVIDIA 50–60%; SambaNova 75%; Cerebras 100% | Power traces, Llama-3.1-8B |
 | Decode power as share of TDP | NVIDIA and Gaudi 45–60%; SambaNova and MI300 75–80%; Cerebras 100% | Memory-bound decode |
 | Cerebras break-even vs 32x H100 | energy-per-token parity at 34% duty cycle | Below that, the idle penalty dominates |
-| Low-batch latency per token, Llama-3.1-8B (H100 = 100%) | Cerebras 22.9%, Groq 30.0%, SN-40 48.6% | Small model, small batch; SN-40 and Groq via API |
+| Low-batch latency per token, Llama-3.1-8B (H100 = 100%) | Cerebras 22.89%, Groq 30.03%, SN-40 48.61% | Small model, small batch; SN-40 and Groq via API |
 | On-wafer vs off-chip communication | CS-3 uses 34,454x less J/byte than H100 over 161 mm; 2.74x less than Groq | Microbenchmark; only while the model fits one wafer |
 | Groq scale-out | Pareto-optimal on decode at zero exposed communication; loses it with realistic communication | Distributed inference for large models |
 
@@ -44,7 +44,10 @@ because SN-30 is the only rack the authors had physical access to.
 ## Limitations and conflicts
 
 Carole-Jean Wu is at FAIR (Meta), a company that both buys accelerators at scale and designs its own; the
-other three authors are Harvard. Vendor-supplied software stacks differ enormously in maturity, and the
+other three authors are Harvard. The Harvard authors are supported in part by the NAIRR Pilot, the Argonne
+National Laboratory AI Testbed at the Argonne Leadership Computing Facility (US DOE Office of Science), the
+Neocortex system at the Pittsburgh Supercomputing Center (NSF), and an NSF Expedition in Computing. Accepted
+to ISPASS 2026 per the arXiv record. Vendor-supplied software stacks differ enormously in maturity, and the
 authors report that incomplete kernel coverage and undocumented limitations repeatedly constrained what
 could be run — meaning some platforms are measured on less favourable configurations than their vendors
 would choose. Batch-size scaling was not supported on the physical CS-3 and Groq setups, which limits the
@@ -64,5 +67,5 @@ under favourable conditions, and this paper quantifies the condition — special
 single most transferable number for judging any "Nx more efficient than a GPU" claim in the folder.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv abs:"H100" AND abs:"energy" AND (abs:"B200" OR abs:"Blackwell" OR abs:"A100")

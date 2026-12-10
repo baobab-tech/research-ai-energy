@@ -1,117 +1,131 @@
 # Policy and Regulation
 
-19 excerpts, every one verified against its source. Excerpts 030 and 031 were read from copies the user supplied. Instruments that bind AI and data-centre
-environmental reporting or operation, plus two studies on how such duties perform.
+24 excerpts on the instruments that bind AI and data-centre energy, water and emissions reporting,
+grid access and siting: EU, US federal and state, Ireland, Oregon, Amsterdam, Singapore, Chile and
+India. Excerpts 030 and 031 were read from copies the user supplied. 002, 015 and 019 could not be
+re-read in the December 2026 pass and carry their September 2026 retrieval.
 
 [Full index](_index.md)
 
-## EU: a duty without a measurement standard
+## Established figures
 
-The AI Act's Annex XI 2(e) energy-documentation duty became applicable on 2 August 2025. The
-Article 40(2) harmonised standards that would define how to measure have not been delivered, as
-the Bundesnetzagentur states directly ([017](017-bnetza-2026-no-harmonised-standard-ai-energy-efficiency.md)).
-The Commission opened its consultation on how to measure AI energy in April 2026, industry
-respondents only, scoping a potential AI energy label ([018](018-ec-2026-consultation-measuring-ai-energy-label.md)).
+| Figure | Boundary | Status | Excerpt |
+|---|---|---|---|
+| First EU reporting round: 770 data centres, about 36% of the estimated EU total; six member states reported none | Facilities above 500 kW that reported under DR 2024/1364; denominator from a commercial directory | Self-reported, aggregated | [020](020-dg-ener-2025-first-eu-data-centre-reporting-round.md) |
+| 14,088 GWh, 3,738.86 MW installed IT power, 6,223,391 m³ water input | Reporting facilities only; water is input under EN 50600-4-9 categories 1 and 2 | Self-reported | [020](020-dg-ener-2025-first-eu-data-centre-reporting-round.md) |
+| Weighted PUE 1.36 (n=681); WUE 0.58 m³/MWh (n=458); renewable energy factor 0.87 (0.86 in the Commission's report) | Weighted by facility energy; WUE only for sites reporting non-zero water; REF includes guarantees of origin | Computed from reported data by the study team and the Commission | [020](020-dg-ener-2025-first-eu-data-centre-reporting-round.md), [028](028-ec-2026-com-500-data-centre-energy-efficiency-report.md) |
+| EU data centres 68 TWh in 2024, 114 TWh expected in 2030 (3.2% of EU demand) | All EU data centres | Commission estimate and projection, citing the IEA | [028](028-ec-2026-com-500-data-centre-energy-efficiency-report.md) |
+| 2025 reporting period: 773 data centres in 11 countries, 20.7 TWh, 8,752,919 m³ water input, weighted PUE 1.27, WUE 0.51 | Reporting facilities only; different countries from the first round | Dashboard aggregate, read from a screenshot | [030](030-ec-2026-eed-dashboard-2025-reporting-period.md) |
+| EU rating scheme classes: PUE A ≤ 1.15 to G > 1.9; WUE A ≤ 0.1 to G > 1.0; public named labels from 15 August 2027 | Ratios on DR 2024/1364 definitions; no absolute consumption on the label | Adopted delegated act C(2026) 3472, not yet in the Official Journal | [032](032-ec-2026-data-centre-rating-scheme-delegated-act.md) |
+| Texas: $50,000 per MW security and a $100,000 study fee for ERCOT loads of 75 MW or more | Adopted 16 TAC §25.194, 18 September 2026 | Rule | [021](021-texas-2025-sb6-large-load-curtailment.md) |
+| Oregon PGE Schedule 96: 20 MW threshold, 10 to 30 year terms, 90% minimum generation and transmission demand, 1 cent/kWh above 100 MW | One utility's tariff | Commission order, upheld on reconsideration | [026](026-oregon-puc-2026-power-act-large-load.md) |
+| Oregon: data centres about 15% of investor-owned utility load, 25% by 2030; PGE data-centre rates up 29%, residential down 1.3% | Investor-owned utilities only | PUC estimate and statement, method not given | [026](026-oregon-puc-2026-power-act-large-load.md) |
+| Virginia: 21,791.4 MW contracted data-centre demand across five utilities | Contracted demand, not energised or metered load | Utility responses; total is excerpt arithmetic | [033](033-va-scc-2026-data-centre-load-water-generator-report.md) |
+| Virginia: 10,290 Tier 2 or older generator sets (26,718 MW); 3,477 Tier 4 or equivalent (6,414 MW) | Permitted data-centre generator sets, nameplate | Permit records | [033](033-va-scc-2026-data-centre-load-water-generator-report.md) |
+| Ireland: data centres about 22% of national electricity consumption in 2024, from about 5% in 2015 | National consumption | CRU, from system data | [025](025-cru-2025-ireland-data-centre-connection-policy.md) |
+| Singapore: 200 MW allocated to four operators; design PUE 1.25 or better at 100% IT load; at least 50% from listed green energy pathways | New capacity under DC-CFA2 | Allocation conditions | [036](036-imda-edb-2026-singapore-dc-cfa2.md) |
+| Amsterdam: no new or expanded data centre beyond 2,000 m² and 5 MVA | Whole municipality, three parcels excluded | Zoning plan | [035](035-amsterdam-2026-datacenters-zoning-plan.md) |
 
-What the GPAI Model Documentation Form asks for ([016](016-ec-2025-gpai-code-of-practice-model-documentation-form.md)):
+## EU
 
-| Item | Unit | Disclosed to |
-|---|---|---|
-| Training energy | MWh, 2 significant figures | AI Office and national authorities |
-| Inference | floating point operations | AI Office and national authorities |
+The AI Act's Annex XI point 2(e) requires general-purpose AI providers to document model energy
+consumption, on request to regulators, with no unit, boundary or publication
+([015](015-eu-2024-ai-act-annex-xi-energy-documentation.md)). The Code of Practice form asks for
+training energy in MWh and reduces inference to a FLOPs count, and "N/A" is allowed where a compute
+provider withholds data ([016](016-ec-2025-gpai-code-of-practice-model-documentation-form.md)). The
+Bundesnetzagentur states that the Article 40(2) standards have not been delivered
+([017](017-bnetza-2026-no-harmonised-standard-ai-energy-efficiency.md)). The Commission's 2026
+consultation on measuring AI energy and a possible label has produced no published output
+([018](018-ec-2026-consultation-measuring-ai-energy-label.md)).
 
-Nothing is published. All of it falls under Article 78 trade-secret protection. "N/A" is
-permitted for training energy where a compute or hardware provider withholds data, covering any
-model trained on rented capacity. The duty produces no public comparable figure and records no
-operational inference energy.
+Data centres above 500 kW report under EED Article 12 and DR 2024/1364, which keeps facility-level
+data confidential ([019](019-eu-2024-eed-article-12-delegated-regulation-1364.md)). The September
+2026 rating act amends that rule: each reporting facility gets a public label with its name,
+operator, NUTS3 region, PUE class, WUE class and energy-source split, and everything else stays
+confidential ([032](032-ec-2026-data-centre-rating-scheme-delegated-act.md)). The Commission
+finds roughly half of first-round reporters above PUE 1.5 and/or WUE 0.4
+([028](028-ec-2026-com-500-data-centre-energy-efficiency-report.md)). Lighthouse Reports found ten
+member states holding no figures and a Dutch registry listing 104 of at least 186 reportable
+facilities ([029](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md)).
 
-## EU: the one working disclosure regime
+## US
 
-EED Article 12 with Delegated Regulation 2024/1364 requires annual reporting above 500 kW IT
-load ([019](019-eu-2024-eed-article-12-delegated-regulation-1364.md)). The first round
-([020](020-dg-ener-2025-first-eu-data-centre-reporting-round.md)):
+Most enacted instruments govern grid cost and curtailment and carry no energy, water or emissions
+term.
 
-- 770 data centres, about 36% coverage; six member states reported nothing
-- Ireland returned 18 of ~123 facilities; Germany returned 335 of ~456
-- 14,088 GWh, 3,738.86 MW installed IT power, 6,223,391 m³ water
-- Weighted PUE 1.36 (n=681), from 1.64 at 500 kW to 1.21 above 10 MW
-- WUE 0.58 m³/MWh (n=458); renewable factor 0.87, inflated by Guarantees of Origin with no
-  additionality test
-
-Facility-level data is confidential under Article 5(5), so no figure can be attributed to a
-named operator.
-
-The Commission's own report of 21 September 2026 restates the first-round results (WUE 0.58 m³/MWh
-on 458 facilities, input-based), finds about half of reporters above PUE 1.5 and/or WUE 0.4, adopts
-a common rating scheme and opens a consultation on minimum performance standards
-([028](028-ec-2026-com-500-data-centre-energy-efficiency-report.md)). Lighthouse Reports' requests
-in all 27 member states found ten that held no figures and a Dutch registry listing 104 of at
-least 186 reportable facilities; its Aarhus complaint faces an admissibility test in November
-([029](029-lighthouse-2026-eu-data-centre-reporting-foi-gaps.md)). The Commission's dashboard
-for the 2025 period shows 773 facilities in 11 countries, 20.7 TWh, 8,752,919 m³ of water input and
-weighted PUE 1.27 and WUE 0.51; the countries differ from the first round, so the two periods do
-not show growth ([030](030-ec-2026-eed-dashboard-2025-reporting-period.md)).
-
-## US: grid economics, not environment
-
-Most enacted instruments govern curtailment and cost allocation and contain no energy, water or
-emissions term. Water is the exception at state level, below.
-
-- **Texas SB 6**, effective 20 June 2025: remote-disconnection equipment as a condition of ERCOT
-  interconnection at 75 MW. Proposed PUCT rule adds $50,000/MW security and a $50,000/MW
-  non-refundable interconnection fee ([021](021-texas-2025-sb6-large-load-curtailment.md)).
-- **FERC**, 18 June 2026: show cause orders to all six RTOs, defining a large load as 50 MW above
-  69 kV, covering cost allocation, flexible service and co-location
+- **Texas.** SB 6 makes remote disconnection a condition of ERCOT interconnection at 75 MW. The
+  adopted rule sets per-MW security and a flat study fee; the proposed non-refundable fee was
+  dropped ([021](021-texas-2025-sb6-large-load-curtailment.md)).
+- **FERC.** The 18 June 2026 show cause orders take a preliminary view that a large load is 50 MW
+  or more above 69 kV. The PJM proceeding was held in abeyance from 14 August; PJM and MISO filed
+  tariff changes on 16 November 2026, and no FERC ruling on them is held
   ([022](022-ferc-2026-large-load-show-cause-orders.md)).
-- **Oregon**, Order 26-154, tariffs effective 10 June 2026: Schedule 96 at 20 MW, 10 to 30 year
-  terms, 90% minimum generation and transmission demand, exit fee, and a 1 cent/kWh surcharge on
-  customers above 100 MW funding efficiency and DER for energy-burdened customers
-  ([026](026-oregon-puc-2026-power-act-large-load.md)).
-- **States**, 2026: Virginia enacted cost allocation at 25 MW and water-reporting bills HB 496
-  and SB 553. Disclosure bills in Georgia, South Carolina, Kansas, Iowa and Michigan were
-  introduced and had not passed as of March 2026
-  ([024](024-us-states-2026-data-centre-legislation.md)).
-- **State water law**, 2025-26: NCSL counts about 100 bills in 39 states, mostly reporting. On
-  21 September 2026 California signed AB 2619 (use estimates under penalty of perjury, actual use
-  and cooling type on renewal) and AB 2469 (water supply assessment, and from 2028 a water
-  scarcity plan, before a permit)
-  ([027](027-ncsl-california-2026-state-data-centre-water-laws.md)). Enactment of the Utah,
-  Florida and Oklahoma measures was not checked against statute text.
+- **Oregon.** PGE customers on Schedule 96 are energised only when a plan of service exists that
+  does not impede HB 2021's targets of 80% below baseline by 2030, 90% by 2035 and 100% by 2040.
+  The Commission declined facility efficiency standards and water data collection
+  ([026](026-oregon-puc-2026-power-act-large-load.md)). PacifiCorp's Schedule 401 requires
+  non-emitting incremental resources and makes the facility responsible for emissions offsets when
+  served from existing emitting supply ([034](034-or-puc-2026-pacificorp-large-load-tariff.md)).
+- **Virginia.** From 1 January 2027 water suppliers report potable and reclaimed volumes delivered
+  to data centres; new data-centre air permits require Tier 4-equivalent generator limits; sites of
+  100 MW or more need a siting assessment ([024](024-us-states-2026-data-centre-legislation.md)).
+  The SCC's first statutory report gives contracted demand and generator counts and no water
+  figures ([033](033-va-scc-2026-data-centre-load-water-generator-report.md)).
+- **Other states.** NCSL counts about 100 bills in 39 states on data-centre water. California
+  signed AB 2619 (licence-stage water estimates and renewal reporting) and AB 2469 (water supply
+  assessment, scarcity plan from 2028) on 21 September 2026; Florida SB 484 is law
+  ([027](027-ncsl-california-2026-state-data-centre-water-laws.md)).
+- **Emissions reporting.** The SEC's withdrawal of its climate rule is proposed, not final.
+  California SB 253 Scope 1 and 2 reports were due 10 November 2026; the Ninth Circuit left
+  Scope 1 and 2 in force and enjoined Scope 3 and SB 261
+  ([023](023-sec-carb-2026-climate-disclosure-status.md)).
 
-India has no dedicated data-centre policy; a minister announced one on 14 October 2026 without
-content ([031](031-reuters-2026-india-data-centre-policy-announcement.md)).
+## Other jurisdictions
 
-Oregon is the one US instrument with a clean-energy condition on grid access. Under HB 3546, a
-large load on PGE's Schedule 96 is not energised until a plan of service exists that does not
-impede the utility's HB 2021 emissions targets of 80% by 2030, 95% by 2035 and 100% by 2040, and
-lower-queued loads may pass higher-queued ones lacking a compliant plan
-([026](026-oregon-puc-2026-power-act-large-load.md)). The condition binds the utility's
-compliance, not the data centre: the Commission expressly declined to set efficiency, storage or
-flexibility standards for the facility, and expressly declined to collect water-use data.
+- **Ireland.** New data centres of 10 MVA or more must match import capacity with dispatchable
+  on-site or proximate generation or storage and source at least 80% of annual demand from
+  additional Irish renewables within six years ([025](025-cru-2025-ireland-data-centre-connection-policy.md)).
+- **Amsterdam** caps data-centre size by floor area and connection
+  ([035](035-amsterdam-2026-datacenters-zoning-plan.md)); **Singapore** allocates capacity by
+  tender with efficiency and fuel conditions ([036](036-imda-edb-2026-singapore-dc-cfa2.md)).
+- **Chile.** Data centres have no express environmental-assessment trigger and enter case by case
+  through fuel storage, transmission lines or generation above 3 MW; water use is not a trigger
+  ([037](037-sea-chile-2026-data-centre-seia-criterion.md)).
+- **India** has no dedicated data-centre policy; a minister announced one on 14 October 2026
+  without content ([031](031-reuters-2026-india-data-centre-policy-announcement.md)).
+- An IMF review of AI regulation to early 2024 lists six rationales for regulating AI, none
+  environmental ([002](002-comunale-2024-imf-ai-regulation-review.md)). This is the authors'
+  reading of the debate, not a coded count of instruments.
 
-US mandatory emissions reporting now rests on one state statute. The SEC voted on 29 May 2026 to
-propose full rescission of its 2024 climate rule. SB 261 was enjoined; SB 253 survived, with
-CARB setting 10 August 2026 for first Scope 1 and 2 filings
-([023](023-sec-carb-2026-climate-disclosure-status.md)).
+## How to read these numbers
 
-Ireland's CRU ended the de facto Dublin moratorium in December 2025, conditioning connection on
-matching on-site generation or storage ([025](025-cru-2025-ireland-data-centre-connection-policy.md)).
-
-## How these duties perform
-
-An IMF review of AI regulation through early 2024 enumerates six rationales for regulating AI,
-none of them environmental ([002](002-comunale-2024-imf-ai-regulation-review.md)). That is the
-corpus's evidence that environment sat outside the AI regulatory debate, and it is the authors'
-reading of that debate, not a tally over a coded population of instruments.
-
-Voluntary targets go unenforced. Of 1,041 firms with emissions targets expiring in 2020, 88
-failed and 320 stopped reporting the target; three of the failures drew media coverage and none
-of the 320 did ([011](011-jiang-2025-emissions-target-accountability.md)).
+- **EU water is input.** WUE and water totals count water drawn, not consumed, and exclude water
+  embedded in electricity. The first-round WUE average excludes sites reporting zero water.
+- **The renewable factor counts certificates.** The 0.87 REF includes guarantees of origin with no
+  additionality test, so it does not measure physical renewable supply.
+- **The two EU periods are not a trend.** The 2025 period covers 11 countries and 773 facilities;
+  the first round covered different countries. The rise from 14,088 GWh to 20.7 TWh reflects
+  coverage as much as growth.
+- **Contracted is not consumed.** Virginia's 21.8 GW is contracted demand; the EU and Irish
+  figures are reported or system consumption.
+- **Design PUE and reported PUE differ.** Singapore's 1.25 is a design point at full IT load; the
+  EU classes rate annual reported PUE.
+- **Environmental terms bind utilities, not facilities.** Oregon's queue and PacifiCorp's
+  non-emitting condition operate on the utility's resource plan; no US instrument held here caps a
+  facility's emissions, efficiency or water use.
 
 ## Gaps
 
-- FERC order text and the RTO compliance filings due 17 August 2026. ferc.gov blocks automated retrieval.
-- Virginia enrolled text and chapter numbers. Bill numbers are confirmed; final amended content is not.
-- Whether the 10 August 2026 SB 253 filings occurred.
-- The second EU reporting round, due 15 May 2026, has no published assessment.
-- Amsterdam, Singapore and Chile restrictions. No linkable primary instrument located.
+- No Commission assessment of the second EU reporting round; only the dashboard aggregate (030).
+- No published output from the AI energy measurement consultation, and no Article 40(2) standard.
+- The rating act's Official Journal number and entry into force.
+- FERC rulings on the November 2026 filings; filings by SPP, CAISO, ISO-NE and NYISO.
+- Whether SB 253 reports were filed by 10 November 2026, and how many.
+- Virginia data-centre water use: the SCC report is empty; the DEQ dashboard is due 1 January 2027.
+  The enacted text of Virginia HB 1393 and the bill-to-chapter mapping.
+- California, Florida and Oklahoma enacted texts; Utah HB 76 status.
+- New Jersey's 2026 data-centre energy and water reporting law (P.L. 2026, c.75), whose text was
+  not retrieved.
+- Any facility-level energy, water or emissions figure for a named AI or data-centre operator from
+  a mandatory regime.
+- India's announced policy, and the CEEW-Systemiq analysis of Indian data centres.

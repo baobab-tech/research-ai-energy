@@ -10,7 +10,7 @@
 
 Measured per-GPU power telemetry across the full Olmo 3 development pipeline shows that post-training the
 32B reasoning variant (Think) consumed 98,464 kWh of datacenter energy against 5,659 kWh for the 32B
-instruction variant — a factor of 17.4 — with 87% of the Think-specific post-training energy going to
+instruction variant — a factor the paper gives as 17 — with 87% of the Think-specific post-training energy going to
 reinforcement-learning-with-verifiable-rewards rollout generation, i.e. to the model generating reasoning
 traces for itself during training. Separately, experimentation, failed runs and ablations accounted for
 82.2% of total compute, against the ~50% previously reported for pretraining-focused pipelines. Final
@@ -23,13 +23,13 @@ training runs alone came to 1.95 GWh; the full development process came to ~12.3
 |--------|-------|-------------------|
 | 32B Think post-training | 96,561 GPU-hr → 98,464 DC kWh → 32,690 kg CO2 → 127 kL water | Measured GPU power x 1.74 server/IT x 1.2 PUE |
 | 32B Instruct post-training | 7,128 GPU-hr → 5,659 DC kWh → 1,878 kg CO2 → 7 kL | Same |
-| Ratio Think : Instruct post-training energy | 17.4x | Same cluster, same base model |
-| 7B Think vs Instruct post-training | 8,524 vs 4,646 DC kWh (1.8x) | Same |
+| Ratio Think : Instruct post-training energy | 17x as stated; 17.4x computed from the two kWh values | Same cluster, same base model |
+| 7B Think vs Instruct post-training | 8,524 vs 4,646 DC kWh | Same; ratio 1.8x computed here from the two values |
 | Share of Think post-training energy from RLVR rollouts | 87% | Per-stage measurement |
 | Final training runs, all variants | 1,485,329 GPU-hr; 1,947,330 DC kWh; 646,512 kg CO2; 2,512 kL | Sum of table 2 rows |
 | Total including development | ~12.3 GWh; 4,251 tCO2eq; 15,887 kL | Development = 82.2% of total compute |
 | Development share of compute | 82.2% (vs ~50% in prior pretraining-focused work) | Cluster accounting |
-| Datacenter overhead multiplier | 2.088x GPU power (1.74 server/IT x 1.2 PUE) | 1.74 from Epoch AI; PUE 1.2 self-reported for the cluster |
+| Datacenter overhead multiplier | 1.74 server/IT x 1.2 PUE (product 2.088x, computed here) | 1.74 from Epoch AI; PUE, carbon intensity and offsite WUE obtained from Cirrascale and its utility |
 | Carbon intensity | 0.332 kg CO2/kWh | Austin Energy (Texas), cluster-specific |
 | Water | WUE_onsite 0 L/kWh (closed loop), WUE_offsite 1.29 L/kWh | Water is entirely from power generation, not cooling |
 | Embodied (amortised, 4-yr) | 0.013 kg CO2eq and 0.003 L per GPU-hour | Authors call these "rough approximations"; vendors disclose nothing |
@@ -38,8 +38,8 @@ training runs alone came to 1.95 GWh; the full development process came to ~12.3
 
 Per-GPU power sampled at sub-second intervals on the actual training cluster (Cirrascale, Texas, NVIDIA
 H100-80GB HGX nodes). Datacenter power is derived as P_GPU x 1.74 x PUE, where the 1.74 factor covers
-non-GPU server and IT infrastructure — an improvement on the common practice of applying PUE to GPU power
-alone, which understates by roughly 40%. Carbon is energy x grid carbon intensity; water is energy x
+non-GPU server and IT infrastructure, which the authors present as an improvement on prior work that
+multiplied GPU power by PUE alone. Carbon is energy x grid carbon intensity; water is energy x
 (WUE_onsite + WUE_offsite). Operational figures are measured-then-scaled; carbon, water and embodied
 figures are estimated from published factors.
 
@@ -49,7 +49,8 @@ post-training recipe rather than to model size, cluster or grid.
 
 ## Limitations and conflicts
 
-Authors are at the organisation that built and released Olmo 3 (Ai2), so this is self-reported data about
+Funded by the US National Science Foundation (awards 2413244 and 2326610, and a CISE Graduate Fellowship
+under grant 2313998). Authors are at the organisation that built and released Olmo 3 (Ai2), so this is self-reported data about
 their own models — but reported in the direction that makes their own costs look larger, which is the
 opposite of the usual self-reporting bias. Carbon intensity is a grid annual average for one Texas
 utility, not hourly marginal; using annual average understates variance and may over- or under-state
@@ -72,5 +73,5 @@ figures quoted anywhere in the corpus: any figure for "the cost of training mode
 final run is understating total compute by roughly a factor of five.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: arXiv all:"reasoning models" AND all:"energy", sortBy=submittedDate

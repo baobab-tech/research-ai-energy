@@ -30,12 +30,16 @@ Top-down. AI-attributable power demand is inferred from AI hardware production a
 
 ## Limitations and conflicts
 
-De Vries-Gao runs Digiconomist, an advocacy-adjacent site that has published high-profile energy estimates for Bitcoin and AI and has been criticised for methodological opacity in the crypto case. He declares no competing interests and no external funding is stated; he is also employed by the Dutch central bank. The paper itself flags that the IEA baseline relies on proprietary datasets (IDC, Omdia, SemiAnalysis) that "cannot be easily validated" — so the carbon intensity input is unauditable. Nine companies were reviewed; ByteDance and CoreWeave publish no environmental data at all. The author disputes the IEA's own indirect water intensity of 1.04 L/kWh, citing Meta data implying 3.92 L/kWh (~4x higher), and uses the higher figure.
+Single author, affiliated with the VU Amsterdam Institute for Environmental Studies, Digiconomist (which he founded and which the paper describes as "dedicated to exposing the unintended consequences of digital trends") and De Nederlandsche Bank. He declares no competing interests and no funding statement is given. The paper itself flags that the IEA baseline relies on proprietary datasets (IDC, Omdia, SemiAnalysis) that "cannot be easily validated" — so the carbon intensity input is unauditable. Nine companies were reviewed; ByteDance and CoreWeave publish no environmental data at all. The author disputes the IEA's implied indirect water intensity of 1.04 L/kWh, noting Meta's reported 2024 figure of 3.92 L/kWh, almost four times higher, and applies 3.40 L/kWh, a weighted average derived from Meta, Apple and Google US data-centre disclosures for 2023.
 
 ## Relation to existing corpus
 
-Resolves an unsourced claim. The repository README (line 9) asserts "AI's 2025 GHG footprint is estimated at ~80 million tonnes CO2e (comparable to New York City)" with no supporting file anywhere in `research/`. This is that source. The README statement is defensible only if rewritten as a range (32.6-79.7 Mt), operational-only, and attributed to de Vries-Gao 2025. As currently written it presents an upper bound as a central estimate. No prior excerpt cites de Vries-Gao.
+The only estimate in this folder of AI-specific emissions at global scale. It builds on the IEA
+data-centre electricity estimates held at `research/ghg/023-iea-2025-energy-and-ai-datacentre-electricity.md`
+and `research/ghg/024-iea-2026-key-questions-energy-ai.md`, and inherits their unauditable inputs.
+Its water figures are the indirect-water side of the same model; the water folder holds the
+per-facility evidence. The "80 million tonnes" figure quoted in media is this paper's upper bound.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "origin of 80 million tonnes CO2e AI 2025 emissions New York City" -> PMC full text

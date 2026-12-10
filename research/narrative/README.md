@@ -1,99 +1,53 @@
 # The "AI for Climate" Narrative
 
-17 excerpts, every one verified against its source, examining claims that AI reduces emissions: the figures published, the counterfactuals
-they rest on, and the deployment evidence behind them.
+19 excerpts on claims that AI reduces more emissions than it adds: where the published figures come from, what they count, and what deployment evidence stands behind them.
 
 [Full index](_index.md)
 
-## The two largest published claims
+## Established figures
 
-**Google: 41 MtCO2e attributed to "AI solutions."** Google Earth accounts for 27.8 Mt of it, or
-68%. The method interviews developers about whether Earth imagery informed their projects "from
-siting to construction," then counts the full annual generation of every solar and onshore wind
-plant those developers built since 2020. No attribution fraction, no additionality test, and
-cumulative stock reported as an annual flow. Every line carries the footnote "The data and claims
-have not been independently verified" ([022](022-google-2026-enabled-emissions-41mt.md)). Google's
-own 2025 footprint was about 14.5 Mt. Microsoft publishes no quantified AI-for-climate figure.
+| Figure | Boundary | Status | Excerpt |
+|---|---|---|---|
+| AI could mitigate 5-10% of global GHG by 2030 (2.6-5.3 GtCO2e) | Global; basis stated as "our experience with a number of clients" | Consultancy claim, no method published | [030](030-bcg-2021-2023-ai-5-to-10-percent-claim-origin.md) |
+| 1.4 GtCO2 reduction in 2035, ~4% of energy-sector emissions (~5% in the IEA executive summary) | Industry, transport and buildings only; existing applications; adoption barriers assumed overcome; rebound excluded | Scenario (IEA Widespread Adoption Case) | [021](021-iea-2025-energy-and-ai-avoided-emissions-scenario.md) |
+| Data-centre indirect CO2 ~180 Mt today; 300 Mt (Base) to 500 Mt (Lift-Off) in 2035 | Electricity only, all workloads | IEA estimate and projection | [021](021-iea-2025-energy-and-ai-avoided-emissions-scenario.md) |
+| 3.2-5.4 GtCO2e/yr reduction by 2035, against +0.4-1.6 Gt/yr from AI and data-centre power | Power, meat and dairy, light vehicles; footprint at global-average grid intensity; rebound excluded | Model output | [031](031-stern-2025-ai-3-to-5-gt-vs-datacentre-netted.md) |
+| Net CO2 +0.47 to +1.8 Gt/yr (enabled 0.6-2.4 Gt/yr) | Global CGE; AI productivity gains in fossil and renewable supply at equal adoption; data centres excluded; CO2 only | Model output | [032](032-alpine-2026-cge-enabled-exceed-avoided-emissions.md) |
+| US net energy +2.16 quads (90% range +0.52 to +4.12) from AI adoption, against ~0.6 quads of US data-centre electricity | US end-use sectors, rebound included | Model output | [026](026-he-2026-adoption-side-net-energy-increase.md) |
+| 41 MtCO2e "enabled" by nine Google products in 2025; Google Earth 27.8 Mt (68%) | Counterfactual; no attribution fraction; plants built since 2020 counted in full each year | Corporate claim, not independently verified | [022](022-google-2026-enabled-emissions-41mt.md) |
+| ~2.9 MtCO2e "avoided" by Google PUE improvement, 2025 | Fleet PUE held at its 2008 value of 1.21 as counterfactual | Corporate claim, not independently verified | [024](024-google-2026-frozen-2008-pue-baseline-and-deepmind-claim.md) |
+| Microsoft–XTO Permian deal: ~6.7 MtCO2 added in 2025, 43% of Microsoft's 2024 market-based footprint | Extrapolated from vendor and press figures; EPA conventional-oil factor | Authors' estimate | [027](027-roussilhe-2026-ict-oil-and-gas-counting-own-goals.md) |
+| 82% of 523 environmental studies portray AI as positive; 92% of application-level, 53% of systemic | Literature to end-2024; sentiment coding | Systematic review count | [028](028-carmeno-2026-systematic-review-82-percent-positive.md) |
+| 4 of 66 LLM-for-HVAC studies reach pilot evidence; 0 report sustained deployment | Peer-reviewed, 2023 to March 2026 | Systematic review count | [025](025-neubauer-2026-llm-hvac-no-sustained-deployment.md) |
+| 2 of 14 methodological components common to five avoided-emissions guidance documents | Guidance documents | Document comparison | [023](023-okeeffe-brander-2026-avoided-emissions-methodology-comparison.md) |
+| 64.4% adaptation, 16% mitigation, 19.4% both, of 385 studies | Search string requires a resilience term | Systematic review count | [018](018-ai-climate-resilience-systematic-review-2025.md) |
 
-**IEA: 1,400 Mt.** The IEA's own text states there is "currently no momentum that could ensure
-the widespread adoption of these AI applications," that the impact "could be marginal," and that
-it "could be negated by rebound effects." The scenario gives no adoption rate, no counterfactual
-definition and no sectoral breakdown in text, and the IEA compares data-centre emissions
-against the figure without netting them from it. Two of its five named mechanisms, methane leak detection in
-oil and gas and gas plant efficiency, raise fossil-system productivity
-([021](021-iea-2025-energy-and-ai-avoided-emissions-scenario.md)).
+## How to read the numbers
 
-## The category is not standardised
+**Gross potential and net effect are different quantities.** The BCG, IEA and Stern figures count emissions-reducing applications only. The IEA and Stern et al. set a data-centre footprint beside the benefit and report no single net number ([021](021-iea-2025-energy-and-ai-avoided-emissions-scenario.md), [031](031-stern-2025-ai-3-to-5-gt-vs-datacentre-netted.md)). Neither includes rebound. The two models that include induced demand or fossil-supply effects both find a net increase ([026](026-he-2026-adoption-side-net-energy-increase.md), [032](032-alpine-2026-cge-enabled-exceed-avoided-emissions.md)).
 
-Across five avoided-emissions guidance documents, 14 methodological components appear and 2 are
-common to all five. All five lack specificity on at least half of their own components, and the
-single point of alignment, a life-cycle approach, still splits attributional from consequential
-([023](023-okeeffe-brander-2026-avoided-emissions-methodology-comparison.md)).
+**The global models disagree in sign because they count different channels.** Stern et al. model AI raising adoption of renewables, alternative proteins and EVs. Alpine et al. model AI raising productivity in fossil and renewable supply alike; equal gains add CO2, and renewables gains must be 4-5 times fossil gains to break even. A Shell-authored review expects AI to be a net CO2 source until "possibly beyond 2035" and computes no net figure ([033](033-devarakota-shell-2026-ai-net-zero-no-net-figure.md)).
 
-Assessments also omit AI-side emissions and the lag between carbon spent now and benefit realised
-later; a 3% carbon discount rate changes the conclusion
-([029](029-xu-2026-time-aware-carbon-cost-of-ai-decarbonization.md)). A systematic review finds
-83% of environmental studies portray AI's impact as positive, 72% cover only energy and CO2, and
-11% consider rebound ([028](028-carmeno-2026-systematic-review-83-percent-positive.md)).
+**The 1.4 Gt excludes the IEA's fossil-supply effects.** Methane leak detection and fossil-plant efficiency are modelled separately in the IEA report; fossil-plant efficiency alone is put at 850 MtCO2 a year. The IEA states there is "no momentum" toward the adoption its case assumes ([021](021-iea-2025-energy-and-ai-avoided-emissions-scenario.md)).
 
-## Deployment evidence
+**The 5-10% has no published derivation.** BCG's 2021 sentence calls it 5-10% "of that needed reduction" while giving a Gt range equal to 5-10% of total emissions; the two readings differ by a factor of two. The 2023 restatement, seven of whose fifteen authors work at Google, cites the 2021 sentence ([030](030-bcg-2021-2023-ai-5-to-10-percent-claim-origin.md)).
 
-**The DeepMind 40% cooling claim has never been independently verified.** One data centre, "a
-typical day of testing," July 2016. The promised publication never appeared and Google's 2026
-report does not mention DeepMind or restate the figure. Google's replacement efficiency claim of
-2.9 Mt freezes its 2008 PUE of 1.21 for seventeen years as the counterfactual and assumes the
-counterfactual energy would not have been matched with clean energy
-([024](024-google-2026-frozen-2008-pue-baseline-and-deepmind-claim.md)).
+**Corporate claims are unverified and unnetted.** Google's 41 Mt carries the footnote that the data and claims "have not been independently verified." Two-thirds of it comes from Google Earth imagery, which is not a machine-learning system, and is not offset against Google's own ~14.5 Mt ([022](022-google-2026-enabled-emissions-41mt.md)). The only netted line in the report is a contrails model: 380 tCO2e of compute against 3,000 tCO2e avoided. Microsoft publishes no quantified AI-for-climate figure.
 
-**HVAC, one of the five IEA mechanisms.** Of 66 LLM-for-HVAC studies, 4 reach pilot-level
-evidence and none reports sustained operational deployment
-([025](025-neubauer-2026-llm-hvac-no-sustained-deployment.md)). In wastewater treatment, almost
-all applications are predictive studies at small scale, with two full-scale operational digital
-twins identified ([020](020-ai-wastewater-treatment-limits-2025.md)).
+**Avoided-emissions accounting is not standardised.** Five guidance documents share 2 of 14 components ([023](023-okeeffe-brander-2026-avoided-emissions-methodology-comparison.md)). Assessments omit AI-side emissions and the lag between carbon spent and benefit realised; under discounting, the ranking of stylised cases reverses, and for the use-phase pair the net-impact break-even rate is well below the ~8.2% efficiency break-even ([029](029-xu-2026-time-aware-carbon-cost-of-ai-decarbonization.md)).
 
-## The net effect may be negative
+**Deployment evidence is thin.** The DeepMind 2016 claim of a 40% cooling-energy cut rests on one data centre and "a typical day of testing"; no independent verification exists, and Google's 2026 report does not restate it ([024](024-google-2026-frozen-2008-pue-baseline-and-deepmind-claim.md)). No LLM-for-HVAC study reports sustained deployment ([025](025-neubauer-2026-llm-hvac-no-sustained-deployment.md)). In wastewater treatment, two full-scale operational digital twins are identified, one covering only the sewer network ([020](020-ai-wastewater-treatment-limits-2025.md)). A catalogue of 55 green AI initiatives rests largely on vendor claims the authors say need empirical evaluation ([010](010-alzoubi-2024-green-ai-initiatives-validation-gap.md)).
 
-Modelled US net energy change from AI **adoption** is +2.16 quads (industry +1.25, transport
-+1.12, commercial −0.22), with signs robust in 88 to 99% of Monte Carlo draws, against roughly
-0.6 quads of current US data-centre electricity. The adoption side is the larger term and is
-where this literature looks least ([026](026-he-2026-adoption-side-net-energy-increase.md)).
+**The literature is skewed by what it studies.** Positive findings concentrate in application-level studies of tools designed to improve environmental performance; 11% of environmental studies address systemic effects ([028](028-carmeno-2026-systematic-review-82-percent-positive.md)). Resilience-framed AI research is mostly adaptation, a result of a search string that requires a resilience term ([018](018-ai-climate-resilience-systematic-review-2025.md)).
 
-The counter-case has contract evidence: 2% of ICT sector inputs go to oil and gas, and in 2022
-the ICT-to-oil-and-gas flow was more than 4x the ICT-to-renewables-and-nuclear flow. The
-Microsoft–XTO Energy Permian agreement implies about 6.7 MtCO2 of added emissions in 2025 alone,
-43% of Microsoft's own 2024 market-based footprint, and absent from its Scope 3
-([027](027-roussilhe-2026-ict-oil-and-gas-counting-own-goals.md)).
+**Macro panels do not measure AI as now used.** A 67-country panel proxies AI by industrial-robot stock over 1993-2019; the coefficient is -0.0018% footprint per 1% robot stock, beside an energy-use coefficient of +0.1673 in the same regression ([007](007-wang-2024-ai-ecological-footprints-67-countries.md)).
 
-## Where benefit claims hold
-
-Two macro-panel results are held here, and both are weaker than their headline readings.
-
-Technological innovation, proxied by resident patent applications, associates with a 0.33%
-long-run rise in the renewable share of final energy across the G-20 over 1995 to 2022
-([016](016-han-2025-technological-innovation-renewable-energy-g20.md)). No AI, computing or
-data-centre variable appears in the paper.
-
-AI, proxied by per-capita stock of industrial robots, associates with a 0.0018% fall in
-ecological footprint per 1% rise, across 67 countries over 1993 to 2019
-([007](007-wang-2024-ai-ecological-footprints-67-countries.md)). The energy-use control in the
-same regression is roughly 90x larger. The panel ends before generative AI, and system-GMM with
-internal instruments is not a causal design.
-
-The most-cited peer-reviewed statement that AI is a "transformative catalyst" for the energy
-transition reports no synthesis method, no adoption pathway and no netting of AI's own load
-([011](011-wang-2025-ai-energy-transition-catalyst.md)). It is held as the canonical instance of
-the claim, not as evidence for it.
-
-The distinction that decides these claims is between a measured deployment and a modelled
-association.
+**Attribution inside a data centre is structurally hard.** Practitioners report suppliers releasing energy data only under non-publication contracts and workloads that cannot be attributed to a device or service ([005](005-samuel-2024-carbon-accounting-uncertainty.md)). The hype literature's environmental figures are third-hand ([002](002-markelius-2024-ai-hype-planetary-costs.md)).
 
 ## Gaps
 
-- No source quantifies whether clean generation or interconnection capacity allocated to AI
-  displaces electrification. Queue data exists (8,200 projects, 2,061 GW queued, 13% of
-  2000 to 2020 capacity operational) but does not speak to displacement.
-- No 2026 systematic review assessing net AI climate impact end to end with the AI footprint
-  netted off.
-- The 4:1 adaptation-over-mitigation ratio ([018](018-ai-climate-resilience-systematic-review-2025.md))
-  holds within its corpus (385 studies, one denominator, p < 0.0001), but the search string
-  requires resilience terms, so it measures the composition of resilience-framed literature.
+- No source quantifies whether clean generation or interconnection capacity allocated to AI displaces electrification of heating, transport or industry.
+- No systematic review nets AI's footprint against claimed benefits. The two global models that set both sides against each other disagree in sign ([031](031-stern-2025-ai-3-to-5-gt-vs-datacentre-netted.md), [032](032-alpine-2026-cge-enabled-exceed-avoided-emissions.md)), and neither covers rebound and fossil-supply effects together with the data-centre footprint.
+- No public dataset or method supports the 5-10% figure ([030](030-bcg-2021-2023-ai-5-to-10-percent-claim-origin.md)).
+- No independent, measured, at-scale AI deployment with before-and-after data that also nets the AI system's own energy is held.
+- No company reports emissions enabled by AI it sells to oil and gas customers.

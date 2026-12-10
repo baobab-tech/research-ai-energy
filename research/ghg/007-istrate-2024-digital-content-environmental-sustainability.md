@@ -4,7 +4,7 @@
 **Source:** Robert Istrate, Victor Tulus, Robert N. Grass, Laurent Vanbever, Wendelin J. Stark, Gonzalo Guillén-Gosálbez
 **Type:** peer-reviewed (Nature Communications 15:3724)
 **URL:** https://doi.org/10.1038/s41467-024-47621-w
-**Published:** 2024-04
+**Published:** 2024-05
 
 ## Finding
 
@@ -40,12 +40,12 @@ Attributional LCA conducted to ISO 14040/14044 across 16 impact categories, with
 
 ## Limitations and conflicts
 
-Funded by NCCR Catalysis (Swiss National Science Foundation grant 180544); five of six authors are NCCR Catalysis affiliates. The authors declare no competing interests, and there is no industry funding or industry-supplied data. The study contributes no AI or machine-learning measurement: AI appears once, as a citation to other work, and the workload mix modelled is web, social media, video and music streaming and video conferencing. Its bearing on AI is as a boundary reference, since the 20-30% data-centre share is specific to streaming-dominated consumer traffic and cannot be carried over to accelerated compute, where the device-side term is near zero and the data-centre term dominates. A single global user archetype suppresses the very large variation in actual usage. Network energy is allocated per GB, an approach known to be sensitive to the assumed kWh/GB intensity and to overstate marginal traffic cost. The carrying-capacity denominator depends on an equal-per-capita sharing choice the authors acknowledge is contested, and the headline 41% figure moves between 7% and 55% purely on the choice of carbon budget probability.
+Funded by NCCR Catalysis (Swiss National Science Foundation grant 180544); five of six authors are NCCR Catalysis affiliates. The authors declare no competing interests, and there is no industry funding or industry-supplied data. The study contains no AI or machine-learning content: the workload mix modelled is web, social media, video and music streaming and video conferencing. Its bearing on AI is as a boundary reference, since the 20-30% data-centre share is specific to streaming-dominated consumer traffic and cannot be carried over to accelerated compute, where the device-side term is near zero and the data-centre term dominates. A single global user archetype suppresses the very large variation in actual usage. Network energy is allocated per GB, an approach known to be sensitive to the assumed kWh/GB intensity and to overstate marginal traffic cost. The carrying-capacity denominator depends on an equal-per-capita sharing choice the authors acknowledge is contested, and the headline 41% figure moves between 7% and 55% purely on the choice of carbon budget probability.
 
 ## Relation to existing corpus
 
-No direct overlap. The per-GB, per-user framing is orthogonal to the per-inference measurements in community/001 and to the facility-level reporting in policy/019 and policy/020.
+Agrees in direction with `research/ghg/006-berthelot-2025-environmental-impact-genai-services.md`, which also finds user terminals and networks carrying a large share of a digital service's footprint (45% of carbon for Stable Diffusion as a service). The per-GB, per-user framing is orthogonal to the per-query energy figures in `research/ghg/026-oviedo-2026-per-query-inference-energy.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: Nature Communications open-access PDF via DOI, text-extracted locally

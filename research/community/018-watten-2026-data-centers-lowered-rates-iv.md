@@ -14,12 +14,12 @@ Using state-level panel data and an instrument based on the 1947 Eisenhower Inte
 
 | Metric | Value | Boundary / method |
 |--------|-------|-------------------|
-| Elasticity, residential retail price to data-centre capacity | -0.04 (a 10% capacity rise → 0.4% price fall) | State-level IV, 2015-2024, inverse hyperbolic sine of capacity |
+| Elasticity, residential retail price to data-centre capacity | -0.035 (s.e. 0.014; weak-IV-robust 95% CI -0.121 to -0.014); the authors state a 10% capacity rise lowers prices "approximately 0.4%" | Table 2, within-region IV, 2015-2024, inverse hyperbolic sine of capacity |
 | Implied cumulative effect 2019-2024 | -6% for the average residential customer | Mean customer-weighted capacity growth of 160% |
-| First-stage F statistic | 7.8 (preferred specification) | Below the conventional weak-instrument threshold of 10 |
+| First-stage F statistic | 7.869 (preferred specification); 21.642 in the 2019-24 sample, where the elasticity is -0.017 | Below the conventional weak-instrument threshold of 10 in the preferred specification |
 | Inference | Anderson-Rubin test significant at 0.1%, rejecting positive effects | Weak-instrument-robust |
 | Commercial and industrial price effects | Same sign, smaller magnitude | Supplemental appendix |
-| Cross-state spillover elasticity | 0.007, not significant, instrument "quite weak" | |
+| Cross-state spillover elasticity | 0.007, not significant, instrument "quite weak" (first-stage F 0.6) | |
 | US data-centre share of electricity, 2024 | 4.5%, projected 9-17% by 2030 | EPRI 2026a; excludes cryptocurrency mining and hosting |
 | Reported 2021-2024 baseline | Demand +1.5%/yr, rates +5.2%/yr vs core CPI +5.8%/yr | EIA; real rates roughly flat |
 
@@ -31,7 +31,7 @@ The estimate is an *average* effect over a period ending in 2024. It is not a fo
 
 ## Limitations and conflicts
 
-Two of three authors are EPRI employees; EPRI is funded by the electric utility industry, which is the party arguing that data-centre load does not harm ratepayers and which earns a regulated return on the capital expenditure this load induces. The third author is at Watershed, a carbon-accounting firm. This does not make the econometrics wrong, but the result is exactly the one the funder would want, and the paper's framing ("Despite prevailing sentiment") is advocacy-adjacent.
+Two of three authors are EPRI employees; EPRI is funded by the electric utility industry, which is the party arguing that data-centre load does not harm ratepayers and which earns a regulated return on the capital expenditure this load induces. The third author is at Watershed, a carbon-accounting firm. The paper carries no funding statement. This does not make the econometrics wrong, but the result is exactly the one the funder would want, and the paper's framing ("Despite prevailing sentiment") is advocacy-adjacent.
 
 A first-stage F of 7.8 is weak by convention; the authors handle this with Anderson-Rubin inference rather than by finding a stronger instrument. The exclusion restriction is arguable — 1947 highway planning correlated with industrial geography, which plausibly affects electricity cost structures through channels other than data centres.
 
@@ -39,8 +39,8 @@ The authors' own caveats do most of the damage to any forward-looking use of the
 
 ## Relation to existing corpus
 
-Directly contradicts, on a different measure and period, the cost attribution in /Users/olivier/DEV/research-ai-energy/research/community/016-monitoring-analytics-2026-pjm-capacity-data-center.md. The two are reconcilable: PJM's monitor measures the capacity-market component in one RTO in 2025-2027 under binding scarcity, while this paper measures all-in average retail rates nationally through 2024 when capacity was slack. The disagreement is about whether the system is supply-constrained, which is the paper's own stated switch. No overlap with files 001-015.
+Directly contradicts, on a different measure and period, the cost attribution in /Users/olivier/DEV/research-ai-energy/research/community/016-monitoring-analytics-2026-pjm-capacity-data-center.md. The two are reconcilable: PJM's monitor measures the capacity-market component in one RTO in 2025-2027 under binding scarcity, while this paper measures all-in average retail rates nationally through 2024 when capacity was slack. The disagreement is about whether the system is supply-constrained, which is the paper's own stated switch.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "data centers electricity bills econometric study 2026 retail rates causal estimate counties peer reviewed" -> arXiv 2606.19777 full PDF

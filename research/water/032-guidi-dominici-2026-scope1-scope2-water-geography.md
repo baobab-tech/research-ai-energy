@@ -57,5 +57,5 @@ Three WUE values (0.2 / 0.8 / 1.5 L/kWh) are applied uniformly to all 472 facili
 No direct overlap. This is the facility-resolved version of the scope 1 / scope 2 argument made nationally in `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md` and per-query in `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md`. Note the three do not agree on the ratio: LBNL gets 1:12 indirect:direct for all US data centres (4.52 L/kWh indirect intensity), Guidi and Dominici get 1:3 for hyperscale (≈1.95 L/kWh implied), and the gap comes from different generation water factors and a lower assumed hyperscale WUE in LBNL. The divergence is itself a finding: the scope 2 multiplier is not settled. Independent of `research/water/028-ceres-2026-water-behind-the-watts.md`, which uses withdrawals; this one uses consumption throughout.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "2026 study data center siting water stressed basins" → arXiv 2607.02531; full PDF retrieved

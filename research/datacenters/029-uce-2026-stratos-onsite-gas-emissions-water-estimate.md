@@ -18,7 +18,7 @@ For the proposed Stratos campus in Box Elder County, Utah, which proposes 9 GW o
 | NOx | 1,857 tons a year | About 12,000 tons a year | Turbines: EPA CAMPD data; engines: per-unit emissions of the Joule Capital Partners approval order (Millard County) scaled to 9 GW |
 | CO₂ | 30.2 million tons a year (+55% on Utah's CO₂) | 41 million tons a year (+75%) | Same |
 | Water to operate the plant | 16.6 billion gallons a year | 2 billion gallons a year | UCE estimate (source numbered 4 on the page); roughly 25,000 and 3,000 Olympic pools |
-| Water per kWh, my arithmetic | About 0.8 L/kWh | About 0.1 L/kWh | 9 GW running all year is 78.8 TWh; UCE states no capacity factor |
+| Water per kWh, excerpt author's arithmetic | About 0.8 L/kWh | About 0.1 L/kWh | 9 GW running all year is 78.8 TWh; UCE states no capacity factor |
 | Levelized cost | About $100/MWh | About $120/MWh | UCE |
 | Availability | Turbines not available for 5 to 7 years | Engines available now | UCE |
 
@@ -35,5 +35,5 @@ An advocacy organisation's estimate for a project with little public information
 Shows on-site gas water use varying about eightfold with generator technology, and sets it against the grid-mix intensities in `research/water/045-beg-2025-texas-data-centre-water-white-paper.md` (natural-gas plants 0.2 to 1.1 gal/kWh consumed, about 0.8 to 4.2 L/kWh) and the 4.52 L/kWh national figure in `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`. The comparison suggests on-site gas can use less water per kWh than the grid average while emitting local NOx, which is the trade-off in `research/datacenters/026-gauld-2026-satellite-nox-colossus-2-southaven.md` and `research/datacenters/025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md`. The comparison depends on UCE's unreported capacity factor and plant design, so it is a pointer, not a finding.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: Serper web search "data center on-site gas generation water consumption power plant cooling study" (2026-10); page fetched via Jina Reader and read in full

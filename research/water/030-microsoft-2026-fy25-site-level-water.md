@@ -9,7 +9,7 @@
 
 ## Finding
 
-Microsoft announced that FY25 replenishment (14.2 million m3, third-party quantified) exceeded global withdrawals (13.266 million m3) for the first time. The site-level table published for the first time in this report shows how that aggregate is composed: of 28 disclosed datacenter locations, seven have any delivered replenishment volume, and replenishment is concentrated where withdrawal is small — Querétaro, Mexico replenishes 59x its own withdrawal and Madrid 34x, while Boydton VA (362 ML), Ashburn VA (239 ML), Chicago (204 ML) and Dublin (18 ML) have delivered none. Microsoft states the intention to move to a watershed-by-watershed basis, which is an acknowledgement that the current claim is a global sum. Site water intensity spans roughly 70x across the fleet, from 0.014 L/kWh (Dublin) to 1.03 L/kWh (Phoenix).
+Microsoft announced that FY25 replenishment (14.2 million m3, third-party quantified) exceeded global withdrawals (13.266 million m3) for the first time. The site-level table published for the first time in this report shows how that aggregate is composed: of 29 disclosed datacenter locations, seven have any delivered replenishment volume, and replenishment is concentrated where withdrawal is small — Querétaro, Mexico replenishes 59x its own withdrawal and Madrid 34x, while Boydton VA (362 ML), Ashburn VA (239 ML), Chicago (204 ML) and Dublin (18 ML) have delivered none. Microsoft states the intention to move to a watershed-by-watershed basis, which is an acknowledgement that the current claim is a global sum. Withdrawal per unit of site electricity spans roughly 90x among the 18 sites above 40 GWh, from 0.014 L/kWh (Dublin) to 1.25 L/kWh (Singapore); Querétaro, at 6 GWh, reaches 2.99 L/kWh.
 
 ## Key Data
 
@@ -49,7 +49,7 @@ Water stress = WRI Aqueduct high or extremely high baseline water stress.
 
 ### Datacenter WUE and site-level disclosure (Table 15, FY25)
 
-Global average WUE 0.27 L/kWh; 25% reduction against a 2022 baseline; 2030 target is a 40% reduction. Phoenix WUE improved 23% YoY. Summing the 28 disclosed locations: 15.91 TWh and 4,717 ML withdrawal, a fleet withdrawal intensity of 0.296 L/kWh.
+Global average WUE 0.27 L/kWh; 25% reduction against a 2022 baseline; 2030 target is a 40% reduction. Phoenix WUE improved 23% YoY. Summing the 29 disclosed locations: 15.93 TWh and 4,717 ML withdrawal, a fleet withdrawal intensity of 0.296 L/kWh (excerpt arithmetic on Table 15).
 
 | Location | Electricity (MWh) | Withdrawal (ML) | Implied L/kWh | Replenishment (ML) |
 |----------|------------------:|----------------:|--------------:|-------------------:|
@@ -88,8 +88,8 @@ Specific accounting gaps:
 
 ## Relation to existing corpus
 
-No direct overlap — the corpus had no corporate water disclosure and `research/water/_index.md` records "No peer-reviewed papers assess Microsoft/Google/Meta 'water positive' methodologies" as a key gap. This supplies the primary document those assessments would have to work from. Supports the general critique in `research/washing/027-trencher-2024-offset-quality-base-rate.md` with the specific numbers. The pooled-portfolio replenishment documented for Google and Amazon in `research/washing/023-water-positive-pledge-accounting-2026.md` appears here in Microsoft's site table, where the delivered volumes sit away from the largest withdrawals. The absent scope-2 water connects to `research/water/028-ceres-2026-water-behind-the-watts.md` and `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`. The 0.27 L/kWh fleet WUE is the value used as Microsoft's parameter in `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md`.
+The same Microsoft FY2025 Fact Sheet and report are held in `research/ghg/029-microsoft-2026-sustainability-report-fy25.md` (emissions totals and Scope 2), `research/washing/017-microsoft-2026-unbundled-rec-withdrawal.md` (the unbundled-REC accounting change) and `research/washing/026-restated-climate-targets-2026.md` (discontinued carbon-neutral and renewable-percentage metrics). None of those covers water; this file holds the water findings. Direct counterpart to `research/water/031-google-2026-fy2025-water-disclosure.md`, which reports consumption per site where Microsoft reports withdrawal only. The pooled-portfolio replenishment documented for Google and Amazon in `research/washing/023-water-positive-pledge-accounting-2026.md` appears here in Microsoft's site table, where the delivered volumes sit away from the largest withdrawals; the general offset-quality critique is in `research/washing/027-trencher-2024-offset-quality-base-rate.md`. The absent scope-2 water connects to `research/water/028-ceres-2026-water-behind-the-watts.md` and `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`. The 0.27 L/kWh fleet WUE is the value used as Microsoft's parameter in `research/water/027-sharma-2026-water-cost-of-intelligence-boundary.md`.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "Microsoft 2026 environmental sustainability report FY2025 water"; both PDFs downloaded from cdn-dynmedia-1.microsoft.com, text via pdftotext; per-site L/kWh computed from Table 15

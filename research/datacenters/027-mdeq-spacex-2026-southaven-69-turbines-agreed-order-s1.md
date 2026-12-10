@@ -40,8 +40,8 @@ The order is an agreement between the regulator and the operator, and its premis
 
 ## Relation to existing corpus
 
-Gives the current fleet size and controls behind `research/datacenters/025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md` and `research/community/022-naacp-xai-2026-memphis-turbines-clean-air-act.md`, whose turbine counts date from February to April 2026. The measured emissions from this fleet are in `research/datacenters/026-gauld-2026-satellite-nox-colossus-2-southaven.md`.
+Gives the current fleet size and controls behind `research/datacenters/025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md` and `research/community/022-naacp-xai-2026-memphis-turbines-clean-air-act.md`, whose turbine counts date from February to April 2026. The measured emissions from this fleet are in `research/datacenters/026-gauld-2026-satellite-nox-colossus-2-southaven.md`. In October 2026 the federal court in the NAACP suit held that the plant is not a mobile source and is not exempt from Clean Air Act permitting (`025-selc-earthjustice-2026-xai-memphis-unpermitted-turbines.md`), which rejects the premise this order rests on.
 
 ---
-Retrieved: 2026-10-25
-Search: Serper web search "xAI Colossus 2 Southaven Mississippi gas turbines permit emissions 2026" (2026-10) and SpaceX S-1 on SEC EDGAR; order and S-1 text read and summed locally
+Retrieved: 2026-12-10
+Search: order PDF re-fetched and Appendix A re-summed (69 rows, 1,775.72 MW nameplate, 1,702 MW output, 14 SCR units); S-1 re-fetched from SEC EDGAR and passages re-checked

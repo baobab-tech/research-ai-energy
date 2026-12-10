@@ -56,5 +56,5 @@ Single author, preprint, not peer reviewed. Funded by the ClimateWorks Foundatio
 Bears on why `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md` (about 12:1 indirect to direct), `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md` (3:1) and `research/water/034-crs-2026-data-centers-water-faq.md` (1.5:1) differ: the review identifies the hydropower evaporation convention as the least-declared assumption in the literature, which is the cause the README already traces. Shows EWIF values for the same eGrid subregions differing across three published sources because of hydropower allocation and system-boundary choices. The WUE definitions apply to the EU figure in `research/policy/028-ec-2026-com-500-data-centre-energy-efficiency-report.md`, which is water input, and to the withdrawal-against-consumption split among hyperscalers in `research/water/039-iea-2026-powering-ai-wue-measures-water-stress.md`.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: OpenAlex title_and_abstract.search "data center water" from 2026-08-20 → arXiv API record confirmed (title, author, date); PDF downloaded and extracted with pdftotext -layout

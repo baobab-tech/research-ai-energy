@@ -41,6 +41,8 @@ Boundary mismatch is the central problem: IEA's 415 TWh and LBNL's 192 TWh are p
 
 **Same source as `../ghg/023-iea-2025-energy-and-ai-datacentre-electricity.md`**, which captures the IEA baseline itself. This file is retained for a materially different finding: the arithmetic verification of the circulating US-share claim, which requires combining the IEA denominator with a separate US numerator and which neither source states on its own. For the IEA figures and their limitations as a standalone dataset — including that the IEA reports no AI-specific figure and attributes AI through an "accelerated servers" hardware proxy — cite the ghg file. Cite this one only for the share calculation and its boundary caveat. Supplies the global denominator that `016-lbnl-2026-us-dc-energy-2025-update.md` does not provide.
 
+The IEA's *World Energy Outlook 2026* (`031-iea-2026-weo-data-centre-electricity-capacity.md`) gives later figures on one dataset: data-centre and AI demand of just under 500 TWh today, with the United States at about 200 TWh. On those two numbers the US share is about 40% (excerpt author's arithmetic), the figure the circulating claim used.
+
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: WebSearch "US 40% of world data center electricity 2026 dataset IEA Ember"; Serper "IEA Energy and AI Observatory 2026 data centre electricity consumption by country". Forbes article itself returned HTTP 403 to automated retrieval and was not read.

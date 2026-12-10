@@ -4,7 +4,7 @@
 **Source:** Siddik (Virginia Tech), Shehabi (Lawrence Berkeley National Laboratory) and Marston (Virginia Tech), 2021
 **Type:** peer-reviewed (*Environmental Research Letters* 16(6):064017; open access)
 **URL:** https://iopscience.iop.org/article/10.1088/1748-9326/abfba1
-**Published:** 2021-06
+**Published:** 2021-05 (online 2021-05-21; issue 16(6), June 2021)
 
 ## Finding
 
@@ -24,16 +24,16 @@ For 2018, the authors estimate that US data centres' blue-water footprint was 1.
 
 ## Methodology
 
-Spatially resolved records of data centres, power plants, water utilities and wastewater plants, with county-level data-centre electricity assigned to the balancing authority that serves it. Plant-level water consumption comes from EIA where reported; plants not reporting get national fuel-type averages. Annual resolution, average mix. The cooling-tower blowdown assumes 5 cycles of concentration. Scarcity weighting uses a water stress index per subbasin. The paper's hydropower treatment is not examined in the sections read.
+Spatially resolved records of data centres, power plants, water utilities and wastewater plants, with county-level data-centre electricity assigned to the balancing authority that serves it. Plant-level water consumption comes from EIA where reported; plants not reporting get national fuel-type averages. Annual resolution, average mix. The cooling-tower blowdown assumes 5 cycles of concentration. Scarcity weighting uses a water stress index per subbasin. Following Grubert, all reservoir evaporation is assigned to the dam's primary purpose (for example hydropower), so hydro-supplied electricity carries reservoir evaporation in the indirect term.
 
 ## Limitations and conflicts
 
-Direct use is assumed at 1.8 m³/MWh for every facility, not metered, and the data-centre inventory is 2018, before the generative-AI build-out. The indirect term inherits EIA plant water data, which cover only plants above 100 MW that report water consumption. Funding: a National Science Foundation grant (INFEWS) for one author; LBNL is supported by the DOE Office of Science. No industry funding is stated. The LBNL co-author later led the 2024 national report held as `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`.
+Direct use is assumed at 1.8 m³/MWh for every facility, not metered, and the data-centre inventory is 2018, before the generative-AI build-out. The indirect term inherits EIA plant water data, which cover only plants above 100 MW that report water consumption. Funding: National Science Foundation Grant ACI-1639529 (INFEWS/T1) for Marston; LBNL is supported by the DOE Office of Science. No industry funding is stated. The LBNL co-author later led the 2024 national report held as `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md`.
 
 ## Relation to existing corpus
 
 An earlier independent national estimate of the indirect share, by the lead author of `research/water/029-shehabi-2024-lbnl-direct-vs-indirect-water.md` and a related research group. Its scarcity-weighted result qualifies the view that indirect water dominates: by volume about three-fourths is indirect, but direct use is over 40% of the scarcity-weighted burden, which agrees with the site-level exposure in `research/water/036-rosa-2026-global-data-centres-water-gap-exposure.md` and `research/water/033-akinade-2026-water-consumption-impact-utility-burden.md`. Compare the later shares in `research/water/032-guidi-dominici-2026-scope1-scope2-water-geography.md` and `research/water/045-beg-2025-texas-data-centre-water-white-paper.md`.
 
 ---
-Retrieved: 2026-10-25
+Retrieved: 2026-12-10
 Search: independent-source sweep for the electricity share of data-centre water (2026-10-25); full text fetched via Jina Reader from iopscience.iop.org

@@ -1,92 +1,17 @@
 # Research Queue
 
-Last updated: 2026-11-09
+Last updated: 2026-12-10
 
 ## State
 
-151 excerpts, one file per finding. Every excerpt has been read against its source, carries a
-stated system boundary, and records funding and affiliation.
+204 excerpts across eight folders (community 20, datacenters 31, frugal 26, ghg 34, narrative 19,
+policy 24, washing 17, water 33). The 2026-12-10 full rescan re-pulled every held excerpt except
+the user-supplied copies (`Retrieval: manual`) and ghg/033-034, checked each for a newer version,
+and confirmed its numbers against the current text. Searches covered work published from
+2026-09-01. Search detail is in `_log.md` under 2026-12-10.
 
-## Complete
-
-**2026 refresh.** Eight parallel searches across GHG, water, data centres, grid and community,
-policy, greenwashing, frugal AI and the AI-for-climate narrative. 84 excerpts now in the corpus
-come from that pass and the work after it, drawing on agency reports, grid-operator data,
-regulatory filings and corporate disclosures.
-
-**Verification.** All 148 pre-existing excerpts were re-pulled against full text. 42 survived
-and were rewritten; the rest were removed. Removals fell into five groups: sources with no AI or
-data-centre content whose relevance had been asserted by the excerpt, duplicate write-ups of one
-source, files whose headline claims were not in the cited paper, one file citing the wrong paper
-entirely, and files whose claims inverted what the source states.
-
-## 2026-10-25 water update
-
-Nine excerpts added (water 036-041, policy 027-029), then four more from user-supplied copies (water 042-043, policy 030-031; marked `Retrieval: manual` and protected from pruning, see CLAUDE.md rule 12). Corrections to water/027, 030, 035,
-policy/024 and washing/023, and to the statements in README.md, RESEARCH_PLAN.md and the water
-and policy READMEs that every state disclosure bill failed. Other folders were not re-audited.
-
-Needs manual retrieval (blocked to automated routes):
-
-- [ ] Albatayneh 2026, *Resources, Conservation and Recycling* (Texas water-energy-food stress),
-      doi 10.1016/j.resconrec.2026.109144
-- [ ] Wang et al. 2026, *J. Cleaner Production* (WUE across China), doi 10.1016/j.jclepro.2026.149559;
-      Brahmbhatt et al. 2026 (burden shifting), SSRN 6722099
-- [ ] Kordani et al. 2026, *Discover Sustainability* (water and carbon in cooling), doi 10.1007/s43621-026-04733-1
-- [ ] Warren Senate report, 2 October 2026
-- [ ] UNECE slide decks linked from the Sustainable Data Centres page (403): `unece.org/sites/default/files/2026-07/EN-data-centers_0.pdf` and `2026-10/EN-data-centers-CA-KAZ-NPD-Sept-2026.pdf`
-- [ ] Commission dashboard: the Data sheet and the 2024 period for comparison (only the 2025 overview was supplied)
-- [ ] University of Minnesota, "Data Centers, Water, and Energy: Considerations for Local Government Decision-making in Southeast Minnesota" (openalex W7223427921). The PDF supplied, ESMC report 26-03, is the Southeast Minnesota Community Needs Assessment and has no data-centre content
-
-Leads not yet chased: Mistral Large 2 LCA and Altman's 0.32 mL as primaries; CEEW and Systemiq 2026
-report on India; Environmental Law Institute analysis; Thames Water document behind the Global Action
-Plan range; arXiv 2603.02705 ("Small Bottle, Big Pipe"; check against water/033); AWWA "Cooling the
-Cloud"; the University of Michigan estimate of 14 billion gallons off-site cited by Bloomberg; Meta's
-calendar-2025 data when published.
-
-## 2026-10-25 independent-source pass
-
-Six excerpts added from independent sources (water 044-045; datacenters 026-029), after the user
-questioned whether the water findings leaned on industry framing. Corrections to datacenters/025,
-community/022 and water/035.
-
-Pointers and leads not yet written:
-
-- [ ] PEC / EmPower Analytics COBRA study (Vantage VA2, Sterling): modelled, permit-based, commissioned
-      by an advocacy group
-- [ ] SELC / EmPower health-damage study of the 41 permanent turbines: only SELC's press release was
-      supplied ($30-44M a year in health damages; up to 0.5 µg/m³ PM2.5; commissioned by SELC, led by
-      Dr. Michael Cork). The study itself is on SELC's ShareFile
-      (southernenvironment.sharefile.com/share/view/eb945349f3c14a12/foc0fb51-03a4-405e-9198-b5f76b4661b2); paste the PDF to write the excerpt
-- [ ] EPA's 2026 turbine rule (temporary-turbine category, reduced monitoring) cited by the
-      Environmental Protection Network; chase the Federal Register notice
-- [ ] EDF analysis of presidential air-pollution exemption requests (Grist, 2026-02-24)
-- [ ] Pecos County, Texas (Pacifico, Amazon-tied) TCEQ turbine permit of 2026-01-21 and the Hilliard,
-      Ohio Bloom fuel-cell permit: read only via secondary pages
-- [ ] Texas rows for community/024 (Environmental Integrity Project: 32 plants, 287 Mt GHG, 20,000 t NOx)
-- [ ] Siddik et al. 2024 (*Water Resources Research*) and Meta's primary indirect-water figure
-
-## Manual retrievals, 2026-10-26
-
-Water 046 (Privette et al., publisher PDF), community 028 (VCU report PDF) and community 029 (Reuters
-text) were read from copies the user supplied and carry `Retrieval: manual`. This also clears two
-items from the 2026-10-25 lead list above (VCU, Reuters) and the earlier Privette item.
-
-## Next
-
-Open questions are in RESEARCH_PLAN.md. Most tractable:
-
-- [ ] Privette, Barros & Cai (*AGU Advances* 2026) on water boundaries. Gold OA, but Wiley serves
-      a Cloudflare interstitial to every automated route including Jina Reader; needs a manual
-      download or library access
-- [ ] Meta and Amazon FY2025 disclosures when published; Meta's latest covers calendar 2024
-- [ ] Second EU Article 12 reporting round, due 15 May 2026, once assessed
-- [ ] FERC order text and the RTO compliance filings due 17 August 2026; ferc.gov and
-      elibrary.ferc.gov block automated retrieval
-- [ ] Wang et al. 2025 (*Energy Strategy Reviews*), held at narrative/011 from the publisher
-      abstract only; ScienceDirect serves a Cloudflare interstitial to every automated route
-
-Standing item: no source publishes GW energised per year.
+Excerpts that could not be re-pulled and still carry an earlier Retrieved date: narrative/023,
+policy/002, policy/015, policy/019, water/029.
 
 ## Before the next pass
 
@@ -94,26 +19,84 @@ Read METHOD.md. An update is audit, search, verify, prune, rebuild. The Septembe
 added 82 excerpts without reopening any existing file, and verification afterwards found the
 corpus's most-quoted figure was not in its cited paper.
 
-## 2026-11-09 Bloomberg explainer pass
+The `JINA_API_KEY` in `.env` returned HTTP 401 on 2026-12-10.
 
-Three excerpts added (ghg 033-034, datacenters 030) from the primaries a Bloomberg explainer
-(2026-11-08, pasted by the user) points to. Bloomberg itself is not written up. Other folders were
-not re-audited.
+## Needs manual retrieval
 
-Leads not yet chased:
+Blocked to automated routes. A user-supplied copy is written up with `Retrieval: manual`.
 
-- [ ] CLEER technical report PDF (`CLEER-Text-0926.pdf`) and accounting PDF (`CAIEC-0926.pdf`): the
-      web versions were read, sections 5 (clustering distances), 9 (model development), 11
-      (sensitivities) and the annexes were not
-- [ ] Holbrook et al. 2026 (behind-the-meter generation mix, ~75 GW), cited by the CAIEC document
-- [ ] Google 2026 Environmental Report: the page did not render via Jina. Bloomberg attributes the
-      0.24 Wh, 33x and 44x figures to it; the corpus holds them from the August 2025 paper
-      (water/017, May 2024 to May 2025). Check whether the 2026 report restates or updates them
-- [ ] Sierra Club analysis (new US data centres emit more CO2 than Mexico by 2030, permit-based)
-- [ ] RMI estimate of cement emissions from US AI facilities to 2030 (415,000 cars)
-- [ ] EPRI 2024 whitepaper 3002028905 (ChatGPT query vs Google search, ~10x)
-- [ ] Hugging Face / Luccioni AI + Environment primer (cooling "as much as 40%" of data-centre energy)
-- [ ] Delta Electronics claim (0.5% power-supply efficiency gain = ~5 TWh and 2 Mt CO2 a year); vendor claim
-- [ ] Morningstar report on AI disclosure; Watershed AI emissions framework (US PUE 1.45)
-- [ ] Bloomberg 2026-09-03 article on the Vals report ("10,000 times" per-task claim, absent from the Vals text)
-- [ ] CLEER dashboard states "Water soon"; re-check when water per session is published
+Held excerpts that could not be re-checked:
+
+- [ ] narrative/023 O'Keeffe & Brander, doi 10.1016/j.jclepro.2026.147672 (CC BY; ScienceDirect and Edinburgh repository blocked)
+- [ ] policy/002 IMF WP/24/65
+- [ ] policy/015 and policy/019 EUR-Lex texts
+- [ ] water/029 LBNL 2024 US Data Center Energy Usage Report (`escholarship.org/content/qt32d6m0d1/qt32d6m0d1.pdf`)
+
+Sources not yet held:
+
+- [ ] Sierra Club, "Artificial Intelligence, Real Pollution" (Nov 2026): `sierraclub.org/sites/default/files/2026-11/artificialintegrity_report_pdf.pdf`
+- [ ] Warren Senate report, October 2026: `warren.senate.gov/wp-content/uploads/2026/10/471703-ai-data-center-boom-cost-Digital-8.5x11.pdf`
+- [ ] CEEW-Systemiq India data-centre study (Feb 2026): `ceew.in/sites/default/files/ceew-data-centre-study-web-ready-final.pdf`
+- [ ] NY Executive Order 62, statewide data-centre moratorium (14 Jul 2026): `governor.ny.gov/sites/default/files/2026-07/EO_62.pdf`
+- [ ] New Jersey P.L. 2026 c.75 (S3379, energy and water reporting): `pub.njleg.gov/Bills/2026/PL26/75_.PDF`
+- [ ] Wang et al. 2025, *Energy Strategy Reviews* (deleted from narrative as abstract-only; gold OA): `sciencedirect.com/science/article/pii/S2211467X24003092`
+- [ ] Guidi et al. 2026, *Nature Sustainability* main text (ghg/030 rests on the abstract, SI and Peer Review File)
+- [ ] Siddik et al. 2024, *Water Resources Research*, doi 10.1029/2024WR038350 (the Water IMPACT method OpenAI uses)
+- [ ] Albatayneh 2026, doi 10.1016/j.resconrec.2026.109144; Wang et al. 2026, doi 10.1016/j.jclepro.2026.149559; Kordani et al. 2026, doi 10.1007/s43621-026-04733-1; Brahmbhatt et al. 2026, SSRN 6722099; JCP doi 10.1016/j.jclepro.2026.149874; ESS Open Archive 10.22541/essoar.15013562
+- [ ] AWWA 2026 "Cooling the Cloud" utility guidance (form-gated)
+- [ ] TSMC 2025 Sustainability Report: `esg.tsmc.com/file/public/2025-TSMC-Sustainability-Report-e.pdf`
+- [ ] "CO2ST of Agentic AI", doi 10.1145/3821402.3830115; de Vries 2023 *Joule*, doi 10.1016/j.joule.2023.09.004 (checks EPRI's 2.9 Wh)
+- [ ] ISO/IEC TR 20226:2025, CEN/CLC/TR 18145:2025, AFNOR Spec 2314 (paywalled standards)
+- [ ] BeZero ratings of the 14 Microsoft-portfolio carbon projects (platform login)
+- [ ] Microsoft 2026 Environmental Sustainability Report main PDF (the fact sheet is held)
+- [ ] April 2026 signatory statement opposing the GHG Protocol Scope 2 revision
+- [ ] Virginia DEQ assessment of the Vantage VA2 on-site gas plant, Ashburn (reported emissions from an operating 132 MW plant)
+- [ ] Ohio EPA permit for the AEP Hilliard fuel cells; Texas governor's ERCOT data-centre audit directive
+- [ ] Verrus "Beyond PUE" white paper (gated); DELTa Q3 2026 update (sign-up form)
+- [ ] Court orders in NAACP v. xAI (October 2026), read only through Earthjustice quotes; the orders are on SELC's ShareFile
+- [ ] UNECE slide decks and ACCC page for the Lighthouse admissibility decision (403)
+- [ ] Commission EED dashboard Data sheet and 2024 period; University of Minnesota Southeast Minnesota local-government report (openalex W7223427921)
+
+## Leads not yet chased
+
+Datacenters and grid:
+
+- [ ] ERCOT Batch Zero verification report (due at PUCT 2026-12-10, Docket 59220) and any notice lifting the energisation pause
+- [ ] Dominion Q3 2026 investor presentation (contracted and connected data-centre capacity)
+- [ ] Duke Energy Progress companion order to datacenters/039
+- [ ] arXiv 2605.23918 v2 (idle GPU "parking tax", production telemetry)
+
+GHG and frugal:
+
+- [ ] Google 2026 report: Ironwood ~3.7x compute carbon intensity against TPU v5p (extends ghg/027)
+- [ ] ITU-T L.1801 (02/2026) LCA guidelines for AI systems
+- [ ] arXiv 2610.41672, 2611.10315, 2611.11696, 2611.27189 (agent and MoE energy measurements)
+- [ ] Anthropic IPO filing environmental content; Oracle Project Jupiter environmental data
+- [ ] CLEER technical PDFs (`CLEER-Text-0926.pdf`, `CAIEC-0926.pdf`) sections 5, 9, 11 and annexes; CLEER water per session (still "Water soon")
+
+Water:
+
+- [ ] Thames Water primary for the Global Action Plan 30 / 270 Ml/d figures
+- [ ] Meta's water-restoration series: annual or cumulative
+- [ ] ICWP Data Center Quick Reference Guide (Oct 2026); House of Commons Library CBP-10315 (Nov 2026); *Water Policy* doi 10.2166/wp.2026.233; PUCT water study due 31 Dec 2026; SSRN "Cloud Capital's Hidden Thirst" (Sep 2026)
+
+Policy:
+
+- [ ] Commission assessment of the second Article 12 reporting round
+- [ ] Official Journal number for the rating-scheme act C(2026) 3472; COM(2026) 501 and 502
+- [ ] FERC large-load filings by SPP, CAISO, ISO-NE and NYISO, and any FERC ruling on the November PJM and MISO filings
+- [ ] Virginia bill-to-chapter mapping and HB 1393 final text; California chaptered bills behind policy/027
+- [ ] Whether SB 253 reports were filed by 10 November 2026
+- [ ] Spain's 80% hourly clean-energy matching rule for data centres (Nov 2026); EU data-centre label proposal on 15-minute matching; EU Directive 2024/825 on environmental claims (applies from 27 Sep 2026)
+- [ ] Antalya AI Pledge (ITU, 2026-11-16); EU April 2026 consultation on measuring AI energy
+
+Washing and narrative:
+
+- [ ] Nvidia SBTi withdrawal (December 2026): needs an Nvidia or SBTi primary
+- [ ] Amazon interim carbon-intensity goal
+- [ ] GHG Protocol public consultation summary of feedback (2026-08-25)
+- [ ] Microsoft CDR Lessons Learned 2026 and its 2026 removal-purchase pause
+- [ ] Texas rows of community/024: the 20,000 t NOx figure needs EIP's spreadsheet
+
+Standing item: no source publishes GW energised per year nationally. ERCOT's approved and observed
+large-load figures (datacenters/034) cover Texas only.

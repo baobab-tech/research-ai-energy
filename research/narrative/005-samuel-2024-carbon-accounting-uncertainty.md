@@ -40,5 +40,5 @@ The authors state the sample's limits directly: 24 participants, no low- or midd
 Supplies the practitioner-level mechanism behind the boundary disputes that decide the figures elsewhere in this folder. The interviewee complaint that suppliers permit use of energy data only under non-publication contracts is the upstream condition for the unverifiability noted in `narrative/022-google-2026-enabled-emissions-41mt.md`, whose every line carries the footnote that the claims have not been independently verified. The observation that widening the boundary increases indeterminacy while narrowing it drops emissions is the same tension that `narrative/023-okeeffe-brander-2026-avoided-emissions-methodology-comparison.md` finds unresolved across five avoided-emissions guidance documents.
 
 ---
-Retrieved: 2026-09-19
+Retrieved: 2026-12-10
 Search: DOI 10.3390/su16052017; MDPI open-access PDF extracted locally

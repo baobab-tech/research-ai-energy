@@ -4,34 +4,33 @@
 **Source:** Bundesnetzagentur (German Federal Network Agency), AI Service Desk — "Energy and resource efficiency"
 **Type:** official guidance / national competent authority
 **URL:** https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/12_EnergyEfficiency/start.html
-**Published:** page current as retrieved 2026-09-19
+**Published:** page current as retrieved 2026-12-10
 
 ## Finding
 
-Article 40(2) of the AI Act obliges the Commission to issue standardisation requests covering "reporting and documentation processes to improve AI systems' resource performance, such as reducing the high-risk AI system's consumption of energy and of other resources during its lifecycle, and on the energy-efficient development of general-purpose AI models." Germany's designated AI Act market surveillance authority states plainly that the resulting standards do not exist: "The standards to be developed in response to the above-mentioned standardisation request have not yet been delivered. The detailed requirements for documenting the resource and energy efficiency of AI have therefore not yet been defined." In the absence of a standard, the agency points providers to three non-binding research projects (Green AI Guidelines, SustAIn, SustainML).
+Article 40(2) of the AI Act obliges the Commission to issue standardisation requests covering "reporting and documentation processes to improve AI systems' resource performance, such as reducing the high-risk AI system's consumption of energy and of other resources during its lifecycle, and on the energy-efficient development of general-purpose AI models." Germany's designated AI Act market surveillance authority states that the resulting standards do not exist: "The standards to be developed in response to the above-mentioned standardisation request have not yet been delivered. The detailed requirements for documenting the resource and energy efficiency of AI have therefore not yet been defined." In the absence of a standard, the agency points to voluntary codes of conduct under Article 95(2)(b) and to three non-binding research outputs (Green AI Guidelines, SustAIn, SustainML).
 
 ## Key Data
 
-| Item | Status as of 2026-09 |
+| Item | Status as stated on the page, 2026-12-10 |
 |---|---|
-| AI Act Art. 40(2) standardisation request on energy/resource efficiency | Issued to CEN/CENELEC; deliverables outstanding |
-| CEN-CENELEC JTC 21 delivery | Autumn 2025 deadline missed; full suite not expected before December 2026 |
-| Art. 53(5) delegated act on measurement/calculation methodologies | Not adopted |
-| Binding metric, unit or boundary for AI energy documentation | None in force |
-| Authority's substitute guidance | Green AI Guidelines, SustAIn, SustainML — all voluntary research outputs |
+| AI Act Art. 40(2) standardisation request on energy/resource efficiency | Issued; standards "not yet been delivered" |
+| Detailed documentation requirements for AI resource and energy efficiency | "not yet been defined" |
+| Binding metric, unit or boundary for AI energy documentation | None named |
+| Authority's substitute guidance | Art. 95 voluntary codes of conduct; Green AI Guidelines (BMUKN Green-AI Hub Mittelstand), SustAIn (AlgorithmWatch, IÖW, TU Berlin), SustainML |
 
 ## Methodology
 
-Statement of legal status by a national competent authority, read against Article 40(2) of Regulation (EU) 2024/1689. The JTC 21 timing is drawn from CEN-CENELEC's own communications as reported in the standards-tracking literature and is the weakest link in this excerpt; the Bundesnetzagentur statement of non-delivery is direct.
+Statement of legal status by a national competent authority, read against Article 40(2) of Regulation (EU) 2024/1689. The page gives no date for delivery of the standards and does not name the CEN-CENELEC committee or its schedule.
 
 ## Limitations and conflicts
 
-The Bundesnetzagentur page is guidance, not law, and does not bind other member states' authorities. It does not say when standards are expected. The Digital Omnibus (Regulation (EU) 2026/1744) tied the application of high-risk obligations to the availability of compliance support measures including harmonised standards, and deferred Annex III high-risk obligations to 2 December 2027 — so the standards gap has a direct, documented regulatory consequence for the high-risk limb, while the GPAI limb (Annex XI point 2(e)) stayed applicable without a standard behind it.
+The Bundesnetzagentur page is guidance, not law, and does not bind other member states' authorities. It is a federal agency; no conflict is apparent. It says nothing about when standards are expected or about whether the Commission has adopted the Article 53(5) delegated act on measurement methodology; neither point is established here.
 
 ## Relation to existing corpus
 
-Fills the gap identified in the index note "No dedicated AI environmental regulations exist": the mandate exists, the instrument does not. Complements 015 and 016. No direct overlap.
+Complements `research/policy/015-eu-2024-ai-act-annex-xi-energy-documentation.md` (the duty) and `research/policy/016-ec-2025-gpai-code-of-practice-model-documentation-form.md` (its operational form, which conditions its methodology questions on the absence of an Article 53(5) delegated act). `research/policy/018-ec-2026-consultation-measuring-ai-energy-label.md` is the Commission's process to build the missing measurement method.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "CEN-CENELEC JTC 21 harmonised standards AI Act delay 2026 digital omnibus"; Serper for Model Documentation Form led to the BNetzA page
+Retrieved: 2026-12-10
+Search: direct fetch of the Bundesnetzagentur AI Service Desk page (HTTP 200)

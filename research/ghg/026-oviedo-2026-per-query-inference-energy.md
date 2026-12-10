@@ -5,7 +5,7 @@
 **Type:** peer-reviewed (Joule) with open preprint
 **URL:** https://arxiv.org/abs/2509.20241
 **Source note:** published version: https://www.cell.com/joule/fulltext/S2542-4351(26)00114-5
-**Published:** preprint 2025-09-24; Joule 2026
+**Published:** preprint 2025-09-24 (v2 2026-06-09); Joule 2026-08, doi 10.1016/j.joule.2026.102430
 
 ## Finding
 
@@ -34,8 +34,8 @@ Every author is a Microsoft employee, and Microsoft is among the largest operato
 
 ## Relation to existing corpus
 
-Directly relevant to `research/ghg/019-dauner-2025-energy-costs-communicating-ai.md`, which measured A100 hardware in a non-production single-query setting — exactly the class of estimate this paper argues is inflated. The two are not contradictory: Dauner and Socher measured what they measured; Oviedo et al. argue it does not represent at-scale serving. Also bears on the Google 0.24 Wh/prompt claim discussed in `research/water/017-google-2025-gemini-water-measurements.md`. The same paper is captured from the efficiency-pathways angle at `research/frugal/017-oviedo-2026-production-inference-energy-test-time-scaling.md`; this file records the per-query number and its system boundary.
+Directly relevant to `research/ghg/019-dauner-2025-energy-costs-communicating-ai.md`, which measured A100 hardware in a non-production single-query setting — exactly the class of estimate this paper argues is inflated. The two are not contradictory: Dauner and Socher measured what they measured; Oviedo et al. argue it does not represent at-scale serving. Also bears on the Google 0.24 Wh/prompt claim discussed in `research/water/017-google-2025-gemini-water-measurements.md`. `research/ghg/036-openai-2026-chatgpt-codex-per-query-energy-emissions.md` reports a provider-measured median of 0.33 Wh per ChatGPT query on a full-site boundary, close to this paper's modelled 0.31 Wh. The same paper is captured from the efficiency-pathways angle at `research/frugal/017-oviedo-2026-production-inference-energy-test-time-scaling.md`; this file records the per-query number and its system boundary.
 
 ---
-Retrieved: 2026-09-19
-Search: WebSearch "2026 measured energy per token LLM inference Wh full-stack PUE production"; arXiv PDF 2509.20241 extracted locally
+Retrieved: 2026-12-10
+Search: arXiv API id_list 2509.20241 (v2, journal_ref Joule 2026 102430); Crossref 10.1016/j.joule.2026.102430. Earlier: WebSearch "2026 measured energy per token LLM inference Wh full-stack PUE production"; arXiv PDF 2509.20241 extracted locally

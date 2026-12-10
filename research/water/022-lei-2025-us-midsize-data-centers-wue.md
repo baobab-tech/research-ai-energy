@@ -21,7 +21,7 @@ Midsize US data centres got more energy-efficient and more water-intensive at th
 | Midsize data centre WUE, 2018 | 0.56-0.96 L/kWh | Same |
 | Small data centre PUE, 2012 → 2018 | 1.82-2.29 → 1.82-2.28 | Same method |
 | Midsize data centre PUE, 2012 → 2018 | 1.46-1.83 → 1.43-1.76 | Same method |
-| Facility count, small and midsize | 1.764 million (2012) → 1.398 million (2018) | CBECS survey estimate; 21% decline |
+| Facility count, small and midsize | 1.764 million (2012) → 1.398 million (2018) | CBECS survey estimate; a 21% decline computed here from the two counts |
 | Server stock, small and midsize | 5.177 million (2012) → 4.262 million (2018) | Small 3.704 → 2.954; midsize 1.473 → 1.308 |
 | Servers housed in office buildings | >40% of small data centre servers; 55% of midsize | CBECS building-type classification |
 | Geographic concentration | Over half of servers in climate zones 5A (cold), 3A and 4A (mixed-humid) | CBECS plus OES-based geospatial allocation |
@@ -48,6 +48,8 @@ The WUE numbers are engineering estimates layered on survey data, two steps remo
 
 These WUE values sit below the on-site WUE figures used for hyperscale AI serving elsewhere in this folder. Google's LLM-serving fleet WUE of 1.15 L/kWh in `research/water/017-google-2025-gemini-water-measurements.md` is above the 0.56-0.96 L/kWh estimated for US midsize facilities here, which cuts against the assumption that non-hyperscale facilities are uniformly more water-intensive per unit of IT energy. The same file's on-site-only boundary matches the boundary used here, so the two are directly comparable.
 
+`research/datacenters/012-lei-2025-us-small-midsize-dc-cbecs.md` writes up the same paper for its PUE and installed-base finding (no PUE improvement in small data centres). This file covers the WUE result.
+
 ---
-Retrieved: 2026-09-19
-Search: OpenAlex for DOI 10.1016/j.enbuild.2025.115734 → OSTI/eScholarship accepted manuscript PDF (ScienceDirect 403s automated requests)
+Retrieved: 2026-12-10
+Search: Crossref for DOI 10.1016/j.enbuild.2025.115734 (Energy and Buildings 339); OSTI accepted manuscript https://www.osti.gov/pages/servlets/purl/3398559 via pdftotext. Originally: OpenAlex for DOI 10.1016/j.enbuild.2025.115734 → OSTI/eScholarship accepted manuscript PDF (ScienceDirect 403s automated requests)
