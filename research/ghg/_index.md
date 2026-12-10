@@ -1,6 +1,6 @@
 # GHG Emissions Index
 
-21 excerpts, every one verified against its source. Summary in [README.md](README.md).
+23 excerpts, every one verified against its source. Summary in [README.md](README.md).
 
 | # | Source | Finding |
 |---|--------|---------|
@@ -25,3 +25,5 @@
 | 030 | [Guidi et al., 2026](030-guidi-2026-us-hyperscale-carbon-intensity.md) | 403 US hyperscale data centres drew 68-99 TWh and emitted 37-54 MtCO2 in one year, at a carbon intensity 48% above the US grid average |
 | 031 | [EIA, 2026](031-eia-2026-data-center-electricity-outlook.md) | EIA now models data-centre servers separately: ~7% of US commercial electricity in 2025, rising to 22-33% by 2050 |
 | 032 | [Epoch AI / Stanford AI Index, 2026](032-epoch-2026-grok4-training-emissions.md) | Two credible estimates of Grok 4's training emissions differ by 2x (72,000 vs 154,000 tCO2e) — and both are 14-30x GPT-4 |
+| 033 | [OpenAI (Chun et al.), 2026](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md) | Median ChatGPT or Codex query in July 2026 used 0.33 Wh, 0.002 mL on-site water and 0.15 gCO2e (US, location-based); the 2.9 Wh mean sits above the 2.7 Wh 90th percentile |
+| 034 | [Sustainable AI Group, 2026](034-saig-2026-openai-report-median-skew-cleer.md) | Commentary on 033: a log-normal fit puts the top tenth of queries near 24 Wh and 84% of energy; quotes OpenAI's IT median as 0.28 Wh where the report gives 0.25 Wh |
