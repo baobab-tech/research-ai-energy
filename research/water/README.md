@@ -27,12 +27,20 @@ Almost every apparent conflict in this literature is a boundary mismatch:
 | Li et al. 2023 | 14.704 mL | 2 |
 | Li et al. 2023 | 16.904 mL | 1+2, US average; 7.107 (Ireland) to 47.506 (Washington) |
 | [Sharma et al. 2026](027-sharma-2026-water-cost-of-intelligence-boundary.md) | 0.725 mL | 1+2, Google's prompt |
+| [OpenAI 2026](../ghg/033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md) | 0.002 mL median, 0.97 mL mean | 1, ChatGPT and Codex, all sites |
+| OpenAI 2026 | 0.91 mL median, 11 mL mean | 2, US sites; 0.55 and 5.7 mL with hydropower at zero |
 
 **The like-for-like comparison is 0.26 mL against 2.200 mL, a factor of about 8.5.** The 40x to
 100x gap quoted elsewhere sets a scope-1 figure against a scope 1+2 total.
 
 The figure "10 to 25 mL per query" appears in no version of Li et al. It was back-computed from
 April 2023 preprint wording that the authors replaced with "10 to 50 medium-length responses".
+
+OpenAI's 0.002 mL median and Google's 0.26 mL are built differently. Google applies a
+fleet-average WUE to median energy. OpenAI takes the median of a per-query distribution across
+sites with and without evaporative cooling, and states that its median query may have run at a
+non-evaporative site reporting only domestic withdrawals. OpenAI's mean of 0.97 mL shows the
+evaporative sites.
 
 Google's 0.26 mL is not metered per prompt. It is measured IT energy multiplied by a fleet-average
 WUE of 1.15 L/kWh under ISO/IEC 30134-9 Category 2, which counts on-site freshwater only and
@@ -63,6 +71,7 @@ Scope 2 water against scope 1:
 | [UT Austin BEG 2025](045-beg-2025-texas-data-centre-water-white-paper.md) | About 1.5:1 | Texas scenarios; indirect 60% to 61% of total |
 | [CRS / IEA 2026](034-crs-2026-data-centers-water-faq.md) | 1.5:1 | 40:60 direct to indirect |
 | [IEA 2026](039-iea-2026-powering-ai-wue-measures-water-stress.md) | About 2.7:1 | About two-thirds electricity and primary energy, one-quarter direct cooling, remainder chip manufacturing; no method stated |
+| [OpenAI 2026](../ghg/033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md) | 5:1 to 9:1 | Per ChatGPT and Codex query, US sites; company authors; hydropower allocation drives much of the upper end |
 
 The spread turns on whether reservoir evaporation is allocated to hydropower. Three independent
 sources converge on 1.78 to 1.80 L/kWh for thermoelectric generation excluding hydro. The choice
@@ -171,7 +180,8 @@ found scientific uncertainty on aquifer availability
 
 ## Gaps
 
-- No independent verification of Google's 0.26 mL beyond reconstruction from Google's own inputs.
+- No independent verification of Google's 0.26 mL beyond reconstruction from Google's own inputs,
+  or of OpenAI's per-query water figures, whose external reviewer saw the method only.
 - No independent assessment of water-positive pledge delivery. Corporate self-report only.
 - Meta has published no FY2025 water data; its latest covers calendar 2024.
 - No measurement of water consumption at liquid-cooled or immersion-cooled sites. The IEA and

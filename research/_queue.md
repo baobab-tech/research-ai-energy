@@ -1,6 +1,6 @@
 # Research Queue
 
-Last updated: 2026-10-25
+Last updated: 2026-12-10
 
 ## State
 
@@ -19,6 +19,13 @@ and were rewritten; the rest were removed. Removals fell into five groups: sourc
 data-centre content whose relevance had been asserted by the excerpt, duplicate write-ups of one
 source, files whose headline claims were not in the cited paper, one file citing the wrong paper
 entirely, and files whose claims inverted what the source states.
+
+## 2026-12-10 OpenAI disclosure
+
+Two excerpts added: ghg/033 (OpenAI, *Inference Water and Energy Use*) and ghg/034 (Sustainable AI
+Group commentary). ghg and water READMEs updated. Open: read the CLEER technical report to test
+SAIG's per-token factors; watch for a revised OpenAI report or a SAIG revision of the 0.28 Wh
+figure.
 
 ## 2026-10-25 water update
 

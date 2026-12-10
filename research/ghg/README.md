@@ -1,6 +1,6 @@
 # GHG Emissions
 
-21 excerpts, every one verified against its source, on the greenhouse-gas footprint of AI: training, inference, embodied emissions, and
+23 excerpts, every one verified against its source, on the greenhouse-gas footprint of AI: training, inference, embodied emissions, and
 the aggregate figures published by agencies and operators.
 
 [Full index](_index.md)
@@ -14,6 +14,8 @@ the aggregate figures published by agencies and operators.
 | US data-centre electricity, 2024 | 192 TWh, 4.7% of national | LBNL | [datacenters/016](../datacenters/016-lbnl-2026-us-dc-energy-2025-update.md) |
 | AI emissions, 2025 | 32.6 to 79.7 MtCO2 | operational only; excludes manufacturing | [022](022-de-vries-gao-2025-ai-carbon-water-footprint.md) |
 | Per-query energy | 0.31 Wh median, IQR 0.16 to 0.60 | full-node, PUE-inclusive, 8xH100 FP8 | [026](026-oviedo-2026-per-query-inference-energy.md) |
+| Per-query energy, ChatGPT and Codex | 0.33 Wh median, 2.7 Wh 90th percentile, 2.9 Wh mean | July 2026; metered site IT energy allocated by tokens, idle capacity included, × PUE | [033](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md) |
+| Per-query emissions, ChatGPT and Codex | 0.15 gCO2e median, 1.5 g mean | US sites, hourly location-based; 89% lower market-based at Google sites | [033](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md) |
 | Per-question energy, measured | 0.058 to 4.26 Wh | device counters only; no PUE, cooling or network | [019](019-dauner-2025-energy-costs-communicating-ai.md) |
 | Embodied per TPU chip | 386 to 692 kgCO2e | manufacturing, six-year life; operational is 70-90% of lifetime | [027](027-schneider-2025-tpu-lifecycle-embodied-emissions.md) |
 | Hyperscale carbon intensity | 545 gCO2/kWh, 48% above US grid | 403 sites attributed to eGRID plants | [030](030-guidi-2026-us-hyperscale-carbon-intensity.md) |
@@ -36,6 +38,24 @@ lower CO2e decomposes as 2.85x energy times a 6.4x electricity-factor ratio: Goo
 market-based Oklahoma factor of 0.074 kgCO2e/kWh against the IEA global average of 0.475 charged
 to a hypothetical comparator ([015](015-tpu-v4-energy-efficiency-numbers.md)). The electricity
 factor contributes more than hardware and PUE combined.
+
+**A median hides the tail.** OpenAI's mean query, 2.9 Wh, is about nine times its median and
+above its 90th percentile ([033](033-chun-openai-2026-chatgpt-codex-per-query-energy-water.md)).
+The report publishes three points of the distribution and no breakdown by model or task. The
+Sustainable AI Group fits a log-normal curve through the median and 90th percentile and finds the
+top tenth of queries would average about 24 Wh and carry 84% of energy
+([034](034-saig-2026-openai-report-median-skew-cleer.md)). That is a model output; it reproduces
+from SAIG's stated assumption. Whatever the shape, OpenAI's three figures alone give the top tenth
+at least 57% of energy: the lightest 90% can contribute no more than 0.5 × 0.33 + 0.4 × 2.7 =
+1.25 Wh of the 2.9 Wh mean (arithmetic done here). SAIG's comparison of its own CLEER estimates with OpenAI rests on an IT
+median of 0.28 Wh that the report does not contain; the report gives 0.25 Wh.
+
+**Per-query figures from three operators do not share a boundary.** OpenAI's 0.33 Wh covers
+every inference request behind one interaction, multimodal work and all idle capacity at the
+site. The 0.31 Wh of [026](026-oviedo-2026-per-query-inference-energy.md) models one text request
+on 8xH100. OpenAI states the two are not directly comparable. Per-query energy fell 27% from
+March to July 2026 while OpenAI published no fleet total, so the decline says nothing about
+absolute consumption.
 
 **Training figures disagree by 2x on undisclosed runs.** Grok 4 is estimated at 72,000 tCO2e by
 the Stanford AI Index and ~154,000 tCO2e by Epoch ([032](032-epoch-2026-grok4-training-emissions.md)).
@@ -76,4 +96,8 @@ many fine-tunings occur, so it supports no aggregate claim in either direction.
 - Foundry-level emission factors per wafer. No primary TSMC or Samsung disclosure at that granularity.
 - NVIDIA accelerator lifecycle assessment. No equivalent to Google's TPU LCA exists.
 - Marginal emissions of added data-centre load. Attribution here is average-intensity only.
-- Agentic and multi-turn workloads. Per-query measurements exclude tool calling by construction.
+- Agentic and multi-turn workloads. OpenAI's query includes every request behind one interaction,
+  and long Codex tasks drive its mean, but no source gives the distribution, a breakdown by model
+  or task, or a fleet total.
+- Independent verification of any provider's per-query figures. OpenAI's external reviewer saw the
+  method only, not data or code.
